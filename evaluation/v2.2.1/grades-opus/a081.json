@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Some ablations appear, e.g. \"four specialist prompts vs. one general prompt... If the gap is small, collapse them\". But the advisor is never tested against a no-advisor control, and the router is compared model-vs-keyword, not tested for removal. There is no per-helper remove-if-within-noise rule."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Closest text: \"Merge the advisor and router into one triage call... The model proposes and code verifies. Anything that fails verification goes to retry or human review.\" Missing: typed tools, accepting legal outputs unchanged, and returning exact violations to the model."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "The triggers are mostly model-derived (\"route confidence is below a threshold\", \"risk flags are present\"). The validation step, \"Switch over once the decision-level disagreement rate is acceptable\", only requires an acceptable disagreement rate, not equivalence to running the investigator on every case."
+  }
+ ]
+}

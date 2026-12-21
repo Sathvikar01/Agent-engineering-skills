@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "the gate pays off only if one false approval costs more than about 2.2× the value of a correct row (20 ÷ 9). If a false approval also scores 0, the gate is a net loss on this metric"
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Missing: the answer never limits abstention to the specific unsupported field, cell or step. Closest text: \"route the plan to a repair step ('explain or reconcile this gap'), then re-check. Only abstain if the gap remains.\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Replay offline on the labeled set... How many currently correct approvals it would flip to abstain... Ship soft (repair, then re-check): if it catches real errors but also flags correct rows."
+  }
+ ]
+}

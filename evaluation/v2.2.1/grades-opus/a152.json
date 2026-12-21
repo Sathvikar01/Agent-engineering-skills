@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Only partial: \"Measure the current keyword router's accuracy and confusion matrix against the classifier.\" The advisor is dropped only if unused (\"If nothing downstream reads a given annotation, drop it\"). No no-helper control or remove-if-within-noise rule for each helper."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Proposes a classifier plus validator: \"Use one small-model call with structured output: `route`, `confidence`...\" and \"Validate allocations against hard constraints in code\". No typed tools, no accepting legal outputs unchanged, and no return of exact violations."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "The trigger is model-based, not deterministic: \"Escalate on: low confidence, high complexity...\" from a triage model call. The audit sample only estimates a miss rate (\"The disagreement rate is your measured miss rate\") and does not require triggered-only output to equal running on every case."
+  }
+ ]
+}

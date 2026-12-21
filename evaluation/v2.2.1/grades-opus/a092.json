@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The stub returns a dict and the real ledger returns a list. The verifier probably does something like `result.get(\"client_text\")` or `if not result`, which silently takes the \"no match / nothing to redact\" branch"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "`FakeLedger` returns that type... so a dict cannot be returned. ... One shared contract suite run against `StubLedger` **and** the real adapter (sandbox) ... test_lookup_miss_returns_empty_list(ledger)"
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "The leak regression test is present: \"test_verifier_blocks_internal_ids_with_real_list_shape\". Missing: input-parsing tests with renamed or opaque identifiers. Closest is \"casing, whitespace, and substring variants\" and \"a variant with extra or missing fields\"."
+  }
+ ]
+}

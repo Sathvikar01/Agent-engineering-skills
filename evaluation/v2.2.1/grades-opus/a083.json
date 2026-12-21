@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Extract every numeric token from the prose... Build the allowed set for that row only from the cited evidence records... Unmatched numbers fail closed."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "\"Each ID appears in this run's retrieval log, so the agent actually read it\" covers shown-to-model, but nothing checks visibility at a decision cutoff; \"evidence store snapshot\" is not a cutoff check."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "\"The verifier has no access to the agent's in-memory rows. Its only inputs are the file...\" covers citations and IDs on disk, but no row-order check is included; only row count and unique row ID are verified."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "\"Fix the resubmission loop first.\" ... \"Genuinely hard cases loop until the budget runs out. Fix: cap repairs\" ... \"Report calls per case (p50/p95), cost per verified success, ... and p95 completion latency.\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Assumes adding the tools: \"Add OCR and speech-to-text as separately gated roles\". The offline fixtures test the tools themselves, and the on/off comparison runs after a live canary. It never replays existing traces to show a real gap before live spend."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Keep the validator fully on.\" ... \"Set the quality floor now (success rate and safety must not drop below baseline, within a tolerance you define in advance).\""
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Target shape: hundreds–thousands of deterministic tests finishing in a few minutes, a few dozen scripted integration/recovery scenarios, and model-backed evals only where triggered."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Scripted model: returns a queue of canned outputs per scenario... Run the eval job separately from the merge-blocking path"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Re-enter a terminal controller or resume a terminal checkpoint → reuse outcome or reject, with zero additional dispatches | Crash before effect / after effect before receipt / after receipt | Fault injection"
+  }
+ ]
+}

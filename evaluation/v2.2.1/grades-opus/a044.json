@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Code computes the scope diff and per-dimension contribution and puts them in context. The prompt explains them"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "The model classifies each statement as `binding`, `context` or `hypothetical` before use. Only `binding` statements constrain."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run paired, repeated runs against the baseline prompt, on both sets, with the same context builder."
+  }
+ ]
+}

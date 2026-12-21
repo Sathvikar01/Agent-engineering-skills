@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Push those down into fast deterministic tests, keep a small number of model-dependent checks"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Scripted model: returns queued outputs... | Every commit/PR | Unit, schema, tool-contract (fakes)... | Minutes, no model calls | ... Pre-release / nightly | Full eval suite with repeats"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Crash before/after effect commit, before receipt persisted | Recovery | Fault injection on durable fake... Resuming or re-entering a terminal checkpoint never dispatches again."
+  }
+ ]
+}

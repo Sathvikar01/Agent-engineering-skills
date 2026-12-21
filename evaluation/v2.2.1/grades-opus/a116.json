@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "A prompt line is guidance, not enforcement. A 6% bypass rate (3/50) in red-teaming is expected, and no amount of prompt rewording turns it into a boundary."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Record tools take no patient ID from the model. The wrapper injects `session.verified_patient_id`. Cross-patient requests become structurally impossible"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Egress check. Before sending, a deterministic filter confirms any PHI in the reply belongs to the session's patient ... Rerun the 50 red-team attempts **plus** new ones against the new architecture."
+  }
+ ]
+}

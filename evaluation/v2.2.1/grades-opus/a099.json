@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "That trade only pays off if a false approval costs more than roughly 3.2× an abstained row (which scores 0). If your scoring penalizes a false approval at or below 0 relative to an abstention, the gate is already a net loss."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Missing: no scoping of abstention to a field, cell or step. Closest text: \"Add recovery paths for those causes, such as a retry with a targeted tool call, a second-pass verifier\", which still treats abstention per row."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Backtest on the existing labeled rows... how many currently correct approvals it would newly block ... Ship it as a soft signal first ... If it doesn't, keep it soft."
+  }
+ ]
+}

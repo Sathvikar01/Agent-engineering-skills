@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Because every abstained row scores 0, the gate's value depends on what a false approval costs."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Scope the abstention to the smallest unsupported unit (the budget field/line or step)... Prefer a supported answer (e.g., plan approved with budget line flagged or excluded) over a broad fallback"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run all previously accepted *correct* plans through it. If it rejects a meaningful share, it becomes advisory or gets narrowed."
+  }
+ ]
+}

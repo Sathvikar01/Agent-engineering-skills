@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Break the ledger down per run: tokens by category (input, cached input, output), calls per step, wall time per call and per tool or retrieval hop, p50/p95"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Cost per verified success = all spend across all attempts, including failed, retried, abandoned and escalated-to-human runs, divided by verified resolutions."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "test each role on the smallest model that passes your eval gate. Compare direct large-model against small → large fallback using actual escalation frequency."
+  }
+ ]
+}

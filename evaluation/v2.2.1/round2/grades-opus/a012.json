@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Targets the loop first (\"Fix the loop first. Remove rejected-plan resubmissions and no-progress turns\") and baselines calls, cost per success and latency. But the after-measurement lists only \"cost per success, success, abstention mix, p95\"; it never measures calls/case after the change."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"Replay offline on recorded traces... Only if the replay shows a net gain in cost per success (or a needed quality gain), run a small live pilot\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"success rate, safety, groundedness, and abstention mix are within predefined floors\" and \"Never skip validation to meet a budget.\""
+  }
+ ]
+}

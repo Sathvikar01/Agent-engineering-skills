@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Gate A (H5): the full run produces a complete, schema-valid file for 100% of inputs. Archive it with its hash as `contingency_release`. If the gate fails, nothing else starts until it passes."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Classify the failures by earliest root cause... This ranking decides what the experiments target. / Each starts by replaying the baseline and confirming its hash. / Keep rule: ...beats repeated-run noise, passes the regression set... cost budget"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Full live integrated run #1 at about H10 / Merge one branch at a time. After each merge, check the target branch builds... compare the artifact hash / Required tools... exist / One independent review / strict expected-failure test. Don't patch."
+  }
+ ]
+}

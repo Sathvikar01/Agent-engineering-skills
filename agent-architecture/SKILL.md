@@ -4,7 +4,7 @@ description: >-
   Choose the simplest AI-system architecture that correctly handles the task’s uncertainty. Use when designing or reviewing runtime autonomy, deciding whether a product needs an agent, or placing reasoning, tools, state and authority boundaries. Do not use for ordinary application architecture or executing a coding plan without an AI runtime design decision.
 metadata:
   collection: "Agent Engineering"
-  version: "2.2.0"
+  version: "2.2.1"
 ---
 
 # Agent Architecture
@@ -25,7 +25,7 @@ Start with the user outcome, not an agent framework. Produce a decision record b
 | Multi-agent system | Independent work, specialization, isolation or review creates measured benefit | Net gain exceeds coordination/merge cost; multiple responsibilities alone are insufficient |
 | Hybrid design | Components need different control modes, such as a fixed extraction path and bounded adaptive retrieval | Validate each boundary and compare the composition; hybrid does not imply multiple agents |
 
-3. Justify autonomy with evidence that next-step choice depends on ambiguous observations; compare simpler plausible alternatives in evals. Do not require brittle regex to fail before using a model for semantic interpretation. A marketing label, unknown future requirements, or a framework's availability is insufficient. Unknown requirements call for a bounded experiment, not a speculative swarm. Do not replace semantic judgment with a rigid decision tree or keyword routing: one model choosing among typed tools inside a verifier that accepts any legal output unchanged and rejects an illegal one with exact violations is often simpler and more general. Test each semantic helper (router, advisor, second model, investigator) against a deterministic or no-helper control; remove it when the control matches within noise. Put an expensive agentic step behind a cheap deterministic trigger and show that the output equals running it on every input.
+3. Justify autonomy with evidence that next-step choice depends on ambiguous observations; compare simpler plausible alternatives in evals. Do not require brittle regex to fail before using a model for semantic interpretation. A marketing label, unknown future requirements, or a framework's availability is insufficient. Unknown requirements call for a bounded experiment, not a speculative swarm. Do not replace semantic judgment with a rigid decision tree or keyword routing: one model choosing among typed tools inside a verifier that accepts any legal output unchanged and rejects an illegal one with exact violations is often simpler and more general. Test each semantic helper (router, advisor, second model, investigator) against a deterministic or no-helper control; remove it when the control matches within noise. Apply this removal rule to every helper, the investigator included, and name each helper's removal condition. Put an expensive agentic step behind a cheap deterministic trigger and show that the output equals running it on every input.
 
 ## Specify the boundaries
 

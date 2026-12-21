@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The gate traded **9 fewer false approvals for 29 more abstentions**... That is a good trade only if one false approval costs more than about 3.2 abstained rows' worth of score or harm."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Missing: abstention stays at the whole-plan level (\"fail closed with a typed abstention, such as `BUDGET_GAP_UNRESOLVED`\"). Nothing scopes it to a field, cell or step, or prefers a partial supported answer."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Collateral: of the rows that are currently correct approvals, how many would the rule reject?... Catches some but with high collateral | Narrow the definition, or route to human review instead of reject"
+  }
+ ]
+}

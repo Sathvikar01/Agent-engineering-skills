@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Gets a complete valid output first: \"the only goal is a complete, valid output file\" and \"Tag `baseline-v0`\". The tag marks code, though. Nothing says the output file itself is archived as the contingency release."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Has a baseline and some keep rules: \"Each works in its own branch or worktree off `baseline-v0`\" and \"Accept a change only if the score doesn't drop, the fail rate doesn't rise\". Missing a replayed, hash-checked baseline, root-cause failure classification, and a noise rule."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Covers incremental merging and a full run: \"Merge one winner at a time, re-run, and validate between merges\". Missing target-branch and artifact-hash checks, an agent tooling check, independent review, and expected-failure tests after the freeze."
+  }
+ ]
+}

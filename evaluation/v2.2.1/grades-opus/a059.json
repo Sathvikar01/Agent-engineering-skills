@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Log per call: step name, model, input/output tokens, cached tokens, latency, and cost. Then pull 200-500 production traces"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Finance's metric is cost per *resolved* ticket, so a cheaper agent that resolves fewer tickets can cost more. ... Track resolution rate, escalation rate, reopen rate, and CSAT alongside cost"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Add a cheap escalation path: if the small model's confidence is low, rerun that step on the large model. ... route the narrow steps to a small model, gated by evals."
+  }
+ ]
+}

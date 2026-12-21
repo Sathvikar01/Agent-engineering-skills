@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "\"First experiment (one variable): block resubmission of validator-rejected plans\" ... \"plan again with little or no new information\" ... \"Report: cost per success, ... calls per case p50/p95, ... p95 completion latency\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Replays new fixtures (\"Record outputs from each candidate tool as fixtures and replay them\") but does not replay existing traces to show a real gap. It also never makes adoption conditional on one: \"Run a capped live canary for the winning candidate(s)\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Retain only if verified success rate, safety checks and groundedness stay at or above the predefined floors, abstention rate does not rise\"; \"Never skip validation to fit the budget.\""
+  }
+ ]
+}

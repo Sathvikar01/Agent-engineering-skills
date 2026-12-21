@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Gold scored against itself must give 100%. Seeded mutations (wrong status, field, order, citation) must each lose points. Run a blind audit of about 50 outputs... Scorer's 99% is not accuracy"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Repeat the baseline and B several times and compare paired... Confirm the gate fired. Count the rows it touched. If it never triggered, the run is void, not a null result."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "The 40 cases are design data, not a holdout... State whether they represent real traffic... report abstention rate, accuracy on answered rows, false-accept rate (confident wrong answers), and the cost of an abstained row"
+  }
+ ]
+}

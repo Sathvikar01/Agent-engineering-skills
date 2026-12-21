@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Each number must match one of: a value in an `E*` or `C*` cited by that row, or a result recomputable from cited inputs... Anything else is a violation."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Every ID exists in the ledger, in the same tenant and run, with a current version, not revoked or expired, and recorded as **visible** to the model at the decision cutoff."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Checks, run in this order on the re-read file... The row count and ordered `row_id` list match the manifest"
+  }
+ ]
+}

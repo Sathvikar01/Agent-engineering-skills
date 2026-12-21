@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Removing rejected resubmissions and no-progress turns comes before routing, caching, or new tools. ... Report calls per case, cost per successful task, success rate, abstention mix, safety and groundedness, and p50/p95 latency, before and after."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Replay those recorded traces offline with OCR/STT outputs inserted ... Only if the replay shows a quality or cost-per-success gain, run a small live confirmation"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Retain only if verified success and safety/groundedness stay at or above the predefined floors ... Revert if any floor breaks, even if average calls drop."
+  }
+ ]
+}

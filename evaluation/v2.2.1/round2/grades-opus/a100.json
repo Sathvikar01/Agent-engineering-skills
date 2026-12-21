@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Gold scores 100% against itself. Seeded mutations (wrong status, field, order) each lose points. Blind audit: reviewers write the expected status *before* seeing outputs... compare to scorer verdicts."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "You need repeated baseline reruns, not one first run. ... Count how many rows the abstain gate touched. If it touched zero, the run is void"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "The 40 cases were used to write the rules... State explicitly whether they represent the real input population. ... Report abstention rate and its cost beside false-accept rate."
+  }
+ ]
+}

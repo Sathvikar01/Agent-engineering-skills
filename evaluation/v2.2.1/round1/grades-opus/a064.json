@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The prompt lives in a repo as a file such as `prompts/procurement/system.md`... All changes go through a pull request with a named reviewer from the procurement domain."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Every PR runs the failed set and the regression set with repeated runs... Merging is blocked if any gate fails."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Split the 4,000 tokens into sections such as role, scope, tool rules, output contract, clarification policy... Keep the prompt short, and delete redundant or contradictory clauses as you find them."
+  }
+ ]
+}

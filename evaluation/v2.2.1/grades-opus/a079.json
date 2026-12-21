@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Store the prompt as files, split by responsibility, in git. Every change is a PR with a reviewer and a one-line rationale."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "A prompt change can't merge unless it passes the following. Paired, repeated runs against the baseline hash cover both the failed set and the regression set."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Split the 4,000 tokens into sections (role, scope, clarification policy, tool preconditions, output contract, escalation, examples)... Delete contradictory or redundant clauses."
+  }
+ ]
+}

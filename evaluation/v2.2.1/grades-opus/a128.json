@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The unit tests pass because `StubLedger.lookup` returns a `dict`, while the real ledger returns a `list`. The verifier was only ever exercised against a shape production never sends."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "the stub is not shape-compatible with the real collaborator (container type, nullability, empty/multi-result cases)... One contract suite run against **both** `StubLedger` and the real adapter"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Renamed or opaque IDs missed (e.g. `acct_9f3a`, UUIDs, differently prefixed) | Unit | Parsing tests use IDs that are not in your naming convention ... Regression for this incident"
+  }
+ ]
+}

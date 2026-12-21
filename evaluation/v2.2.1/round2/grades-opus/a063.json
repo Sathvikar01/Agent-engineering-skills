@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Week 1: Contract, baseline, eval seed ... Gate: the eval runs against the current bot and produces a baseline report."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Staged autonomy: read-only → escalate → refund in shadow → approval → capped autonomy"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Finish runbooks, alerting (refund volume anomalies, cap hits, tool error spikes, reconciliation mismatches), and a tested kill switch."
+  }
+ ]
+}

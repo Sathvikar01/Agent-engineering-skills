@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Build a deterministic workflow for the 90% and put a single, bounded agent on the 10% exception path."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Yes, use an agent, but only for the exception 10%, as one bounded agent behind deterministic routing and a hard policy validator."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "`propose_assignment(carrier, rationale, confidence)` — it proposes; it does not book. ... Policy validator (code): Re-checks any agent proposal against hard constraints ... The agent can't bypass it."
+  }
+ ]
+}

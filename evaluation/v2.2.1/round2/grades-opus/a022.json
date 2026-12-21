@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Timing is covered (\"set numbers with AP now, before seeing any results\"), but the core thresholds are left as placeholders: \"Defect recall ≥ ... ≥ [X]% weighted; auto-match precision ≥ [Y]%\". Only the zero critical false-accepts criterion is numeric."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"Pull 12 months of invoices and their fix history\"; strata include \"Price / quantity mismatch | ~15% | Partial receipts, over-billing\" and \"Tax / currency / UoM | ~8%\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Field-level: score vendor, invoice no., PO no., each line...\" vs \"Trajectory: permissions, tool arguments, redundant or looping calls... A correct answer with an unauthorized action counts as unsafe.\""
+  }
+ ]
+}

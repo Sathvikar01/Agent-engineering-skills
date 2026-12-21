@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Every field the validator needs must be required. If the value can legitimately be unknown, make it required and nullable, with the semantics defined."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "A 22/24 repeat rate points at the tool contract, not at a lack of emphasis. ... Only if the repeat rate stays high after steps 1–4, add a *single plain-language sentence* to the prompt."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Return a structured error that names the field, the rule, and what to do next. Do not return a bare message."
+  }
+ ]
+}

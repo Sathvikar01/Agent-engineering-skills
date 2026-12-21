@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Only the advisor gets an explicit removal rule: \"Ablate them. If outcomes don't change, drop them or merge them into the classifier.\" The router and investigator are compared with baselines, but nothing says to remove them when the control matches within noise."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "\"merge the advisor and router into one classifier\" with \"Valid label, confidence ≥ threshold, required fields present. Otherwise escalate\". There are no typed tools, and no verifier that accepts legal outputs unchanged and returns exact violations."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "The cheap deterministic trigger is present: \"Escalation gate | Code | Deterministic rules\". The evidence standard is only \"escalates nearly every case where the investigator would have changed the decision\", not equality with running it on every case."
+  }
+ ]
+}

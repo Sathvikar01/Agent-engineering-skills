@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Move that coverage down the pyramid and keep a small, statistical LLM layer on top. Layers A-C cover schema validation, state transitions and contract tests with no LLM, and D-E are the LLM layers."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Mocking is covered: \"use record/replay cassettes keyed on a hash of the prompt and tools\". But the PR gate includes real-model tests: \"D. Smoke evals | ~8-10 critical end-to-end scenarios against the real model\" and \"PRs gate on A-D\"."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Crash injection harness. Wrap the checkpointer so a run can be killed at every step boundary... Exactly-once effects. Assert via a fake side-effect ledger that no payment, submission, or email is duplicated"
+  }
+ ]
+}

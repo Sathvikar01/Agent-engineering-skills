@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The prompt line is guidance, not a boundary. ... The prompt line stays as a steering layer so the model refuses politely, but nothing relies on it."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Tools do not accept `patient_id` from the model for record reads. The executor binds it from the session."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Policy + deterministic output filter ... Bypass: Replay the 50 red-team prompts, plus a larger variant set ... no record fields appear in the output."
+  }
+ ]
+}

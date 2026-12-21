@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "\"This is almost certainly a schema/contract check. It is scaffolding, not correctness.\" There is no gold-vs-itself check, no seeded gold mutations, and no blind audit to calibrate the 99% figure."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "\"Run each variant at least 5 times per case.\" / \"Don't compare only against the baseline's first run.\" Repeated reruns are covered, but nothing checks that B's abstain gate actually fired before the metric is read. Gate ablation is not that check."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "\"They are a dev set, not a holdout.\" The design leakage is flagged, but the answer never says the 40 cases may not represent real inputs. It also gives no actual B abstention rate or its zero-score cost next to false accepts; it only proposes columns: \"Coverage: the share of rows not abstained.\""
+  }
+ ]
+}

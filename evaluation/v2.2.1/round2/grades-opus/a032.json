@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Citation means \"was in the retrieval set\", not \"supports this claim\" ... status: retrieved | visible_to_model ... Claim: claim-3 ... decision=D1, support=[E4,E7]"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Every cited ID exists in the ledger. This catches your 2 phantom IDs. ... Only trusted ingestion and tool code can write entries. Model output and document text cannot create them."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "### 3. Reconciliation validator (runs before emission) ... 7. Decision ↔ facts ↔ explanation agree. For example, prose can't say \"approved\" while D1 = WAIT."
+  }
+ ]
+}

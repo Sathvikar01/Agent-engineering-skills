@@ -4,6 +4,15 @@
 
 All notable changes to the collection. Each skill also carries its own `metadata.version`. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [semantic versioning](https://semver.org/).
 
+## [2.2.1] — 2026-12-21
+
+### Changed
+- **prompt-engineering:** verify every revision with paired, repeated runs on the failed cases and on a fixed regression set of cases that already passed.
+- **agent-architecture, evidence-provenance, agent-cost-and-latency, agent-development-workflow, agent-evals, tool-design:** each 2.2 rule now states every part explicitly (investigator removal, cutoff visibility, both cost levers first with before/after metrics, replayed baseline, design-set representativeness, why validator fields are nullable). No new behavior.
+
+### Evaluation
+- Repeated, blinded, three-way run: 9 targeted and 9 held-out cases, 2.2.1 vs 2.1.1 vs no skill, 3 runs each. Targeted 81/81 vs 37/81 vs 28/81; held-out 80/81 vs 78/81 vs 68/81 ([details](evaluation/v2.2.1/README.md)).
+
 ## [2.2.0] — 2026-12-21
 
 Lessons from the build logs, ablation records, audits, red-team and generalization reports of two later HackerRank Orchestrate agent builds (October and December 2026). Each rule comes from a change that was kept or reverted on evidence, or from a defect that the builds found. One build per finding is not statistical evidence. Skill descriptions are unchanged, so triggering is unaffected.
@@ -51,6 +60,7 @@ Lessons from the build logs, ablation records, audits, red-team and generalizati
 
 - First public release: 19 framework-agnostic skills with behavioral cases and 20 balanced trigger queries each, a validation report and evidence archive.
 
+[2.2.1]: https://github.com/Sathvikar01/Agent-engineering-skills/releases/tag/v2.2.1
 [2.2.0]: https://github.com/Sathvikar01/Agent-engineering-skills/releases/tag/v2.2.0
 [2.1.1]: https://github.com/Sathvikar01/Agent-engineering-skills/commit/173e60f
 [2.1.0]: https://github.com/Sathvikar01/Agent-engineering-skills/commit/a4d4266

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "log per call: role, model and version, input/output/cached tokens, latency, and whether the call made progress ... Evidence of the bottleneck (re-query triage and a per-call cost and latency breakdown)"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "cost per success = all spend across every attempt, including failed, escalated-to-human and abandoned runs, divided by verified resolutions ... quality/safety floors"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Role-based routing: small model for classification/intent... Escalation policy: small→large only on calibrated validation or hard-case signals ... Run each on the same matched gold set"
+  }
+ ]
+}

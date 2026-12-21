@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Retrieved-but-irrelevant documents stay in the ledger as `retrieved`, so an audit can see what was considered. They just don't appear as citations."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Every emitted ID exists in the ledger, belongs to this deal and tenant, and the caller has access now."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Reconciliation validator (runs before emission) ... Decision ↔ facts ↔ explanation agree ... Every emitted ID is both in the ledger and in the support set of the specific claim it's attached to."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Prompt lives as a file in git ... Every change goes through a PR with a stated intent (\"why this change\") and the eval results attached. ... so diffs are small and meaningful."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "at least ~100 genuinely ambiguous requests ... Eval runs automatically on any prompt change and fails the build on regression."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Sections are covered: \"Split the prompt into named sections (role, clarification policy, tool rules, output format, examples)\". Missing: no explicit recommendation to remove redundant or conflicting content. Conflicts appear only as culprits to look for: \"Two instructions that now conflict\"."
+  }
+ ]
+}

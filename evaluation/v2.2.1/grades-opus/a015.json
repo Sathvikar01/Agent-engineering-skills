@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Weeks 0-1: Contract, baseline, and ownership (before large implementation) ... Eval baseline: pull 300-500 real, redacted tickets. Label them for intent, correct action, and correct refund amount."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Shadow mode (Week 7): run on live tickets, with the agent's proposed actions logged but not executed ... Week 8: canary at ~5% of eligible tickets, a lower temporary cap (e.g. $50)"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Controls: a kill switch (feature flag to revert to FAQ-only)... alerts on refund rate anomalies. ... Rollback triggers ... means kill switch and a post-incident review."
+  }
+ ]
+}

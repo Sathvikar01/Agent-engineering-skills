@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "| Look at data | `query_db_readonly` | read-only role, read-only txn | none | ... | Change rows | `preview_db_change`, then `commit_db_change`"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"params\":{\"s\":\"stale\"}, // bound parameters ... (additionalProperties: false) ... revoke `DROP`, `TRUNCATE`, `ALTER` and `GRANT` from the DB role the agent uses."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "`forbidden` (`reason: \"ddl_not_available\"`, hint: \"use request_db_migration\") ... \"retryable\":false, \"details\":{\"field\":\"sql\",\"reason\":\"multiple_statements\"}"
+  }
+ ]
+}

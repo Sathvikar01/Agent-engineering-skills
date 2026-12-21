@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Makes the fields required (\"Add `rationale_ids` and `test_plan` to `required` in the JSON schema.\") but never makes them nullable for unknown values. It adds \"`minItems: 1`\" instead, and only vaguely mentions \"an explicit 'none applicable' path\"."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"The 22/24 identical resubmits are most likely caused by your tool contract, not by model inattention.\" ... \"Only if failures persist, add one calm sentence to the system prompt\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"submit_plan rejected: missing required fields: rationale_ids (array of IDs from the rationale list), test_plan (non-empty string)\" ... \"Name the fields, give the expected type\""
+  }
+ ]
+}

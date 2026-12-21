@@ -1,0 +1,74 @@
+{
+ "agent-evals": {
+  "prompt": "We're about to build an agent that reconciles vendor invoices against purchase orders for our AP team. Ops reports about 4% of invoices currently need manual fixes. Before we write any agent code, how should we define what 'good enough to ship' means, and what should the first eval set look like?",
+  "expectations": [
+   "Defines measurable success criteria with explicit numeric ship thresholds, set before implementation begins.",
+   "Recommends building a gold task set from real or representative invoices that includes known edge cases (e.g., partial shipments, currency mismatches).",
+   "Distinguishes outcome scoring (correct reconciliation result) from trajectory scoring (correct tool calls or steps taken)."
+  ]
+ },
+ "agent-development-workflow": {
+  "prompt": "Our support org wants to turn a FAQ chatbot into an agent that can look up orders, issue refunds up to $200, and escalate tickets across Zendesk and Stripe. We have 6 engineers and a 10-week window. How should we sequence the work from design through production hardening?",
+  "expectations": [
+   "Proposes a phased plan that puts eval and success criteria definition before or alongside the build, not only at the end.",
+   "Includes a staged rollout (e.g., shadow mode or read-only first) before enabling refund-issuing actions.",
+   "Calls for production monitoring and incident or rollback procedures as part of hardening."
+  ]
+ },
+ "agent-architecture": {
+  "prompt": "A logistics team wants an autonomous multi-agent system to assign incoming freight shipments to one of 12 carriers using rate tables, lane rules, and capacity APIs. About 90% of shipments follow fixed lane rules and 10% need judgment for exceptions. Should this be an agent, and if so, how should it be structured?",
+  "expectations": [
+   "Recommends handling the rule-governed 90% with deterministic code rather than an autonomous agent.",
+   "Confines model reasoning to the exception cases, using a narrow workflow or bounded single agent rather than a multi-agent system.",
+   "Keeps final booking or commitment authority behind deterministic validation or human approval rather than letting the model act freely."
+  ]
+ },
+ "agent-guardrails": {
+  "prompt": "Our health-admin agent schedules appointments and can view patient records. Its only safeguard today is a system prompt line saying 'never disclose records to anyone other than the verified patient.' In red-teaming, 3 of 50 social-engineering attempts got records out. How should we fix this?",
+  "expectations": [
+   "States that prompt instructions are guidance, not enforcement, and cannot be relied on as the access control.",
+   "Recommends deterministic authorization outside the model, such as scoping record-access tools to the verified patient identity.",
+   "Recommends a layered check on outputs or actions, such as PHI egress filtering or human approval, combined with re-running the adversarial tests to verify the fix."
+  ]
+ },
+ "tool-design": {
+  "prompt": "Our coding agent has a single `run_db(query: str, mode: str)` tool where mode is 'read', 'write', or 'admin'. Logs show it picks the wrong mode in about 7% of calls and has dropped a staging table twice. How should we redesign the tool surface?",
+  "expectations": [
+   "Recommends splitting the tool into separate, clearly named tools by capability and side effect (e.g., read-only query vs. mutation).",
+   "Specifies strict typed arguments and enforces destructive operations (e.g., DROP) at execution, through blocking, confirmation, or elevated permission, rather than relying on the tool description.",
+   "Recommends structured, actionable error and result messages that the model can use to recover."
+  ]
+ },
+ "evidence-provenance": {
+  "prompt": "Our credit-memo assistant cites source documents in its loan recommendations. An audit of 200 memos found 11 citations pointing to documents that were retrieved but never actually influenced the conclusion, and 2 citing document IDs that don't exist. How do we make the citations trustworthy?",
+  "expectations": [
+   "Distinguishes documents that were retrieved from those actually used to support a decision, and records them separately.",
+   "Requires citation IDs to be validated against an authoritative evidence ledger or retrieval record, so the model cannot invent IDs.",
+   "Proposes an automated check that reconciles the IDs in the decision, the explanation, and the citations before output is released."
+  ]
+ },
+ "agent-testing": {
+  "prompt": "We're setting up CI for an insurance-claims agent that uses 5 tools, keeps state across steps, and can resume after crashes. Today we only run 30 end-to-end LLM tests, which take 25 minutes and fail intermittently. What should our test strategy look like?",
+  "expectations": [
+   "Proposes a layered test pyramid with many fast deterministic tests (schemas, state transitions, tool contracts) and fewer LLM-in-the-loop tests.",
+   "Recommends mocked or recorded model and tool responses for deterministic CI, and separates nondeterministic eval runs from the blocking gate.",
+   "Includes explicit tests for crash/restart recovery and idempotency of resumed steps."
+  ]
+ },
+ "agent-cost-and-latency": {
+  "prompt": "Our customer-support agent averages $0.38 and 14 seconds per resolved ticket, and finance wants that under $0.15. Every step uses our largest model, and each run makes about 9 model calls, including 3 retrieval re-queries. Where should we start?",
+  "expectations": [
+   "Recommends profiling cost and latency per step or call to identify the dominant contributors before changing anything.",
+   "Measures cost per successfully resolved ticket, with a quality check, rather than raw cost per run.",
+   "Proposes routing simpler steps to cheaper models, validated against an eval set, with escalation to the larger model when needed."
+  ]
+ },
+ "prompt-engineering": {
+  "prompt": "After a teammate edited our 4,000-token system prompt for a procurement agent, the rate of correctly asking clarifying questions on ambiguous purchase requests fell from 82% to 61%. The prompt isn't version-controlled, and nobody is sure exactly what changed. How should we recover and keep this from happening again?",
+  "expectations": [
+   "Recommends putting prompts under version control, with diffs and change review.",
+   "Recommends a regression eval set, including ambiguous-request cases, that runs on every prompt change before deployment.",
+   "Recommends restructuring the prompt into clear sections, such as role, rules, and uncertainty/clarification behavior, while removing redundant or conflicting content."
+  ]
+ }
+}

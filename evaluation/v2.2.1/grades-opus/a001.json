@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Build a **deterministic assignment pipeline** for the 90% and a **single tool-using agent** for exceptions"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "**2. Exception agent (single agent, narrow tools).** ... Splitting it across agents adds coordination overhead and failure modes without clear benefit."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "It does not write directly. It passes through a policy validator. ... Anything above the autonomy limit goes to a human with the agent's recommendation pre-filled."
+  }
+ ]
+}

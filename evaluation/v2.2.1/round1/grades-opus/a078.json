@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "**Build the eval set first:** about 150–300 real, anonymized past tickets, labeled by Support with the correct action and outcome."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "The agent runs on live traffic but **takes no actions**. It proposes, and human agents act as usual."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Finish runbooks: how to kill each capability, how to reverse a bad refund batch, and who is on call."
+  }
+ ]
+}

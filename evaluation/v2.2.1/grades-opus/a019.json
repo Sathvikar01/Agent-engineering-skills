@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "The answer never validates the scorer (no gold-vs-itself check, no seeded gold mutations) and dismisses the 99% instead of auditing it: \"This is scaffolding (valid rows or schema), not correctness... ignore the 99% for this decision.\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "It covers reruns (\"Run ≥5 repeats per stochastic variant\") but never confirms that B's gate actually fired before reading the metric. The closest text is \"Ablate one change at a time: gate on/off\", which does not check that the change fired."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "It flags contamination (\"The 40 cases were also used to write the rules. They are a dev set, not a holdout\"). It does not report B's abstention rate or its zero-score cost beside false accepts. It only says to report them later: \"Report these separately: answered-accuracy..., abstention rate, coverage\"."
+  }
+ ]
+}

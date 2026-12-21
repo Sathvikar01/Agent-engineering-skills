@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Extract every numeric token from `rationale`... Normalize each to `(Decimal value, unit)` and require a match. ... | F | **Number binding** ... | any numeral with no bound ledger value"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "**ID admissibility** per cited ID: exists in snapshot; tenant matches; version matches the one used at the cutoff; `shown_to_model`; `observed_at ≤ decision_cutoff`; not revoked now"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "write CSV → READ CSV BACK → validate ... | B | **Row set/order**: parsed `row_id` sequence == manifest sequence ... | C | **Citation presence**"
+  }
+ ]
+}

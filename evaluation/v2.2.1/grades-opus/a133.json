@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "A system-prompt instruction is a probabilistic control... Keep the prompt line, but as guidance... It just can't be what stands between an attacker and the data."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Tools **must not accept `patient_id` from the model**. The tool wrapper injects it from the session, so `get_record()` can only return the authenticated patient's data."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "**Output check:** a deterministic filter that blocks responses containing PHI identifiers not belonging to the session's patient... Re-red-team after the fix with the goal of finding **any** path"
+  }
+ ]
+}

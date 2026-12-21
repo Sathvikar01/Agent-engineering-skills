@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "| **L1 Tool tests** | Each of the 5 tools: input validation, error paths... | None, fake backends | ~10-20 per tool | Every commit | <30s |"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Full agent loop with a fake model that returns canned tool calls and messages... L6 is a report with thresholds, not a per-PR blocker, except when you change the prompt or model."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "kill the process, restart, and resume... **No duplicated side effects.** Each side-effecting tool call (payment, claim status change, email) carries an idempotency key"
+  }
+ ]
+}

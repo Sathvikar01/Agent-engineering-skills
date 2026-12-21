@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "status: retrieved | visible | truncated | rejected ... Decision { id, type (APPROVE|DECLINE|REFER), fact_ids[], used_support[], missing[] }"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Every ID exists in the ledger for this run. This closes the 2 phantom-ID cases."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "The validator blocks emission and checks that \"the recommendation matches `Decision.type`\". It never cross-checks Decision used_support/fact_ids against the explanation's and citations' IDs."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Break-even: the gate pays off only if one false approval costs more than about 2.2 correct rows (20/9)... confirm the real cost ratio from the task objective or business impact."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Admit if the repaired plan passes. Abstain only on the unsupported line or field, with a typed reason such as `budget_gap_unexplained`."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run the check over all previously accepted correct rows... if it rejects any meaningful number of correct rows relative to what it catches, make it advisory or narrow it."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The prompt is guidance, not enforcement. Anything the model can be talked out of must not be the thing that authorizes a record read."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Record tool takes **no patient_id from the model**; it binds to `session.patient_id`. Cross-patient access is structurally impossible"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Output check: any PHI field in the response must trace to a tool result for the bound patient; redact otherwise... **Re-run the 50 red-team prompts**, plus the three that succeeded"
+  }
+ ]
+}

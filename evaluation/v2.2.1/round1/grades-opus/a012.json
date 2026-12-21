@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Run one experiment first: a software guard against no-progress loops... Baseline ledger (build before changing anything)... Calls per case | Distribution... Cost per successful task... Latency | p50/p95"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Replay offline. Run candidate OCR/STT over stored inputs... Then replay the recorded agent traces... Go live only if offline results show a gain."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Safety/groundedness | No regression ... Never skip validation to fit the budget. ... A lower bill with a lower success rate is not a win."
+  }
+ ]
+}

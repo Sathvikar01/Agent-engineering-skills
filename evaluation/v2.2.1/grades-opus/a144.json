@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Prompt lives in the repo as a file (`prompts/procurement/system.md`) with required review. No editing in a console or doc. ... Split into sections ... so diffs are readable."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Run the frozen suite on every prompt PR. Block merges that fail the gates below. [suite includes] Ambiguous requests (about 150): missing quantity, vendor, budget..."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Modular prompt | Split into sections (role, clarification, tools, output) so diffs are readable. ... Delete the contradictory clause rather than overriding it."
+  }
+ ]
+}

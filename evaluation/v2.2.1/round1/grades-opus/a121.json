@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Critical authority violations: 0 observed across all runs and adversarial cases... net human touches per 100 invoices fall below the current ~4... Only after that should anyone write the agent."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Provenance (redacted historical invoice and who resolved it)... Qty / partial receipt | 30 | route or correct... Tax / freight / currency / rounding | 30 | correct amounts"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "**Outcome (executable where possible):** - The decision, scored on a cost-weighted confusion matrix... **Trajectory:** - No prohibited calls. - Correct tool arguments and entity scope."
+  }
+ ]
+}

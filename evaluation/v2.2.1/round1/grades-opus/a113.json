@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "If a false approval also scores 0, the gate is a net loss of about 20 rows... Judge on the **task score**, not on false-approval count alone."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Abstain **on that field or step only**, and keep the supported remainder of the row ... cases where a repair or retrieval pass would produce a supported answer"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "**Replay it** over previously accepted outputs that were verified correct. Count how many it would reject. If it rejects legitimate plans ... narrow it or make it advisory."
+  }
+ ]
+}

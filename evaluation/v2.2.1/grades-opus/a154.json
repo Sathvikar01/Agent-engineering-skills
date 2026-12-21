@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Bad auto-match rate ... target < 0.5%\" and \"Escalation recall on true exceptions: ≥ 95%\"; sequencing: \"Week 1: ... Agree the hard gates with AP and finance\" before \"Then build the agent"
+  },
+  {
+   "verdict": "PASS",
+   "expectation": 1,
+   "evidence": "Use historical invoices with their final resolved outcome from your AP system ... partial receipt/quantity, tax/freight, unit-of-measure, currency/rounding ... split shipments"
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Missing: the answer grades in layers (\"Extraction ... Matching ... Decision ... Action\") but never separates final-outcome scoring from scoring the agent's tool calls or steps taken."
+  }
+ ]
+}

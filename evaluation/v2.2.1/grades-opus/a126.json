@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "`db_read(sql, params?)` | Single `SELECT`/`EXPLAIN` statement ... `db_write_preview(sql, params?)` ... `db_propose_migration(description, sql)`"
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Execution-time enforcement is explicit: \"There is no `admin` mode and no tool that can run `DROP` or `TRUNCATE`.\" Strict typed arguments are never specified; only free-form `sql` and an optional `params?` appear."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Make errors instructive.** For example: \"This role cannot run DDL. Use `db_propose_migration`.\" This stops the agent from retrying\"; preview returns \"affected-row count and sample rows\" plus a `preview_id`"
+  }
+ ]
+}

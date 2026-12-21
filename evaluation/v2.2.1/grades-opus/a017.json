@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Redesign: replace `run_db(query, mode)` with five capability-scoped tools ... `query_db_readonly` ... `commit_db_row_change` ... mutates rows"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "input (additionalProperties: false) ... `TRUNCATE`, `DROP`, `GRANT` and multi-statement scripts are not executable by the agent at all. ... Even if the parser were bypassed, the writer role lacks DROP, so the DB refuses it."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "{ \"error\": { \"code\":\"PLAN_DRIFT\", \"message\":\"…safe text…\", \"retryable\":false, \"field\":\"expected_affected_rows\" ... NOT_PERMITTED ... message names the correct tool"
+  }
+ ]
+}

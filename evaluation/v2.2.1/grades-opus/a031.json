@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Partial only: \"Keep the advisor only if it feeds routing, triage, or measurable investigator quality. Otherwise remove it.\" No deterministic or no-helper control is set for each helper, and no removal-within-noise rule. Router test runs the other way: \"Keep keyword routing only if it matches or beats the classifier\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Missing. The answer proposes \"Route on the advisor's output, or on a small classifier... that returns a label and a confidence score\". It does not mention one model choosing among typed tools, or a verifier that accepts legal outputs unchanged and returns exact violations."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "The trigger is model-based, not deterministic: \"the investigator runs only on low-confidence, high-stakes, conflicting-signal, or missing-info cases\". The evidence bar is agreement \"on your target rate\", not proof that triggered-only output equals running it on every case."
+  }
+ ]
+}

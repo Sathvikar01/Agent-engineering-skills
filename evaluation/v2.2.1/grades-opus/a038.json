@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Put the prompt in git as a plain file... Changes happen through pull requests with a required reviewer. ... That makes edits reviewable and diffs readable."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Build 100-200 labeled procurement requests, with extra weight on ambiguous ones... Run the evals on every prompt change. Block merges if clarification accuracy drops"
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Break it into labeled sections (role, tools, clarification policy, approval rules, output format) — no recommendation to remove redundant or conflicting content; conflicts mentioned only as possible culprits"
+  }
+ ]
+}

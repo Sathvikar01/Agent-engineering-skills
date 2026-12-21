@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Test that code deterministically, scripting the model. Reserve real model calls for the small set of things that only a model can get wrong: tool selection, extraction, grounding, abstention."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Mocks are covered (\"Scripted model: a queue of canned responses per test\"), but evals are not kept out of the blocking gate: \"eval slice (when prompt, model, tool schema or retrieval change) | Blocking when triggered\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Crash before/after effect commit, before receipt persisted | Recovery | Fault injection on a durable fake/sandbox; reconcile before replay ... A key/payload pair commits at most one effect."
+  }
+ ]
+}

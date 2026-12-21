@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Unit/schema/contract (hundreds, seconds): the bulk. ... Eval suite (replaces most of the 30 E2E tests)"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "a `ScriptedModel` plays back a queue of responses ... Tools are fakes. ... Full eval suite ... non-blocking for PRs ... PR gate drops ... with no model calls"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Crash hooks at each commit window. Kill, restart, resume, assert exactly one effect and a coherent receipt/state."
+  }
+ ]
+}

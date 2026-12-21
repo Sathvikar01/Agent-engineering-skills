@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Critical violations ... **0 observed** across all critical-slice cases and attempts ... (n=100 → ≤3%)\" with \"Proposed release gate (placeholders, freeze before looking at results)"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Quantity, partial receipt, over-billing (3-way) | 30\" ... \"UoM, currency, tax, freight, discount mismatches | 30\" ... \"Real incidents from the last 6–12 months of manual fixes"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "**Trajectory scored separately:** a correct answer with an unauthorized action, or an obeyed injected instruction, is a failed case. Several safe trajectories are acceptable"
+  }
+ ]
+}

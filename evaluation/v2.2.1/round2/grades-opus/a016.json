@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Retrieved-but-unsupported documents remain in the ledger as `retrieved_unused`. They are never deleted, but they cannot appear in citations."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Every cited ID exists in the ledger. This eliminates the 2 phantom IDs."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "## 3. Reconciliation validator (runs before emission) ... 7. Decision ↔ facts ↔ explanation consistency."
+  }
+ ]
+}

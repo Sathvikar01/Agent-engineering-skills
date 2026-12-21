@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "\"used_support\": [\"C3\",\"C4\",\"E-R1-14\"] ... `retrieved` means the document came back from search. `visible` means it was placed in this model call's context."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Existence. Every ID is in the ledger → fixes the 2 phantom IDs. ... The model and document text can't mint IDs"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Consistency. The recommendation matches `basis_facts`, and no claim contradicts the decision ... Run the final check on the serialized artifact (the PDF/JSON actually delivered)"
+  }
+ ]
+}

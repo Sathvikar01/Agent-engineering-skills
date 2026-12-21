@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Start by measuring where the $0.38 goes... You can't pick the right lever without per-step data. ... Per-call: role, model, input/cached/output tokens, latency | Shows which of the 9 calls carry the cost"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Cost per success should include spend on failed and escalated runs. Also define \"resolved\"... and set quality floors now: resolution rate, groundedness, safety and escalation mix."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Likely cheap-model candidates are intent classification... can be evaluated against a gold set. ... Escalate to the larger model on validation signals (failed groundedness check, schema failure..."
+  }
+ ]
+}

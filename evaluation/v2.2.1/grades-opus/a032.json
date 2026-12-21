@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "**Four states, kept distinct:** retrieved, model-visible, used and rejected. ... Decision { id, type, facts[], used_support[], missing[], rule@version }"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Cited ID exists in this run's ledger. Reject guessed or unknown IDs."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Deterministic checks (block on failure): ... Recommendation, explanation text and cited IDs agree with each other."
+  }
+ ]
+}

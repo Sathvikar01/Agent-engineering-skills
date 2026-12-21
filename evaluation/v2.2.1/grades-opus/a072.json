@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "**Move discovery into code.** Dimensions come from the scope-definition schema plus the warehouse columns, not from the model. / <scope_diff>: ... Region filter differences appear here."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Tag each as exactly one of: - requirement ... - background ... - hypothetical ... Only requirements become constraints."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Freeze a baseline from current production traces, including the failing ones, and run each case at least 5 times per variant. ... Ship 2.0.0 only if all of these hold on paired runs against the baseline"
+  }
+ ]
+}

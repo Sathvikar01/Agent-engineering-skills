@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "each helper (advisor, router, investigator) beating its control, or being removed\" and \"Remove if the no-advisor control matches within noise on verified outcome and cost."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Replace with one model call that chooses among typed tools or prompt-sections. Run it inside a verifier that accepts any legal output unchanged and rejects an illegal one with exact violations."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Put it behind a deterministic trigger (below) and show the output equals running it on every case."
+  }
+ ]
+}

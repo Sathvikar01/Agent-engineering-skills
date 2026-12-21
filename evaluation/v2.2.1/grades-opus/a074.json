@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Closest text: \"Gate at hour 7: output file exists, is schema-valid, and covers every input item.\" The answer never archives that output or designates it as the contingency release to improve from."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Closest text: \"Record config, model version, and results as the baseline\" and \"KEEP only if the target metric improves and no critical slice regresses.\" There is no replayed or hash-checked baseline and no keep rule for noise."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Closest text: \"Don't merge two experiments at the same time\". Missing: one full live build run, target-branch and artifact-hash checks, an agent tooling check, an independent review, and post-freeze expected-failure tests."
+  }
+ ]
+}

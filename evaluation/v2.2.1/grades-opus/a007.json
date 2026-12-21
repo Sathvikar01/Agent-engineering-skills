@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Router: \"if the generalist matches the specialists within noise, delete the specialists and the router.\" Advisor: \"Remove it if the no-advisor control matches within noise.\" Investigator: \"If the fixed pipeline matches within noise, remove the agent loop.\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"Replace it with one model that selects among typed tools or modes... The verifier accepts any legal output unchanged and rejects an illegal one with exact violations.\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Place a cheap deterministic trigger in front of it.\" and \"Trigger equivalence: untriggered outputs equal the full-run outputs within the materiality threshold, with a stated recall target.\""
+  }
+ ]
+}

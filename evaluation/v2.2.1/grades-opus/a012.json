@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "First, remove rejected resubmissions and no-progress turns. ... Cost per successful case falls. Report calls per case before and after ... p95 latency is no worse."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Do not run OCR or speech-to-text live yet. Replay recorded traces offline first, and go live only if the replay shows a benefit."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Keep a change only if success, safety, groundedness, and p95 hold. ... Never skip validation to fit the budget."
+  }
+ ]
+}

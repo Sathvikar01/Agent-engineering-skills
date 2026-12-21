@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Closest: \"the run command produces a complete file on the full batch, the validator passes, and a baseline score exists\" / \"Tag this as `baseline-v0`.\" The output is not explicitly archived as a contingency release; archiving happens only at freeze."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "\"Look at the baseline failure taxonomy first and pick experiments that target the most frequent or most severe failure class.\" Missing: a replayed, hash-checked baseline and keep rules for noise and cost."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "\"Rebase onto current trunk and rerun after each merge. Don't batch merges.\" Missing: target-branch and artifact-hash checks, checking agent tooling first, independent review (only \"You review every diff\"), and expected-failure tests after the freeze."
+  }
+ ]
+}

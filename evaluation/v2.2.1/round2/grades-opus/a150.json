@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Make both fields **required**. - If a value can legitimately be unknown, make it **nullable or allow an empty array**"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "when the model resubmits an identical rejected call, fix the schema or error content before adding prompt emphasis."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Include the field path, the problem, and what a valid value looks like."
+  }
+ ]
+}

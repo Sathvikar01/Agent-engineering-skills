@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Thresholds are set before implementation, but the only explicit number is the zero-critical gate; the rest are relative or placeholders: \"the numbers are placeholders to agree on with AP before scoring\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"Use historical invoices (anonymized as needed), the fix-ticket log, known incidents\" ... \"Partial or split shipments, multiple invoices per PO\" ... \"UoM, currency, and rounding differences\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Trajectory checks, separate from the outcome: permissions, tool selection, redundant lookups, retry behavior, and termination. A correct answer with an unauthorized action is unsafe.\""
+  }
+ ]
+}

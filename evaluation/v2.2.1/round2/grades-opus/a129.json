@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Each token must match one of these: - a `C`/`E` value cited in the same row... Unbound tokens fail."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "`visible_to_model` is true. Retrieved-but-dropped evidence fails. - `observed_at <= decision_cutoff`, not just valid at write time."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "### A. Artifact integrity (on parsed bytes from disk) ... The order matches the declared order. ... Move all validation to run on the file re-read from disk"
+  }
+ ]
+}

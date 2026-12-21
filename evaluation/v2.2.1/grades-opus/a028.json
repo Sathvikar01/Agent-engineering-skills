@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Fields are made required (\"required\": [\"goal\", \"steps\", \"rationale_ids\", \"test_plan\"]), but nothing makes them nullable when the value is unknown; it uses minItems: 1 instead."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Don't add the capitalised warning. The 22/24 identical resubmissions point to a tool contract that contradicts itself, and shouting in the prompt won't resolve that."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "{\"field\": \"rationale_ids\", \"problem\": \"missing\", \"fix\": \"Provide ≥1 ID from list_rationales\"}"
+  }
+ ]
+}

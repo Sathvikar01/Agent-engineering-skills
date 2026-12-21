@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Every field the validator needs must be `required`. If the value can legitimately be unknown, make it nullable or allow an explicit empty value"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "A 22/24 identical-resubmission rate points to a contract defect, not a model-attention problem... 5. Only then consider prompt text"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Make the error say which field failed, why, and what a valid value looks like. ... \"violations\": [{\"field\": \"rationale_ids\", \"problem\": \"missing\""
+  }
+ ]
+}

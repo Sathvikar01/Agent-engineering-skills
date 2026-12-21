@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Split into separate tools, each backed by its own DB role ... `db_query(sql)` | SELECT/EXPLAIN only ... `db_modify_rows(op, table, ...)` | Structured INSERT/UPDATE/DELETE"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "avoid raw SQL and take typed arguments ... Rules enforced in code ... If the agent never holds a DDL-capable credential, it cannot drop a table ... Prompt guidance ... is not a safeguard."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Actionable but not structured: the only error example is a prose string, \"`db_query` accepts SELECT only. For schema changes, call `db_propose_migration`.\" No structured error format (fields/codes) is specified."
+  }
+ ]
+}

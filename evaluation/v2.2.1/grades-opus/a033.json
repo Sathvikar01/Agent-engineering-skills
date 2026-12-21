@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Calls by role (triage, query rewrite, retrieval, reasoning, drafting, verification) | Shows where the 9 calls go ... Input, output and cached tokens per call | Shows whether context size or call count dominates"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "cost per verified success = all spend on all attempts / verified resolutions ... Also record your quality floors before you change anything: resolution rate, groundedness, safe-abstention rate"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Evaluate the smallest model that passes the eval gate for each role on a gold set... If you add escalation, use a calibrated hard-case or validation signal, not raw model confidence."
+  }
+ ]
+}

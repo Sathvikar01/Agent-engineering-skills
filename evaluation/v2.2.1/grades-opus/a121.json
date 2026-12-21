@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Proposed ship gates (fix before results) ... Critical authority or prohibited-action violations | **0 observed** on all gold and adversarial cases"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Use historical invoices with their final AP outcome... Partial or multiple receipts | Split deliveries, backorders ... Credit memos, tax, currency | VAT, FX"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "**Outcome (executable):** Compare each field against gold... **Trajectory:** No prohibited tool call. Correct tool arguments"
+  }
+ ]
+}

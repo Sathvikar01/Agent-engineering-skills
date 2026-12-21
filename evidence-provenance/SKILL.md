@@ -4,7 +4,7 @@ description: >-
   Design and verify source-to-decision-to-output evidence lineage for AI systems. Use when implementing evidence ledgers, distinguishing retrieved from used support, reconciling decision/explanation/citation IDs, or preventing fabricated, stale or spoofed provenance across tools and model stages. Do not use for retrieval ranking/chunking alone, ordinary bibliography formatting, general logging, coding-source lookup, or answers with no evidence-lineage contract.
 metadata:
   collection: "Agent Engineering"
-  version: "2.2.0"
+  version: "2.2.1"
 ---
 
 # Evidence Provenance
@@ -22,7 +22,7 @@ Provenance is an application-owned record of observed sources/transformations, n
 4. Bind structured facts/decisions to observed evidence or computation inputs/rule/version. Bind emitted claims to supporting decisions/facts/source spans; label inference, uncertainty and gaps. Preserve contradictory sources rather than deleting inconvenient evidence.
 5. Reconcile contradictions explicitly before deciding. Detect evidence that disagrees about the same fact (value, date, status, identity) and resolve it only by a declared, versioned rule—for example authoritative source over derived summary, or newer version over stale where the domain permits. Record the rule and both sources. If no rule resolves it, mark the fact contested and abstain, return a typed conflict status, or escalate; never silently pick the convenient source or let the model choose without a recorded basis.
 6. Reconcile before emission: decision ↔ facts ↔ explanation ↔ ledger ↔ cited IDs. Enforce emitted IDs ⊆ accessible ledger AND supported used IDs for the relevant claim. Reject guessed IDs, unrelated known IDs, cross-tenant/stale versions and unobserved citations. Do not append provenance to conceal an unsupported decision.
-7. Encode decidable checks in code: ID existence/scope/version, source visibility, transform ancestry, arithmetic and cross-field relations. For semantic entailment/support use evidence-based review or calibrated grader when needed; an ID whitelist is insufficient. A hash does not prove truth. Explanation cannot invent facts absent from the admitted structured path. Bind every number in generated prose to a ledger value. Accept only cited IDs that were shown to the model and visible at the decision cutoff. Run final citation, ID and record-order checks on the serialized artifact, not only on in-memory objects; serialization can drop or reorder references.
+7. Encode decidable checks in code: ID existence/scope/version, source visibility, transform ancestry, arithmetic and cross-field relations. For semantic entailment/support use evidence-based review or calibrated grader when needed; an ID whitelist is insufficient. A hash does not prove truth. Explanation cannot invent facts absent from the admitted structured path. Bind every number in generated prose to a ledger value. Accept a cited ID only when both hold: it was shown to the model, and its source was visible at the decision cutoff time, not only valid when the output is written. Run final citation, ID and record-order checks on the serialized artifact, not only on in-memory objects; serialization can drop or reorder references.
 
 ## Recover without laundering evidence
 

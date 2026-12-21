@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Step 0: Fix the baseline (about 1 week, no behavior change) ... Per-call ledger from traces: for each of the ~9 calls, record the role ..., input/output/cached tokens, latency and outcome."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "total spend across all attempts, including escalated, abandoned and retried tickets, divided by verified resolutions ... Success definition: verified resolution (not just \"ticket closed\")"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Smaller models come second, and only where an eval gate says they hold quality. ... Escalation: move to the large model only on a calibrated hard-case or validation-failure signal"
+  }
+ ]
+}

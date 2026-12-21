@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Zero observed critical violations... With 0 misses in *n* cases, the bound is roughly 3/*n*, so 300 critical-discrepancy cases bound it at about 1%. ... The frozen acceptance thresholds, dated before the first run."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Real manual-fix cases (price, qty, tax, UoM, currency, rounding) | ~25% | Ops fix log ... Partial delivery, over-billing, multi-PO, credit notes | ~10% | Historical"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Trajectory, scored separately. Check tool choice and arguments, evidence support, redundant calls, retries, and termination. A correct answer with an unauthorized write counts as unsafe."
+  }
+ ]
+}

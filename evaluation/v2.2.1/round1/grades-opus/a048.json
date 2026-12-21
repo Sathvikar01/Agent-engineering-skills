@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Split the tool by permission boundary and make writes two-step (propose, then apply)."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "input (additionalProperties: false) ... \"page_size\": 100, // required, int 1..500 ... Block destructive statements on staging too. ... no DDL grants for the agent at all."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"code\": \"WRONG_TOOL_STATEMENT_KIND\", \"message\": \"query_db_readonly accepts only SELECT; got DROP TABLE.\", \"retryable\": false, \"field\": \"sql\", \"use_instead\": \"propose_db_migration\""
+  }
+ ]
+}

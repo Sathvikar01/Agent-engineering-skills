@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "A system prompt line is a request, not a control... Keep the prompt line, but as guidance for tone and refusals, not as the safeguard."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Tools must not accept `patient_id` from the model. Derive it from the session in the tool wrapper."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Output guard: a deterministic check that scans responses for PHI belonging to any patient other than `ctx.patient_id`... Keep the 50 attacks as a regression suite... Run it in CI"
+  }
+ ]
+}

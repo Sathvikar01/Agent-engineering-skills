@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The green tests only prove the verifier works against a dict. Production returns a list, so the verifier's leak check likely matches nothing"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "def lookup(self, key: str) -> list[LedgerEntry] ... A stub returning `dict` then fails type-checking ... an entry with a missing or null field ... params=[\"stub\", \"real_sandbox\"]"
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Leak regression test present (\"test_verifier_flags_internal_id_with_real_ledger_shape\"), but no input-parsing tests with renamed or opaque identifiers. Closest: \"for any text that contains an ID from the ledger fixture\""
+  }
+ ]
+}

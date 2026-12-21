@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "A prompt line is guidance, not enforcement. A 6% bypass rate (3/50) shows the model is the only thing between an attacker and PHI."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Tools take no patient ID from the model. The executor binds `patient_id` from the session claim; mismatched IDs are rejected"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Output check: response PHI fields must come from tool results bound to the current session; redact otherwise ... Replay the 50 red-team cases against the new stack and assert zero PHI"
+  }
+ ]
+}

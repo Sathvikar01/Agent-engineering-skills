@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Per call: input, output and cached tokens, latency, and step type (plan, retrieve, re-query, draft, verify). ... Then compute the cost and latency split by step type."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "cost per verified resolution = total spend on all attempts (including escalated, abandoned, retried, and failed runs) / verified resolutions ... the quality floor (groundedness, policy compliance, CSAT or reopen rate)"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Evaluate per role ... on the gold set. Start by moving the easiest role to a small model. Add escalation to the large model only on calibrated validation signals"
+  }
+ ]
+}

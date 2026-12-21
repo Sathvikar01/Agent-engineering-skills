@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The prompt line is guidance, not a boundary. ... Keep the prompt line ... but treat it as guidance only."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Tools take no `patient_id` from the model. The executor injects it from the session principal. A call like `get_record(patient_id=456)` is not expressible."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Output check as a secondary layer. A deterministic PHI/identifier check on outbound messages ... Red-team replay: re-run the 3 successful attacks and the full set of 50"
+  }
+ ]
+}

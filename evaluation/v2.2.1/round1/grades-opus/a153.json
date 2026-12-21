@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Gold must score 100% against itself. Seeded mutations of gold ... must each lose points. Have a reviewer write the expected outcome blind for ~30–50 rows, then compare with the scorer."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Run baseline and B ≥5 times each on identical cases... report the baseline's rerun spread. | If it abstained on ~0 rows, this is a void run... Count the rows it touched before reading any metric."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Flags that the 40 cases informed the design (\"The cases are contaminated\") and asks to report \"Abstention rate, with its estimated review cost\" and \"False-accept rate\". It never says the 40 cases may not represent real inputs; the representativeness check applies only to the new holdout."
+  }
+ ]
+}

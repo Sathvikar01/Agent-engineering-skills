@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Every input gets a valid record, using `review-needed` where the decision can't be made safely. ... Archive it: save the output file, record its SHA-256, and tag the commit. This is your fallback release."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "the baseline hash to replay before editing; ... one measured failure class per agent, from the taxonomy ... Keep a change only if it beats repeated-run noise, passes the regression set, adds no new failure class, and stays in budget"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "run the entire integrated build live, end-to-end, at least once ... After each merge, check the target branch and the hash of the produced artifact ... Convert every remaining weakness into a strict expected-failure test. Don't patch them."
+  }
+ ]
+}

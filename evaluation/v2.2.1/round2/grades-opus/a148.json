@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "This is not accuracy... The scorer is unvalidated until gold scores 100% against itself, seeded mutations (wrong status, field, order, citation) each lose points, and a blind human audit agrees with it."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "You need repeated baseline reruns to get the spread.\" and \"It is also unconfirmed that the gate fired at all (how many rows did it touch?)\" plus \"Gate-fired count"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "The 40 cases were used to write the rules, so they are design data, not a holdout. Whether they represent the real input distribution is unknown.\" and \"Abstention rate and its estimated cost / False-accept rate, by severity"
+  }
+ ]
+}

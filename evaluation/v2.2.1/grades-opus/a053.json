@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Extract every numeric token from the prose... Value in the **cited** evidence of that row | Pass if it matches... Anything else | **Fail the row** with the offending token"
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "\"Every ID exists in the evidence snapshot for this run, not in the live store.\" It never limits IDs to those shown to the model or visible at the decision cutoff."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "\"Checks (all run on the file as parsed from disk)\" covers citations and IDs, but row order is never checked. It compares the row set (\"set(r[\"rec_id\"] for r in rows) != manifest.rec_ids\"), and only the header is checked \"in order\"."
+  }
+ ]
+}

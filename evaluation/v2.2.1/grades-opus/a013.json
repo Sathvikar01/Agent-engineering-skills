@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "The answer has no gold-against-itself check and no seeded gold mutations. Closest text: \"Hand-check about 20 rows, including passes, failures, and abstentions, and confirm the score matches what a human would say.\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Repeated reruns are covered (\"Do at least 3-5 runs each on the same rows... Report the mean and spread per variant.\"), but the answer never checks that B's abstain gate actually fired before reading the metric."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "It flags design contamination (\"The rules were written on the same 40 cases... The number measures fit, not generalization.\") but never says the 40 may not represent real inputs. It doesn't quantify what abstentions cost under the zero-score rule next to false accepts."
+  }
+ ]
+}

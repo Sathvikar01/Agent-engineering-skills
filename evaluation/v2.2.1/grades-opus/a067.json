@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The first deliverable is one valid output record for every input, archived as the contingency release. ... Archive the output and its SHA-256 as the contingency release."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Each begins by replaying the frozen baseline output and confirming the hash matches ... one failure class from the taxonomy ... gain exceeds repeated-run noise ... regression set passes ... cost and latency stay within budget"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run the full integrated build live, not mocked ... After each merge: check the target branch ... compare the output hash ... Preflight before any agent dispatch ... Independent review ... strict expected-failure tests"
+  }
+ ]
+}

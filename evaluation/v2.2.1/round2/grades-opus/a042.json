@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Every input yields exactly one valid output record. ... Archive the output file and its SHA-256 as the **contingency release**. This is your floor."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "starts from the replayed baseline hash ... Classify every failure by its **earliest root cause** ... keep a change only if it beats repeated-run noise, passes the full regression set ... stays inside the cost budget"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run the complete build live ... at least once before freeze; After each merge, check the target branch state and the artifact hash; verify that its tools, skills, credentials; Record every known weakness as a strict expected-failure test"
+  }
+ ]
+}

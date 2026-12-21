@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "**Prompt in git**, as a file (e.g., `prompts/procurement/system.md`) with PR review, CODEOWNERS, and a changelog."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "**CI eval gate** on any prompt PR: deterministic assertions plus rubric, paired repeated runs on the (a) targeted cases and (b) fixed regression set. Merge only if improvements exceed noise"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "**Restructure the 4,000 tokens**... Separate by responsibility: | Role and scope | ... | Clarification rule | ... Remove redundant or contradictory clauses."
+  }
+ ]
+}

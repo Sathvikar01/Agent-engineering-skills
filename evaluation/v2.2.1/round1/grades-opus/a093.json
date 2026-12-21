@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Nothing new gets built until one complete, valid output file exists for every input. ... Archive it as `release/contingency/` with its SHA-256. This is the fallback you ship"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Before editing anything, replay the frozen output and confirm its hash matches. ... Failure class (earliest root cause, from the baseline) ... beats repeated-run noise ... regression set passes ... inside the cost and latency budget"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "By H8, run the full integrated build live at least once ... Merge one at a time ... confirm the produced artifact hash ... check the target branch state ... Check the agents' prerequisites ... Get one independent review ... strict expected-failure test"
+  }
+ ]
+}

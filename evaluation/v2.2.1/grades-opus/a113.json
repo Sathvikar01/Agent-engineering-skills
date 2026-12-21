@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Judge by the **net task score**, not the false-approval count: `R·correct − P·false_approvals`... Don't use the 13→4 improvement as the success metric on its own."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "abstention should be scoped to the smallest unsupported unit (field, cell or step), and a concrete supported answer beats a broad fallback. A row with one unsupported budget line shouldn't zero out the supported rest."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run every previously accepted and correct plan through the check. Any legitimate plan it rejects means the check must be narrowed or become advisory."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Log per call: step name, model, input/output tokens, cached tokens, latency, and cost. Then rank steps by share of total cost and latency."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Every change below should be gated on it, because the goal is cost per *resolved* ticket, not per run."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Move the classification, rewriting, and grading steps to a small model, and A/B each step against the eval set individually. ... a confidence or verifier signal escalates hard tickets to the large model."
+  }
+ ]
+}

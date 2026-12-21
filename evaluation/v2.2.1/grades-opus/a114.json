@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Read, preview and commit are separate tools for writes, where risk differs."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "input (strict, no extra fields) ... Enforcement lives in the database role, not just the tool. ... The write tool's role has no DROP/TRUNCATE/ALTER privileges."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"retryable\": false, \"field\":\"sql\", \"details\":{\"affected\":48210,\"cap\":1000}, \"next_step\":\"Narrow the WHERE clause or use propose_db_migration for bulk changes.\""
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Four distinct states: retrieved candidates, model-visible context, used support, and rejected or conflicting evidence."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Every cited ID exists in this run's ledger. Unknown IDs are rejected, which eliminates the 2 fabricated IDs."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Reconciliation validator (runs before emission) ... Cross-field consistency holds: recommendation ↔ decision ↔ facts ↔ narrative ... Every cited ID must be attached to at least one claim."
+  }
+ ]
+}

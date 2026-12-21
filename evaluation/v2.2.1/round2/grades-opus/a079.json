@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "`git init` a prompt repo... No console edits. Pull-request review is required, with the prompt owner as reviewer. | diff it against the current prompt"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "CI gate for every prompt change... fixed regression set that already passed... Cases to include: ambiguous requests (missing quantity, ambiguous vendor, \"same as last time\")"
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Removing redundant content is explicit: \"trim the prompt well below 4,000 tokens by deleting redundant or contradictory clauses\". Sectioning is only implied by an ownership table (\"Role, scope, output contract, stop rules | System prompt\"); it never says to reorganize the prompt into distinct sections."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "\"Gold must score 100% against itself.\" / \"Seeded mutations (wrong status, field, order, citation) must each lose points.\" / \"Run a blind audit of about 50 outputs... Compare that with the scorer's verdicts.\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"Rerun the baseline at least 5 times, not once.\" / \"Confirm B's gate fired. Count the rows it touched... If it touched none, the run is void rather than a null result.\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"They are design data, not a holdout... Treat them as contaminated and possibly unrepresentative.\" / \"Report exact match over all eligible rows (abstain = miss) and also accuracy-on-answered, abstention rate, and false-accept rate.\""
+  }
+ ]
+}

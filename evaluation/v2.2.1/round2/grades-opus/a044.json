@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Code computes the scope diff and per-dimension contribution and puts them in the context. The model explains them."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "The model first classifies each request statement as `binding`, `context`, or `hypothetical`. Only `binding` statements constrain the analysis."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run paired, repeated runs (v1 vs v2) on F and R with the same sampling."
+  }
+ ]
+}

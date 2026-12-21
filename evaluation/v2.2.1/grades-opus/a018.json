@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Make both fields **required** and **nullable** where the value may legitimately be unknown"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Prompt emphasis treats a contract defect as a behaviour problem. Fix the schema and the error, then re-measure."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Include the field, the reason, and the concrete next action."
+  }
+ ]
+}

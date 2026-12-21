@@ -12,6 +12,17 @@ All 19 skills were installed into a local global skills store during validation 
 
 **Bounded structural/behavior/routing-proxy gates passed. The full acceptance gate is NOT completely verified:** actual automatic invocation/official description optimization, repeated held-out variance and human review remain unresolved. No production-readiness certification is claimed.
 
+## Revision 2.2.1 addendum (21 December 2026)
+
+The 2.2 rules were re-evaluated with repeats, a no-skill setup and held-out cases. Design: 9 targeted cases (the 2.2.0 cases) and 9 held-out cases written by a fresh model that saw only skill names and descriptions; 2.2.1 vs 2.1.1 vs no skill; 3 runs per case and setup; Sonnet executors without tools or user settings; one blind Opus grader per answer; case-level bootstrap intervals.
+
+| Set | 2.2.1 | 2.1.1 | No skill |
+|---|---:|---:|---:|
+| Targeted | **81/81** | 37/81 | 28/81 |
+| Held-out | **80/81** | 78/81 | 68/81 |
+
+2.2.1 − 2.1.1 on targeted cases: +0.543 (95% interval +0.333 to +0.753). 2.2.1 − no skill on held-out cases: +0.148 (+0.037 to +0.272). The targeted score came after two wording rounds on those cases (73/81, then 78/81); held-out cases were never used for tuning. Executors and grader are Claude models, and no human labels were used. Answers, grades, rounds and scripts are in [evaluation/v2.2.1](evaluation/v2.2.1/README.md).
+
 ## Revision 2.2.0 addendum (21 December 2026)
 
 Nine skills received targeted additions from the development logs, ablation ledgers, audits, red-team and generalization reports of two later HackerRank Orchestrate builds (October and December 2026). Each rule comes from an observed keep/revert decision or a defect found in those builds; one build per finding is not statistical evidence. Descriptions are unchanged, so trigger behavior and the 380 trigger cases are unaffected.

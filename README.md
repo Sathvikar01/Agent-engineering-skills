@@ -19,7 +19,7 @@
   <a href="#how-it-works">How it works</a> ·
   <a href="#which-skill-do-i-need">Which skill?</a> ·
   <a href="#the-19-skills">All skills</a> ·
-  <a href="#whats-new-in-220">What's new</a> ·
+  <a href="#whats-new-in-22">What's new</a> ·
   <a href="docs/GETTING-STARTED.md">Guide</a>
 </p>
 
@@ -115,7 +115,9 @@ flowchart LR
 
 Each skill's triggers, non-triggers and relationships are in the [full catalogue](AGENT-ENGINEERING-SKILLS.md).
 
-## What's new in 2.2.0
+## What's new in 2.2
+
+2.2.1 makes seven of these rules state every part explicitly, after a repeated evaluation with held-out cases.
 
 Nine skills gained rules taken from the build logs, ablation records, audits and red-team reports of two real agent builds. Each rule comes from a change that was kept or reverted on evidence, or from a defect that the builds found.
 
@@ -141,7 +143,7 @@ Each skill ships behavioral cases (`evals/evals.json`) and 20 balanced trigger q
 |---|---|
 | Behavioral, revision 2.0 | 68 paired runs over 16 new or revised skills: 116/116 graded assertions vs 111/116 for the baselines. One run per case; graders not blinded |
 | Behavioral, revision 2.1 | Paired, blinded run of 7 new cases: 24/24 vs 20/24 for 2.0.0 ([details](evaluation/v2.1/README.md)) |
-| Behavioral, revision 2.2 | Paired, blinded run of 9 new cases: 26/27 vs 8/27 for 2.1.1 ([details](evaluation/v2.2/README.md)) |
+| Behavioral, revision 2.2 | Blinded, 3 runs per case, 2.2.1 vs 2.1.1 vs no skill: targeted cases 81/81 vs 37/81 vs 28/81; held-out cases 80/81 vs 78/81 vs 68/81 ([details](evaluation/v2.2.1/README.md)) |
 | Triggering | A catalogue-selection proxy chose the right skill in 379/380 queries. Real automatic activation was not measured |
 
 [VALIDATION-REPORT.md](VALIDATION-REPORT.md) lists every known failure and limit. The full run archive is a [release asset](https://github.com/Sathvikar01/Agent-engineering-skills/releases/tag/evidence-v2), with its checksum in `evaluation/MANIFEST.json`. Every push runs the Agent Skills reference validator and the [repository checks](scripts/validate_repo.py) in CI.

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Context assembly: code computes and names the diff. The prompt only interprets it. ... - dimension: region | A: \"EMEA\" | B: \"NA\" | evidence_id: d1"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Split <request> into statements. Label each one: - binding: ... - context: ... - hypothetical: ... Apply only binding statements as constraints."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run each step paired and repeated (for example 5 runs per case at fixed sampling) on F and R, plus the 12 eval cases."
+  }
+ ]
+}

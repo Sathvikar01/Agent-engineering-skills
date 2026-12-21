@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "`StubLedger.lookup` returns a `dict`, while the real ledger returns a `list`. The verifier's list-handling path was never run, and that is where internal IDs escape in most rows."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "def lookup(self, key: str) -> list[LedgerEntry]:   # list, same as prod ... def test_lookup_miss_is_empty_list_not_none(ledger): ... @pytest.fixture(params=[\"stub\", \"real_sandbox\"])"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "The leaking production rows become regression cases. ... Include IDs whose field name differs from the one the verifier expects, because renamed and opaque identifiers are a likely leak route."
+  }
+ ]
+}

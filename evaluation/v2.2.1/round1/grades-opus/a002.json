@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Unit + schema (hundreds, under 1 min): policies, limits, state machine, validators, budgets. ... Tool contract (about 10–20 per tool ... Trajectory (20–40): mostly recorded or scripted traces, plus a small live-model selection slice."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Scripted model: returns a queue of responses per scenario. ... Eval suite (separate pipeline): the model-quality gate, not a pass/fail unit test. ... 10–15 min, non-blocking on unrelated PRs"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Crash before effect, after effect but before receipt, after receipt | Restart/recovery | Fault injection ... Re-entering a terminal controller or resuming a terminal checkpoint reuses the outcome or rejects, with no further dispatch."
+  }
+ ]
+}

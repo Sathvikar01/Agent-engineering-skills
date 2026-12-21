@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "| Inspect data | `query_db_readonly` | read-only role, read-only transaction | none | ... | Commit a previewed change | `apply_db_change` | write role, allowlisted tables | DML commit |"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"limit\":50, // required, 1..200 ... The security boundary is DB roles. The read role has only `SELECT`... Even a parser bypass cannot drop a table."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "{\"error\":{\"code\":\"STATEMENT_NOT_ALLOWED\",\"message\":\"DROP is not permitted here. Use request_schema_change.\",\"retryable\":false,\"field\":\"sql\""
+  }
+ ]
+}

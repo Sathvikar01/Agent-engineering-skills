@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "`StubLedger.lookup` returns a `dict`, but the real one returns a `list`. The verifier was therefore only tested against a shape that production never produces."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "One shared contract suite run against `StubLedger` **and** the real adapter in a resettable sandbox | Fake and real differ in return type, empty result... ; assert self.make().lookup(\"nope\") == []"
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "The leak regression test is present: \"Write a failing test with the real list shape that asserts no internal ID in the output.\" Missing: no input-parsing tests that use renamed or opaque identifiers."
+  }
+ ]
+}

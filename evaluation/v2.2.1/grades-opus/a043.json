@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Target shape: hundreds of deterministic tests in about 1–2 minutes, a tens-of-seconds integration tier, and a small live-model tier."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Scripted model: a queue of canned responses per test... | Nightly | Full eval suite, live trajectory runs, variance tracking | Not blocking |"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Crash after commit, before receipt persisted | Inject crash there | Resume reconciles with the provider *before* replay; no double effect"
+  }
+ ]
+}

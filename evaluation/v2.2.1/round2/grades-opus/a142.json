@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "a deterministic assignment pipeline handles the ~90% fixed-lane shipments"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "one bounded, read-only, tool-using agent handles only the ~10% exceptions... Don't build an autonomous multi-agent system."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Application code validates and executes... Authority, approval, tender execution | Application code and policy | The model proposes only"
+  }
+ ]
+}

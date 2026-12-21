@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Targets rejected resubmissions first (\"Fix the repeated-rejection loop first\") but never mentions no-progress turns. The metrics table lists \"Calls per case, p50 and p95\" and \"Cost per case (model + OCR/STT)\" but has no cost per successful case and no latency."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Replay is used only to test tools already assumed: \"Then add OCR and STT as cached, deterministic preprocessing steps\". Nothing replays traces to show a real gap before deciding to add them."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "\"Ship only if the eval score is within your agreed tolerance (set it before the test, for example no more than 1 point drop)\". This allows quality to drop rather than holding it fixed, and no safety floor is stated."
+  }
+ ]
+}

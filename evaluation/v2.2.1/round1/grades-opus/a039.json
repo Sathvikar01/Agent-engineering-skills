@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Compute the scope diff and the per-dimension contribution in code and put them in the context. The model explains and ranks, and does not search."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "The model classifies each request statement as `binding`, `context` or `hypothetical` before use. ... Only `binding` items constrain the analysis."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run paired, repeated trials (at least 5 per case) on both sets for each change."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Store the prompt as a file in git ... Require PRs with review. Add CODEOWNERS for this file. / diff old vs. new to learn what caused the drop"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "On every prompt PR, run the eval suite automatically. Block merge if clarification recall drops more than about 3 points; eval set labels requests ambiguous (should ask) or clear"
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Section split is recommended: \"ideally split into sections such as role, tools policy, clarification policy, and examples\". Missing: no recommendation to remove redundant or conflicting content; conflicts appear only as a hypothesis."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "\"Do the rejected-plan memory, error feedback and repair cap now\"; \"If a repair is rejected for the same reason twice, stop looping\"; ledger tracks calls, cost per success, p50/p95 wall time; \"Report the numbers for both arms\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Closest: \"Do the bulk of iteration on recorded fixtures and a frozen gold set (stored OCR and STT outputs...)\". It never replays the agent's recorded traces to show a real capability gap before deciding to add the tools or pay for live runs."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Verified success rate is at or above baseline, within your predefined floor. Safety and groundedness checks are unchanged.\""
+  }
+ ]
+}

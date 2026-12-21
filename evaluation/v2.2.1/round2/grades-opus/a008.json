@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Code computes the scope diff and passes it as named facts. The \"none found\" path is allowed only when the computed diff is empty."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "The model classifies each request statement as `binding`, `context` or `hypothetical` before use. Only `binding` statements constrain the analysis."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run baseline v1 and candidate v2 paired on the same inputs, with at least 5 repeats per case at production sampling."
+  }
+ ]
+}

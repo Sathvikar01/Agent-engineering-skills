@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "`StubLedger.lookup()` returns a `dict`, while the real ledger returns a `list`... The stub isn't shape-compatible with the real collaborator, so tests passed against an invented contract."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Rebuild `StubLedger` to return the real type: a list of the real record class, with the same nullability, empty-list and multi-match behavior; Add a shared ledger contract suite that runs against both `StubLedger` and the real ledger adapter"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Regression test for the incident. Capture one or two real leaking rows (sanitized) as fixtures.; Test with renamed and opaque identifiers, not just the happy-path ID format"
+  }
+ ]
+}

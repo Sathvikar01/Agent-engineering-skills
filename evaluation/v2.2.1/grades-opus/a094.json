@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "`definition_diff` computed in code puts the region difference in front of the model, so the agent can't miss it."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Step 0: Classify the request before any analysis ... REQUIREMENT ... Binding ... BACKGROUND ... Not binding ... WHAT-IF: hypotheticals ... Not binding"
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Only a single-pass list of test cases is given (\"Test cases to run before shipping\"). It never mentions repeated runs, paired old-vs-new comparison, or a separate regression set."
+  }
+ ]
+}

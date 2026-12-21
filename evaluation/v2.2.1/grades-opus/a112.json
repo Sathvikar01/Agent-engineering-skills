@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Numeric tokens: extract every number... from the **file's** rationale. Each must match a typed value in a cited active span, or a recomputed `C*`... | any number with no source"
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Covers shown-to-model via \"not revoked/stale, `visible_to_model`\" but never checks that evidence was visible at the decision cutoff; it checks \"tenant/access now, version current\" instead."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Row set equality: file `row_id`s == manifest `row_id`s, unique, same order... Citation presence per row, parsed from the file... rows = list(csv.DictReader(f))  # the artifact, not memory"
+  }
+ ]
+}

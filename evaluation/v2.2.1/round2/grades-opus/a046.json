@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Model router or specialist prompts | Single prompt with `case_type` | The single prompt matches within noise... Semantic advisor | No advisor | ...match within noise without it. Investigator | Fixed pipeline"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Replace with one model choosing among typed specialist configs ... inside a verifier. / Accepts any legal proposal unchanged. Rejects an illegal one with exact violations"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Put it behind a deterministic trigger. Show that output equals running it on every case."
+  }
+ ]
+}

@@ -4,7 +4,7 @@ description: >-
   Define evaluation-first quality gates for an AI agent or model-powered workflow. Use when specifying agent success before implementation, building gold task sets, comparing agent variants, or diagnosing outcome and trajectory regressions. Do not use for ordinary unit-test writing or tool-interface usability alone without an agent quality measurement question.
 metadata:
   collection: "Agent Engineering"
-  version: "2.2.0"
+  version: "2.2.1"
 ---
 
 # Agent Evals
@@ -15,7 +15,7 @@ Before large implementation work, write a small executable or reviewable eval sp
 
 1. Define the task population, successful outcome, severity of mistakes, prohibited actions, latency/spend budgets and abstention behavior. Record a baseline: deterministic workflow where feasible, then the current agent. Do not compare a new agent to an invented weak baseline. Also score a trivial baseline (constant or naive answer) so the gain of each layer is visible.
 2. Build versioned gold cases from representative tasks, boundary cases, adversarial inputs and known incidents. Each case has source/provenance, expected facts or acceptable outcomes, permitted actions, initial state and reset procedure. Include success, safe refusal and partial-result cases. Assign IDs and weights by expected traffic and consequence, not convenience.
-3. Split by underlying task/source/time or customer; group near duplicates. Create a runtime-input exposure manifest: task/initial state and authorized source evidence are allowed; answer keys, grader labels and scoring annotations are grader-only. Exclude grader-only material from model prompts, retrieval/tool-visible stores, memory and tuning examples during BOTH development and evaluation. Inspect the assembled model input and reachable sources; a sealed split alone does not establish this boundary. Legitimate evidence may contain the answer. Freeze the holdout before optimizing. Split before the first full run that informs design, and record any contamination. Measure how many labelled cases are independent of the examples used during design and whether they represent the real input population; an unrepresentative labelled set cannot predict the hidden score. Run a holdout once, or use it only as a veto, never to choose among variants.
+3. Split by underlying task/source/time or customer; group near duplicates. Create a runtime-input exposure manifest: task/initial state and authorized source evidence are allowed; answer keys, grader labels and scoring annotations are grader-only. Exclude grader-only material from model prompts, retrieval/tool-visible stores, memory and tuning examples during BOTH development and evaluation. Inspect the assembled model input and reachable sources; a sealed split alone does not establish this boundary. Legitimate evidence may contain the answer. Freeze the holdout before optimizing. Split before the first full run that informs design, and record any contamination. Measure how many labelled cases are independent of the examples used during design and whether they represent the real input population; an unrepresentative labelled set cannot predict the hidden score. State explicitly whether the design cases represent real inputs, also when they are already contaminated by design use. Run a holdout once, or use it only as a veto, never to choose among variants.
 
 ## Score outcomes and trajectories separately
 

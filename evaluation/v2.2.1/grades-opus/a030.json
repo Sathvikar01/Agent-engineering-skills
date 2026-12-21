@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Build the **eval set** from 300–500 historical tickets, labeled with the correct action... **Gate:** the policy is signed off by support ops, and the eval set exists."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Autonomy is staged: read-only, then shadow (agent drafts, nothing executes), then human-approved actions, then autonomous within narrow limits."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Alerts: refund volume anomalies, approval-rate drops, tool error rates, and cost per conversation. ... Add a global kill switch ... Finish runbooks, on-call rotation"
+  }
+ ]
+}

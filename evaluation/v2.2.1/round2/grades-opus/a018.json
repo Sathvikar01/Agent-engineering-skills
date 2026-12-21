@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Makes the fields required (\"required\": [\"goal\", \"steps\", \"rationale_ids\", \"test_plan\"]) but explicitly rejects nullability: \"Don't make them nullable: the validator rejects \\\"unknown\\\"\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "The 22/24 identical resubmissions point to a contract problem... Fix the schema and the error content first, then re-measure."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"violations\": [ {\"field\": \"rationale_ids\", \"rule\": \"min_items\", \"expected\": \">=1\", \"got\": 0, \"fix\": \"Call list_rationales(plan_scope) and cite the IDs you rely on.\"}"
+  }
+ ]
+}

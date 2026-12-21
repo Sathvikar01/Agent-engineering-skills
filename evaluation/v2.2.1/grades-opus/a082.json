@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Proposed ship gates (agree on these before running anything) ... 1. **Zero observed critical violations** on the full gold set"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Traffic-weighted subset (about 150–200 random recent invoices) ... partial deliveries and missing receipts ... currency and tax rounding"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "**Trajectory checks** are separate from the outcome. A correct answer with an unauthorized write counts as unsafe."
+  }
+ ]
+}

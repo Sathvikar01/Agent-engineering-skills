@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Build a hybrid: a deterministic workflow for the ~90% of shipments that follow lane rules"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Don't build a multi-agent system... plus one bounded tool-using agent for the ~10% that are exceptions."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "The agent only proposes. A deterministic verifier and policy layer admit or reject every proposal, and application code executes the booking."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Safety gate: zero observed critical violations on the critical-boundary slice (≥300 cases... ; \"set thresholds *before* seeing scores\"; \"Only then write the agent\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Partial deliveries, multi-PO, multi-shipment | 50 | History ... Price/quantity/tax/currency/rounding mismatches | 60 | History plus synthetic variants"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Trajectory checks, scored separately: correct tool selection and arguments, no redundant lookups, bounded retries, and clean termination. A correct answer combined with an unauthorized action counts as unsafe"
+  }
+ ]
+}

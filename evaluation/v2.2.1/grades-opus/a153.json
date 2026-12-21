@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Gold must score 100% against itself. Seeded mutations (wrong status, wrong field, wrong order) must each lose points. Run a blind audit of about 50 outputs... then compare to scorer verdicts."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "the current agent (repeated at least 5 times), and B (same repeats)... exceeds the baseline's rerun spread... If it never fired, this run is void, not a null result."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Label the current 40 as contaminated dev cases. State whether they represent the real input distribution... Report accuracy on answered rows, coverage (1 − abstention rate), false-accept rate, and the estimated cost of an abstained row."
+  }
+ ]
+}

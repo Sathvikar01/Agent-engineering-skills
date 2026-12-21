@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The prompt line is guidance, not a boundary. ... Keep the prompt line as steering. It reduces attempts and improves tone, but nothing depends on it."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Record tools take no `patient_id` from the model. They read it from the session and reject mismatches."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Output filter: PHI fields may appear only if the session is verified... | Social-engineering suite: rerun the existing 50 attempts and expand them"
+  }
+ ]
+}

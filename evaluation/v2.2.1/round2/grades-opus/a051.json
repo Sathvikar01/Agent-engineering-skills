@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "First, eliminate rejected-plan resubmissions and no-progress turns. ... Cost per success falls, and p95 latency doesn't regress. ... Check the calls-per-case distribution afterward"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Second, evaluate OCR and speech-to-text by replaying recorded traces offline. Run live tests only if the replay shows a gain, and cap them with a hard budget."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Verified success rate is not lower than baseline ... Safety and groundedness floors are unchanged."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Extract every numeric token from the prose... Match against the cited evidence for that row only... Anything else fails."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Only partly met: \"Every cited ID exists in the evidence snapshot from this run (the IDs the agent actually retrieved...)\". Nothing requires IDs to be visible at the decision cutoff."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Citations and IDs are checked on the re-read file, but row order is not: \"the set of rec_ids matches exactly\" and \"if sorted(ids) != sorted(expected_ids)\" ignore order."
+  }
+ ]
+}

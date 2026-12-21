@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The stub returned `dict`; the real ledger returns `list`. The unit tests verified the verifier against a collaborator that doesn't exist in production."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "One suite run against both `StubLedger` and the real `Ledger` ... assert isinstance(r, list) ... test_lookup_miss_is_empty_list_not_none ... annotate `lookup` with `-> list[LedgerRow]`"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "pull 10–20 production leaks (sanitized) into a fixture file. Each becomes a regression case. ... Renamed or opaque IDs | Unit | IDs that don't match the current `ABC-123` pattern, plus UUIDs and numeric IDs"
+  }
+ ]
+}

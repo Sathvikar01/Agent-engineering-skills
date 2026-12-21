@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "`precomputed_scope_diff` comes from code. If it is non-empty, the prompt rule forbids the false-negative outcome."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Step 1: Classify the request before analyzing ... REQUIREMENT ... BACKGROUND ... HYPOTHETICAL: \"what if\"... Do not apply to the main analysis."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Only \"Run the five cases above, then replay your logged \"no breakdown dimension found\" failures\"; there are no paired old-vs-new runs and no repeated runs."
+  }
+ ]
+}

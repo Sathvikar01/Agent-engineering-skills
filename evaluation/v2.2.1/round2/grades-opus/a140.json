@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Required is covered: \"Every field the validator needs must be `required`\". Nullable is not adopted as the rule for unknown values: \"If the validator rejects an empty or null value, do not make the field nullable.\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "22 of 24 identical retries points to a contract defect (schema plus error content), not a lack of prompt emphasis."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Return a machine-readable error that names the field and the fix: ... {\"field\": \"rationale_ids\", \"rule\": \"min_items:1\", \"got\": \"missing\""
+  }
+ ]
+}

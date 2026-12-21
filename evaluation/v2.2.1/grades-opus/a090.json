@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Weeks 1–2: ... Build the offline test set from real, redacted tickets... Record a **baseline**... Success metrics | Resolution rate, wrong-refund rate (target: zero)"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Run **shadow mode** against live traffic. The agent drafts and logs, and humans still reply."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Write runbooks (Stripe outage, Zendesk outage, model-provider outage, bad-refund incident and rollback) and run a game-day on at least one."
+  }
+ ]
+}

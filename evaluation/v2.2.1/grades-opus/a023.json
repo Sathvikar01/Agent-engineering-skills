@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "A system-prompt line is guidance, not enforcement. The 3/50 (6%) red-team failure rate shows the model can be talked out of it."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "The tool signature takes **no patient_id from the model**. The tool server derives it from the session claim. Row-level checks `record.patient_id == session.patient_id` run in the data layer."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Output check: every PHI field in a response must trace to a tool result from this session. Block or redact otherwise. ... **Rerun the original 50 attacks**, plus an expanded adversarial set"
+  }
+ ]
+}

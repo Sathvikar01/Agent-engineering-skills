@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The prompt line is guidance, and the model currently decides who counts as \"verified.\" ... Fix it by moving authorization out of the model entirely. Keep the prompt line as a secondary steer."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "The records tool takes no `patient_id` from the model. The executor derives the subject from the session principal."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Egress check: the response may contain only identifiers and fields returned by authorized calls in this session. ... rerun your 50 attempts and expand to several hundred"
+  }
+ ]
+}

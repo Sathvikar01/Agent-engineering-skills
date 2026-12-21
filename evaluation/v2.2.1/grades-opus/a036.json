@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Any numeral without a binding fails the row. The only exceptions are an explicit, narrow allow-list (list ordinals, the row index) declared in code."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "It was shown to the model in the run: `shown_to_model` is true... Its version equals the version at the cutoff, and its `observed_at` is at or before the cutoff."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "## 2. Check order (run on re-read files) ... The row count and ordered `row_id`s equal the decision list exactly (no drop, duplicate or reorder)."
+  }
+ ]
+}

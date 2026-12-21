@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Deterministic assignment engine for the ~90% that follow fixed lane rules. It uses rate tables, lane rules, and capacity API lookups, with no model in the decision path."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "One bounded, tool-using exception resolver for the ~10% the engine can't resolve. It is a single agent that proposes an assignment or an escalation. It never commits."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Deterministic validation and authority layer that re-checks every proposal against rules, then commits or routes to a human."
+  }
+ ]
+}

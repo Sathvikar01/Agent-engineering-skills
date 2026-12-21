@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Distinguishes them conceptually (\"Instruct the model that citing is only for documents whose content supports a stated claim, and that 'retrieved' is not a reason to cite\") but never records retrieved and used documents as separate lists."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Add a validator after generation that checks every cited ID against the retrieved set and the document store. On failure, retry once with the error; if it still fails, block the memo"
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Closest is \"judgment claims (the recommendation) must reference the claims they rest on\" plus an uncited-claims check. No automated check reconciles the IDs across the decision, the explanation, and the citations before release."
+  }
+ ]
+}

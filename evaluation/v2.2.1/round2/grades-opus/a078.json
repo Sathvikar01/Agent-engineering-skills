@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "### Weeks 1-2: Contract, baseline, and evals before large implementation ... Gate 1: contract frozen, policy signed, eval set labeled, baseline number recorded."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Release ladder: read-only, then refunds in shadow mode, then human-approved refunds, then autonomous refunds in a narrow slice. Each step has a gate."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Monitor approval rate, edit rate, escalation rate, errors, cost, and latency. Rehearse the kill switch and rollback. ... Deliver the runbook, the on-call rotation, the dashboards"
+  }
+ ]
+}

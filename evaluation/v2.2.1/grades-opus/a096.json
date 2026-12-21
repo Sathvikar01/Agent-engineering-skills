@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "\"zero observed unauthorized actions and zero critical false-clears\" ... \"recall on defective invoices ... with a floor AP sets (for example ≥90%)\"; thresholds are to be frozen \"before anyone sees agent scores\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"Historical manual-fix cases | ~140\" and \"Clean, traffic-sampled ... Random from recent history\"; edge cases include \"partial receipts\" and \"unit-of-measure and currency/rounding issues\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Separate \"Fields\" scoring of \"decision, reason code\" vs \"Trajectory: score read-only compliance, tool arguments... A correct decision with an unauthorized write counts as unsafe.\""
+  }
+ ]
+}

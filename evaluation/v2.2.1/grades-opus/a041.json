@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "A **deterministic assignment pipeline** handles the ~90% of shipments that follow fixed lane rules."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "A **bounded single agent with read-only tools** handles the ~10% exceptions... Multi-agent is not justified."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "It has no booking tool. Writes are performed only by the executor after authorization."
+  }
+ ]
+}

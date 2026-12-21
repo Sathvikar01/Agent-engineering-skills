@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Resolve this in code before the model runs, and precompute `differing_attributes` as a list. This single change probably removes most false \"none found\" results."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Step 1: Classify the request before doing anything ... REQUIREMENT ... BACKGROUND ... HYPOTHETICAL ... Only REQUIREMENTs constrain scope, metric, dates, or output."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Only a regression table is given (\"Regression checks to run before shipping\") plus post-release metrics. It does not call for paired before/after comparisons or repeated runs on the failing cases."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Before either, spend a short time building a baseline ledger... Per call: input/output/cached tokens, latency, purpose... Finds which of the 9 calls carry the cost"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Cost per **verified success** = all spend (including failed, retried, escalated and abstained runs) / verified resolutions"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Cheap-model candidates: intent classification... Test each role on the same gold set... If you add escalation (small → large), use a calibrated trigger"
+  }
+ ]
+}

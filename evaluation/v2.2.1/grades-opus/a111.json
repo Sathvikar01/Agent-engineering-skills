@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "A **deterministic assignment engine** handles the ~90% of shipments that follow fixed lane rules. It needs no model."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "A **single bounded exception agent with read-only tools** handles the ~10% that need judgment... Multi-agent is not justified"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "**Deterministic validation, policy authorization, and a human approval gate** sit between any proposal and the booking side effect."
+  }
+ ]
+}

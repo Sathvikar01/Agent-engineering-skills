@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Prompts live in the repo as files, not in a dashboard text box. Changes go through pull requests with a required reviewer. ... diff it against `v-current` and roll back immediately."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "CI gate on every prompt PR: run both sets, paired and repeated (≥5 runs per case), against the baseline. ... clarification rate on the ambiguous set ≥ baseline"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Split the 4,000 tokens into responsibility blocks: role, scope, clarification behavior, tool rules... Prompt section for the clarification behavior (short, one place, no duplicates elsewhere)"
+  }
+ ]
+}

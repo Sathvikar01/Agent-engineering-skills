@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "**Code** computes the scope diff and the per-slice metric contributions, and names them in the context. The model only explains them."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "1. Classify every statement in <request> first, quoting it exactly: - binding ... - context ... - hypothetical ... Only binding statements constrain the analysis."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Establish baseline v1 on F and R with N≥5 paired repeats per case. ... Rerun F and R after each step."
+  }
+ ]
+}

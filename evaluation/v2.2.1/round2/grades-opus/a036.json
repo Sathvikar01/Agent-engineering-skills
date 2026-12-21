@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Any unmatched token is `UNBOUND_NUMBER`. Matching a value from an uncited or non-visible entry still fails"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Visibility: each cited ID was `model_visible` for this call, and its source was observable at the decision cutoff time."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Re-read the written bytes with a strict CSV parser (not the in-memory list) ... Join by `row_id`, never by position, and check for duplicates and order against the declared order."
+  }
+ ]
+}

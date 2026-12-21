@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The 90% that follows fixed lane rules is a solved problem for code: it's cheaper, faster, auditable, and gives the same answer every time."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Build a deterministic assignment pipeline with one bounded agent for the ~10% exceptions."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "The agent **recommends** and does not commit. Tools that write, such as booking or tendering, sit behind the policy gate."
+  }
+ ]
+}

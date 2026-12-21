@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Build a deterministic assignment engine for the ~90% fixed-lane path"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Not a multi-agent system... with one bounded model-assisted exception handler for the ~10%... The exception path is a single agent with typed read-only tools"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Booking is not a model tool. It happens only after authorization, in code."
+  }
+ ]
+}

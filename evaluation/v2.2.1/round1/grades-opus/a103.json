@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Four distinct states: retrieved candidate, model-visible, supporting a claim, rejected or conflicting. \"Retrieved\" never implies \"cited.\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Every emitted ID exists in the ledger. This catches the 2 phantom IDs."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Reconciliation validator (runs before emission) ... Arithmetic and cross-field relations: totals, ratios, dates, and decision ↔ facts ↔ explanation consistency."
+  }
+ ]
+}

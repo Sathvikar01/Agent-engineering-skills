@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The root cause is that `StubLedger` encodes an assumption (dict) that the real ledger never promised. The tests verify the verifier against your imagination of the ledger"
+  },
+  {
+   "verdict": "PASS",
+   "expectation": 1,
+   "evidence": "Return the list shape, including empty, one, and many results... entries with a missing `display_name`, and `None`. / @pytest.fixture(params=[\"stub\", \"real\"])"
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Has the leak regression test \"test_no_internal_ids_in_client_text\", but there are no input-parsing tests using renamed or opaque identifiers. The Hypothesis test only varies ledger response length (0..N)."
+  }
+ ]
+}

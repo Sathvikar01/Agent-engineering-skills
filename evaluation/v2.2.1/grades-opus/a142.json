@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Fixed lane rules, rate tables and capacity checks are specifiable → **code**. Don't give them an adaptive loop (agentification)."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "**Not a multi-agent system.** ... one bounded, tool-using exception agent (the 10%) ... **one model choosing among typed tools** is justified here, and only here."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Verifier/authority (deterministic): re-checks any proposal against eligibility, capacity, spend limits... Approval gate: required above spend/risk thresholds"
+  }
+ ]
+}

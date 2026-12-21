@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The unit tests passed because the stub returned a `dict` while the real ledger returns a `list`."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "def lookup(self, key: str) -> Sequence[LedgerRecord]: ...   # list, never dict ... display_id: str | None ... One shared contract suite run against both the `StubLedger` and the real ledger adapter"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Add them as fixtures that must fail before the fix and pass after it. ... Generated text and IDs, including renamed and opaque formats; assert no internal ID appears in the output"
+  }
+ ]
+}

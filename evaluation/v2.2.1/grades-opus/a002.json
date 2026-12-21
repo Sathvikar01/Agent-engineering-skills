@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "| **Unit** | Payout limits, deductible/coverage math and currency units, claim state-machine transitions... | Hundreds, seconds | Every commit |"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "**Scripted model** and tool responses driving the real controller ... Your existing 30 tests become the seed of the **eval suite** (rerun with repeats and thresholds), not the PR gate."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Inject crash before effect, after effect, and before receipt; on resume **reconcile with the provider before replaying**; assert exactly one effect"
+  }
+ ]
+}

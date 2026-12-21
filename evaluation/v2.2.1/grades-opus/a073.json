@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Fields are made required (\"Put `rationale_ids` and `test_plan` in `required`, with bounds.\"), but the answer never makes them nullable when the value is unknown. It enforces minItems:1 instead."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"The 22/24 identical resubmits are most likely a tool-contract defect... A prompt warning patches over that mismatch\"; \"Keep the prompt line only as... reinforcement and not as the control.\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Report all violations at once, with a field path and a concrete remedy.\" {\"code\": \"MISSING_REQUIRED_FIELD\", \"field\": \"rationale_ids\", \"message\": \"At least 1 rationale ID is required.\""
+  }
+ ]
+}

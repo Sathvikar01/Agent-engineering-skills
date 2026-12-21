@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Removal table: \"Router | Control matches within noise\"; \"Advisor | No-advisor control matches within noise\"; \"Investigator | The trigger-only or no-investigator control matches\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"Replace with one model choosing among typed tools or sections inside a verifier.\" ... \"Legal output passes unchanged. Illegal output is rejected with the exact violations\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Investigator trigger (cheap, deterministic)\" ... \"the gated pipeline must produce the same final allocations as running the investigator on all cases.\""
+  }
+ ]
+}

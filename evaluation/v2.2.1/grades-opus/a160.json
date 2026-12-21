@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Week 1 \"Success metrics: containment rate, correct-action rate, wrong-refund rate\"; Weeks 2–3 \"Eval harness built now, not later\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"Shadow (week 6): the agent proposes refunds on live traffic but executes nothing.\" and \"Ship in order of blast radius: read-only, then reversible writes... then money movement.\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Alerts and dashboards: refund volume/amount anomalies, error rates...\"; \"Kill switch (feature flag) tested by actually using it\"; \"Runbooks and on-call rotation\""
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Retrieved ≠ visible ≠ used. Record each state. ... status : retrieved | model_visible | truncated | rejected ... used_support=[E..]"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Every cited ID exists in the ledger. This catches the 2 fabricated IDs."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Reconciliation validator (runs before emission) ... Decision ↔ facts ↔ explanation: memo text can't say \"approve\" when `D.recommendation = REFER`."
+  }
+ ]
+}

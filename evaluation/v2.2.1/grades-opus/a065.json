@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Contingency-first is covered: \"A complete, valid output file exists. This is your safety net.\" Archiving that output as a release is never stated; only the branch is tagged (\"Tag it `baseline-0`\")."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "\"give each its own git worktree and branch, cut from `baseline-0`\". There is no replayed, hash-checked baseline. Root-cause classification appears only as an optional task (\"failure-mode categorization of the baseline's errors\"), and there are no noise keep rules."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Has a full run (\"Full production run on the integration branch\") and one-at-a-time merges. It lacks target-branch and artifact-hash checks, an agent-tooling check, and an independent review (only \"a human reads the diff\"). No expected-failure tests are recorded after the freeze."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "It removed 9 false approvals and added 29 abstentions. Each abstention scores zero. ... If a false approval scores zero (same as an abstention), the gate is strictly worse."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "If it is unresolved, abstain on the budget field or line item only, and return the supported remainder. Do not zero the row unless the budget is essential to the decision."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Replay previously accepted, verified-correct outputs through it. Record the false-reject rate. ... If it rejects legitimate outputs at a meaningful rate, make it advisory or narrow the rule."
+  }
+ ]
+}

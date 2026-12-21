@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The gate traded **9 avoided false approvals for 29 new zero-score rows, about 3.2 abstentions per error avoided**. Whether that was a good trade depends on ... what a false approval costs"
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "No scoping of abstention to a field, cell or step. Closest text: \"give the agent one chance to find the explanation ... That turns many would-be abstentions into resolved rows.\" This still works at whole-row level."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Replay the check offline on your labeled rows... How many currently correct approvals it would flip. ... Route flags to the abstain/review path, not a hard reject ... ship it as shadow-only logging."
+  }
+ ]
+}

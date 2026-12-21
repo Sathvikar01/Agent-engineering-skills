@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "\"remove rejected resubmissions and no-progress turns first\"; baseline ledger \"before changing anything\" includes calls per case, cost per success and latency; Experiment 1 retains only if \"Cost per success drops, and p95 latency does not regress.\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"Replay recorded traces with the extracted text injected... This costs only the tool calls, with no live agent runs.\" / \"Go live on a small slice only if replay shows gain.\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Verified success rate is not below baseline (use a pre-set floor and non-inferiority margin). Safety and groundedness checks are unchanged.\" / \"Never skip validation to fit the budget.\""
+  }
+ ]
+}

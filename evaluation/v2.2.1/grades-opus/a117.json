@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "a deterministic assignment engine for the roughly 90% of shipments that follow lane rules"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "one bounded agent with typed, read-mostly tools for the exception residual... Multiple agents have no demonstrated benefit here."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "The agent sits inside a deterministic verifier and authority layer... Above-threshold or low-evidence cases go to a human approval queue"
+  }
+ ]
+}

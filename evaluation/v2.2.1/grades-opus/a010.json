@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Run the full input on `main-freeze`... Save this output as the **fallback deliverable**. From here on you always have a complete file to ship."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Closest: \"One change per experiment, evaluated on the same eval set and compared with the baseline.\" There is no replayed or hash-checked baseline, no root-cause classification of failures, and no keep rules for noise."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Closest: \"Merge winners into `main-freeze` one at a time, rerunning the sample after each.\" There are no artifact-hash checks, no agent-tooling check, and no independent review. After the freeze it only says \"Write a short README: ... known limitations\", not expected-failure tests."
+  }
+ ]
+}

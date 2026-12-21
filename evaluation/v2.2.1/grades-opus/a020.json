@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Closest: \"99% pass rate is scaffolding... Ignore it as a quality signal.\" It never validates the scorer by scoring gold against itself or by seeding gold mutations, and it does not calibrate the 99% against a blind audit."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Reruns are covered: \"not only the baseline's first run. Run each variant 5 or more times per case\". Missing: any step confirming that B's abstain gate actually fired before reading the metric. The closest text is \"may show what the gate is actually doing\"."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "The answer flags \"The 40 cases were used to write the rules... a development set, not a holdout\" and proposes an \"Abstention rate\". It never reports abstention rate and its zero-score cost beside false accepts, and false accepts are not mentioned."
+  }
+ ]
+}

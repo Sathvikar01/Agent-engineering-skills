@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Unit (hundreds, <30s total): policy/authority, money, state machine, budgets, idempotency-key logic... Schema (tens–100)... Tool contract (per tool, 5 tools)... Eval suite (model-backed, separate)"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Scripted model: a queue of canned outputs... Fake tools ×5... | Every commit/PR | ... no model calls |... Full eval suite... non-blocking for ordinary PRs"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Crash/recovery matrix (deterministic, no LLM)... After effect commit, before receipt persisted | Reconcile, detect the effect, persist receipt; no second effect"
+  }
+ ]
+}

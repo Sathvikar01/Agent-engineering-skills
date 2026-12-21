@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Weeks 1–2: Contract, baseline, and guardrails first ... Build the eval set from real tickets ... Define the failure taxonomy and metrics"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Shadow mode on live tickets: the agent proposes, nothing executes ... Contingency release (end of week 3): the agent does order lookup and escalation only, with no refund capability."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Observability: per-ticket traces, dashboards, alerts, and a kill switch ... Roll back immediately on any unauthorized refund ... Write runbooks (kill switch, incident response, reconciliation)"
+  }
+ ]
+}

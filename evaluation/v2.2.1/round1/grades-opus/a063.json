@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Week 1: Contract and baseline ... Build the eval set from historical tickets ... Gates (proposed thresholds; set them in week 1)"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Weeks 7–8: Shadow mode on live traffic - The agent proposes actions and humans do them. ... read-only order lookup plus escalation. It can ship behind a flag in week 4"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Exercise the kill switch and an automatic circuit breaker ... Finish runbooks, alerts, an on-call rota, the reconciliation job (Stripe vs. ledger)"
+  }
+ ]
+}

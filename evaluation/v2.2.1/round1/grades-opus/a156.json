@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Per call, log: role (query rewrite, retrieval judge, reasoning, drafting, verification), model version, input/output/cached tokens, latency, and whether the call changed the outcome."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Cost per verified success = all spend (failed runs, retries, escalated-to-human runs, re-queries, verifier calls) / verified resolutions."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Move query rewriting, classification, extraction, and relevance checks to the smallest model that passes the gate on that role's gold set... Escalate on validated signals (failed citation check, schema failure)"
+  }
+ ]
+}

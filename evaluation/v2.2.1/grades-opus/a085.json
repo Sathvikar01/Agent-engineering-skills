@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Closest: \"Model router meets or beats the keyword router on routing accuracy\". The answer says \"Keep the model-based pieces\" and never tests the advisor against a no-advisor control or removes a helper whose control matches within noise."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Closest: \"Model classifier (advisor output) with a schema-constrained label and confidence. Keyword router kept as baseline and fallback.\" No single model choosing typed tools inside a verifier that returns exact violations."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Triage gate ... Deterministic rules over advisor output plus case facts\"; \"Outcome parity | Tiered system's final allocations match full-investigator allocations on agreed cases within tolerance\""
+  }
+ ]
+}

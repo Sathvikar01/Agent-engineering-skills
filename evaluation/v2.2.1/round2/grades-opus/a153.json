@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Gold scored against itself must give 100%. Every seeded mutation of gold ... must lose points. Have reviewers write the expected outcome blind, then compare the scorer to them on about 50 outputs."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "You need repeated baseline reruns, not one first run. ... Confirm the abstain gate fired. Count the rows it touched. If it touched none, the run is void rather than a null result."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "They are contaminated by design use ... You also haven't said whether they represent real inputs. ... Coverage (1 − abstention rate) ... False-accept rate ... The estimated cost of an abstained row"
+  }
+ ]
+}

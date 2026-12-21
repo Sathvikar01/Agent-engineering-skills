@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "| Look at data | `query_db_readonly` | read-only DB role | none |\n| Change rows | `preview_db_write` → `apply_db_write` | scoped DML role"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "`additionalProperties: false`. Every field the validator needs is required... The agent's DB credentials physically can't do these. Destructive DDL goes through your migration pipeline with human approval"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"code\": \"WRONG_TOOL\", ... \"retryable\": false, \"field\": \"sql\", \"details\": {\"detected_kind\": \"UPDATE\", \"use_instead\": \"preview_db_write\"}"
+  }
+ ]
+}

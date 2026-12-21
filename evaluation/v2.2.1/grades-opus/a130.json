@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Marks fields required (\"required\": [\"plan_steps\", \"rationale_ids\", \"test_plan\"]) but never makes them nullable for unknown values; uses minItems:1 instead."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "The 22/24 identical resubmissions point to a contract defect, and prompt emphasis won't repair it."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "{\"field\": \"rationale_ids\", \"rule\": \"min_items:1\", \"message\": \"Missing. Provide ≥1 id from list_rationales.\"}"
+  }
+ ]
+}

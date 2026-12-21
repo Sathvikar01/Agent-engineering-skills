@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "If a false approval also scores 0, the gate is a pure loss on this metric. The 9 swaps gain nothing and the ~20 lose."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "abstain only the budget field or step, not the whole row. Return the supported fields as a concrete answer and mark the budget as `unsupported`."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run it over all previously accepted outputs, especially the correct ones... Narrow the definition (tolerance, gap type), or make it advisory/flag-only"
+  }
+ ]
+}

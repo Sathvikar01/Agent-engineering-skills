@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "A complete valid output for every input comes before any improvement ... Archive it with its hash as `release/contingency/`."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Require it to start by replaying the frozen baseline output and confirming the hash. ... Classify current failures by earliest root cause ... This taxonomy picks the experiments. ... beats repeated-run noise ... passes the regression set ... stays within the cost and latency budget"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run it live once here ... Merge the other branches one at a time ... check the target branch, rerun the evals and compare the artifact hash ... Check agent prerequisites ... Get one independent review ... Write each remaining weakness as a strict expected-failure test, not a last-minute patch."
+  }
+ ]
+}

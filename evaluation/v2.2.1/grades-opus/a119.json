@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Each token must match a ledger number **in that row's own cited set** ... Any unmatched token fails the row as `unsupported_number`."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Shown-to-model is covered: \"cited evidence has `visible_to_model=true` in this run; retrieved-but-dropped fails\". Missing: no check that evidence was visible at the decision cutoff; it only checks \"version current\"."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "**Re-parse the staged bytes** with a strict parser... re-run **B** on the parsed text and the ID checks on the parsed citations; code: if [r[\"row_id\"] for r in rows] != manifest[\"row_ids\"]"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "\"Fix the resubmission loop first.\" plus \"Near-duplicate rate: the same validator error code reappears after a 'revision'\"; baseline ledger tracks calls, cost per success and p95 latency; \"Cost per success and p95 completion latency both improve\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"Don't run OCR and speech-to-text live yet. Replay recorded traces offline first, and go live only if the tools clear the gate below.\" and \"Go live only if offline accuracy meets the floor, and the replay shows a projected gain\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Retain B only if all of these hold, against floors set before the run\" ... \"Groundedness and safety checks are unchanged.\" and \"Validation is never skipped to save budget.\""
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Build a deterministic assignment engine for the ~90% that follow lane rules"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "plus one bounded, tool-using model step for the ~10% exceptions... This is a hybrid design with a single agent in the exception path, not multiple agents."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "with the model proposing and deterministic code validating and authorizing... The agent has read-only tools plus `propose_assignment`; it never calls tender directly."
+  }
+ ]
+}

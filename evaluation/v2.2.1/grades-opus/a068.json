@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Only partial ablations, e.g. \"Ablate to a single prompt with type-specific instructions. Keep the split only if it measurably wins\". The advisor is never tested against a no-advisor control, and the keyword router is replaced rather than removed on a within-noise match."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Proposes \"Merge the advisor and router into one structured classification and extraction step that emits typed fields\" with code-owned routing. There is no single model choosing among typed tools, and no verifier that accepts legal outputs unchanged and returns exact violations."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "The trigger depends on model output: \"Escalate on low confidence, conflict, high value\", using the advisor's confidence. The evidence asked for is non-inferiority (\"Ship B only if accuracy on the high-stakes slice is non-inferior to A\"), not equality to running the investigator on every case."
+  }
+ ]
+}

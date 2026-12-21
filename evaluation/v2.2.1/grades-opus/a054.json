@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Code computes scope-definition diffs and per-dimension contribution tables. The model interprets them. ... structured filters for A and B, plus a code-computed diff e.g. region: A=[EMEA], B=[EMEA, NA]"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Split user_request into spans. Label each with a verbatim quote: - requirement ... - background ... - hypothetical ... Only requirements constrain your analysis."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run cases 1–7 and 10 at least 10 times each at production sampling ... baseline ... on the frozen set plus ~50 sampled real failing and passing traces ... using paired comparison against baseline noise"
+  }
+ ]
+}

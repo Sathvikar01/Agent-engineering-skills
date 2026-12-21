@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Every field the validator needs should be **required**. Where the value may genuinely be unknown, make it **nullable**"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Don't add the capitalised warning. Fix the schema and the error first."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "{ \"path\": \"rationale_ids\", \"problem\": \"missing_or_null\", \"fix\": \"Call record_rationale for each decision, then pass the returned ids.\" }"
+  }
+ ]
+}

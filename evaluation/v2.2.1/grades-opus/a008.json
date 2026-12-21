@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Code computes the per-dimension diff and names it in the context. The model only interprets it."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "The model classifies each request statement as `binding`, `context` or `hypothetical` before use. Only `binding` items constrain the answer"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run paired, repeated runs (for example 5 per case) of baseline vs. candidate on both the failure set and the regression set."
+  }
+ ]
+}

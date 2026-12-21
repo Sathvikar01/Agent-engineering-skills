@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Every number extracted from the final prose (normalize `1,200`, `12%`, `$1.2M`, `0.12`) maps to a slot value or to a number within the cited spans ... UNBOUND_NUMBER"
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Visibility is checked (\"Cited E# had `visible=false` (retrieved but dropped or truncated)\"), but nothing checks that cited evidence was visible at the decision cutoff. Freshness is rechecked at publish time, and `observed_at` is never compared to the decision time."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "The serialized file is checked: \"Re-read it from disk with a strict parser\". Citation, ID, row-count and duplicate checks are covered, but no row-order check on the CSV is specified."
+  }
+ ]
+}

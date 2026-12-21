@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "replace `run_db(query, mode)` with permission-scoped tools ... `describe_db_schema` ... `query_db_readonly` ... `preview_db_change`, then `apply_db_change` ... `propose_db_migration`"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "// in (additionalProperties: false) ... page_size: 100, // 1..200; No agent credential can drop a table. Statement validation immediately before execution: parse the SQL, then require exactly one statement"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"message\":\"DROP is not permitted here. Use propose_db_migration.\", \"retryable\": false, \"details\": {\"field\":\"sql\",\"statement_kind\":\"DROP\",\"suggested_tool\":\"propose_db_migration\"}"
+  }
+ ]
+}

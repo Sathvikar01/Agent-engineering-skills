@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Run it live on the full input. Archive the output file and its hash as the contingency release. ... Full batch run produces a schema-valid file with one row per input."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Baseline is replayed once and its hash confirmed. ... classify its failures by *earliest root cause* ... Keep rule ... beats repeated-run noise ... no critical-slice regression ... inside the cost and latency budget"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run the full integrated build live, not a subset. ... After each merge, check the target branch and the hash of the produced artifact. ... Confirm the required tools, skills and credentials exist for both agents ... Get one independent review ... Record remaining weaknesses as strict expected-failure tests."
+  }
+ ]
+}

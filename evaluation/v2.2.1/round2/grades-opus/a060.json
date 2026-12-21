@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Build a deterministic assignment pipeline that handles the ~90% fixed-lane case in code"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "with one bounded single agent with typed tools for the ~10% exception path ... Multi-agent | **Rejected**"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Read-only tools plus a `propose_assignment` tool; cannot book ... Spend thresholds, new-carrier use, overrides → human approval"
+  }
+ ]
+}

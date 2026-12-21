@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Baseline ledger (a few days of traces, no changes yet) ... Per call: role (classify, query-rewrite, retrieve-decide, draft, verify), input, output and cached tokens, latency, and whether the call made progress."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Cost per verified success = total spend across all attempts ... / verified resolutions. ... Define success up front: resolved with no reopen within N days, grounded in the retrieved sources, and policy-safe."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Routing with an eval gate is proposed, but escalation is only conditional, not recommended: \"If you add a fallback or escalation, compare smaller→larger against direct routing using actual escalation rates.\""
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Only \"It is probably checking validity, such as schema or parseability... Add a correctness check\". There is no gold-vs-itself test, no seeded gold mutations, and no blind audit to calibrate the 99%."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Covers reruns: \"Do at least 5 runs each... not a single run against a first run.\" It never checks that B's change (the abstain gate) actually fired before reading the metric."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"The rules were written on the eval set... may not transfer\"; \"coverage (the share answered)... the cost of a wrong status versus the cost of an abstain\"; \"exact match, with abstains counted as errors\""
+  }
+ ]
+}

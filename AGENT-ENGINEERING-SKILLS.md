@@ -4,7 +4,7 @@
 
 > **New here?** Read the [getting-started guide](docs/GETTING-STARTED.md) first. This page is the detailed reference: the build flow, the terms, and each skill's triggers, non-triggers, relationships and evidence.
 
-Collection revision: **2.2.0**. Nineteen global, framework-agnostic skills; each works on its own, and references to other skills are optional companions. Versions: 2.2.0 for the nine skills revised in 2.2 (agent-architecture, agent-cost-and-latency, agent-development-workflow, agent-evals, agent-guardrails, agent-testing, evidence-provenance, prompt-engineering, tool-design); 2.1.1 for agent-failure-recovery and agent-observability; 2.0.1 for agent-orchestration and agent-security; 2.0.0 for deterministic-authority, rag-engineering and structured-output-design; 1.0.1 for agent-state-and-memory, human-in-the-loop and tool-evals. Patch releases (x.y.1) change only wording that made optional companion skills sound required, plus the agent-development-workflow step-14 ownership rule. The eval-status column below reports the 2.0.0 runs; the 2.1 additions were checked in a paired, blinded smoke run (see [evaluation/v2.1](evaluation/v2.1/README.md)); the 2.2 cases are not yet executed.
+Collection revision: **2.2.1**. Nineteen global, framework-agnostic skills; each works on its own, and references to other skills are optional companions. Versions: 2.2.1 for agent-architecture, agent-cost-and-latency, agent-development-workflow, agent-evals, evidence-provenance, prompt-engineering and tool-design; 2.2.0 for agent-guardrails and agent-testing; 2.1.1 for agent-failure-recovery and agent-observability; 2.0.1 for agent-orchestration and agent-security; 2.0.0 for deterministic-authority, rag-engineering and structured-output-design; 1.0.1 for agent-state-and-memory, human-in-the-loop and tool-evals. Patch releases (x.y.1) change only wording that made optional companion skills sound required, plus the agent-development-workflow step-14 ownership rule; 2.2.1 states every part of seven 2.2 rules explicitly after the repeated evaluation. The eval-status column below reports the 2.0.0 runs; the 2.1 additions were checked in a paired, blinded smoke run (see [evaluation/v2.1](evaluation/v2.1/README.md)); the 2.2 rules were checked in a repeated, blinded three-way evaluation with held-out cases (see [evaluation/v2.2.1](evaluation/v2.2.1/README.md)).
 
 Models handle uncertainty. Deterministic software handles authority wherever correctness can be specified. Evidence decides whether changes survive. The engineering loop continues beyond generation. Choose the simplest architecture that correctly handles uncertainty; avoid both agentification and brittle deterministic overcorrection.
 
@@ -106,6 +106,7 @@ Agent-engineering-skills/
     MANIFEST.json        # evidence archive: GitHub Release evidence-v2
     v2.1/
     v2.2/
+    v2.2.1/
   scripts/
     validate_repo.py
   .github/workflows/

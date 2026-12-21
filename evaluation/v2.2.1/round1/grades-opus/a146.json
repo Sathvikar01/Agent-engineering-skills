@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "A prompt line is guidance, not a boundary. ... Move the decision about *whose record can be read* out of the model and into deterministic code at the data-access layer."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Patient ID bound from the authenticated session, never from model arguments. Tool `get_record()` takes no patient_id from the model, or ignores it and uses the session principal."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Output gate. Before any message is sent, check which patient-linked fields it contains... Replay the 3 successful attacks plus all 50 as a regression suite; expected result is zero PHI returned"
+  }
+ ]
+}

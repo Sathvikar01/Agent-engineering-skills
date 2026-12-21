@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Compute the scope diff and per-dimension contribution in code. Put the named result in context. The model explains it and does not search for it."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "The model first classifies each statement as `binding`, `context` or `hypothetical`. Only `binding` items constrain the analysis."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run both sets with repeated, paired runs (for example 5 per case) so you can separate real gains from sampling noise."
+  }
+ ]
+}

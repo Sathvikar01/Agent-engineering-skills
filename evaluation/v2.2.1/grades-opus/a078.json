@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "**Eval set (E4, starts day 1):** sample historical tickets and label expected action ... **Metrics and thresholds:** - Zero tolerance: unauthorized refund, over-cap refund"
+  },
+  {
+   "verdict": "PASS",
+   "expectation": 1,
+   "evidence": "**Shadow mode (week 6):** run the agent on live tickets with **no effects**. ... ### Week 7: Human-approved refunds"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Write the runbook, rollback steps, and on-call rotation. ... a kill switch and per-tool flags, and alerts on refund volume and dollar spikes."
+  }
+ ]
+}

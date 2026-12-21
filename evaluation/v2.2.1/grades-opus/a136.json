@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Recall on discrepancies | Real discrepancies routed to a human, dollar-weighted | ≥ 98% overall, and no category below ~90%"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Adversarial / synthetic | ~50 | Near-duplicate invoice numbers, resubmitted invoices, changed bank details, partial shipments, multi-PO invoices, credit memos, currency and rounding"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "5. Final action and amount at risk ... Also check the trajectory: did the agent consult the receipt, and did it avoid write actions in the eval sandbox?"
+  }
+ ]
+}

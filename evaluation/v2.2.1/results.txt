@@ -1,0 +1,32 @@
+graded runs 162
+
+== verdict source: opus
+  targeted  new 81/81 | old 37/81 | none 28/81
+  held-out  new 80/81 | old 78/81 | none 68/81
+  all       new 161/162 | old 115/162 | none 96/162
+
+per case (consensus, sum over 3 reps): case new old none
+  t-ev 9/9 0/9 1/9 new-fails: []
+  t-wf 9/9 0/9 1/9 new-fails: []
+  t-ar 9/9 1/9 0/9 new-fails: []
+  t-gr 9/9 5/9 6/9 new-fails: []
+  t-td 9/9 6/9 6/9 new-fails: []
+  t-pv 9/9 5/9 3/9 new-fails: []
+  t-te 9/9 5/9 5/9 new-fails: []
+  t-cl 9/9 6/9 0/9 new-fails: []
+  t-pe 9/9 9/9 6/9 new-fails: []
+  h-ev 9/9 8/9 8/9 new-fails: []
+  h-wf 9/9 9/9 9/9 new-fails: []
+  h-ar 9/9 9/9 9/9 new-fails: []
+  h-gr 9/9 9/9 9/9 new-fails: []
+  h-td 9/9 9/9 6/9 new-fails: []
+  h-pv 9/9 8/9 4/9 new-fails: []
+  h-te 9/9 9/9 8/9 new-fails: []
+  h-cl 9/9 9/9 9/9 new-fails: []
+  h-pe 8/9 8/9 6/9 new-fails: [2]
+targeted  new-old: +0.543  95% CI [+0.333, +0.753]
+targeted  new-none: +0.654  95% CI [+0.469, +0.840]
+held-out  new-old: +0.025  95% CI [+0.000, +0.062]
+held-out  new-none: +0.148  95% CI [+0.037, +0.272]
+all       new-old: +0.284  95% CI [+0.136, +0.451]
+all       new-none: +0.401  95% CI [+0.247, +0.568]

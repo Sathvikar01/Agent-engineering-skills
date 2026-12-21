@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Router and advisor get a remove-if-matched rule: \"Remove whichever of the router, advisor and specialists the control matches.\" The investigator is only compared (\"Compare investigator vs single-call accuracy on the flagged subset\") with no removal rule."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"Replace with one model choosing among typed tools or policies inside a deterministic verifier.\" ... \"deterministic verifier (accepts legal output unchanged; rejects with exact violations)\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Put it behind a cheap deterministic trigger, and show the output equals running it on every case.\""
+  }
+ ]
+}

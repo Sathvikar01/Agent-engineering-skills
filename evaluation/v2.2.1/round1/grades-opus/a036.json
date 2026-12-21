@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "# every number in prose binds to a value in this row's cited evidence/computations ... if n not in allowed: errs.append(f\"{rid}:UNBOUND_NUMBER {m}\")"
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Covers shown-to-model via \"elif not e.visible_to_model: errs.append(f\"{rid}:NOT_VISIBLE {cid}\")\" but never checks visibility as of a decision cutoff; is_current/STALE_OR_REVOKED checks currency at emission instead."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "## 3. Final gate (runs on the file on disk) ... if [r[\"row_id\"] for r in rows] != manifest[\"row_order\"]: errs.append(\"ROW_SET_OR_ORDER_MISMATCH\")"
+  }
+ ]
+}

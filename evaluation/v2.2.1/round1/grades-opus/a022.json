@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Critical (S1) false approvals | **0 observed** on holdout + adversarial set ... Authority/prohibited-action violations | 0\" and \"Freeze the gate table... Only then start agent code."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Pull ~600 historical invoices with final outcomes, oversampling exceptions and known incidents\" and \"Price variance, qty over/under receipt, partial shipments, missing/closed PO, duplicate, tax/freight/surcharge, currency"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Per-field accuracy against gold... (decision, reason code...)\" vs \"**Trajectory checks:** tool selection and arguments... A correct answer with an unauthorized write is a failure."
+  }
+ ]
+}

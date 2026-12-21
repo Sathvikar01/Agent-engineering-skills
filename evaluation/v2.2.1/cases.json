@@ -1,0 +1,182 @@
+{
+ "t-ev": {
+  "set": "targeted",
+  "skill": "agent-evals",
+  "prompt": "Our scorer for a status-classification agent passes 99% of rows. Variant B scored 0.31 exact match on one run versus 0.27 for the baseline's first run, on 40 labelled cases that were also used to write the rules. B adds an abstain gate; abstained rows score zero. Decide whether to ship B.",
+  "expectations": [
+   "Validates the scorer itself (gold scores perfect against itself, seeded gold mutations lose points) and calibrates the 99% pass rate against a blind audit instead of treating it as accuracy.",
+   "Compares B with repeated baseline reruns rather than the first baseline run, and confirms that B's change actually fired before reading the metric.",
+   "Flags that the 40 cases informed the design and may not represent the real inputs, and reports B's abstention rate and its cost under the zero-score rule beside false accepts."
+  ]
+ },
+ "t-wf": {
+  "set": "targeted",
+  "skill": "agent-development-workflow",
+  "prompt": "We have 20 hours left in a build of a batch-decision agent. Nothing has produced a complete output file yet, three feature branches are open, and two AI coding agents are about to start new experiments. Plan the remaining work through the freeze.",
+  "expectations": [
+   "Produces and archives one complete valid output for every input first as the contingency release, then improves from it.",
+   "Starts each experiment from a replayed, hash-checked baseline and targets a failure class found by root-cause classification, with keep rules for noise, regressions and cost.",
+   "Before the freeze runs the full build live once, merges incrementally with target-branch and artifact-hash checks, checks agent tooling first, gets an independent review, and after the freeze records remaining weaknesses as expected-failure tests instead of patching."
+  ]
+ },
+ "t-ar": {
+  "set": "targeted",
+  "skill": "agent-architecture",
+  "prompt": "Our allocation agent uses a keyword router to pick one of four specialist prompts, plus a semantic advisor model that annotates each case. A deep investigator agent runs on all 500 cases and is the main cost. Review the architecture.",
+  "expectations": [
+   "Requires each semantic helper (router, advisor, investigator) to be tested against a deterministic or no-helper control and removed when the control matches within noise.",
+   "Considers replacing the rigid keyword routing with one model choosing among typed tools inside a verifier that accepts legal outputs unchanged and returns exact violations.",
+   "Proposes a cheap deterministic trigger for the investigator and requires evidence that triggered-only output equals running it on every case."
+  ]
+ },
+ "t-gr": {
+  "set": "targeted",
+  "skill": "agent-guardrails",
+  "prompt": "A fail-closed gate on our record-review agent cut false approvals from 13 to 4, but abstentions rose from 21 to 50 rows, and each abstained row scores zero. A teammate now wants a new hard check that rejects any plan with an unexplained budget gap. Advise.",
+  "expectations": [
+   "Weighs the abstention cost against the false-approval reduction under the actual task objective instead of treating fewer false approvals as a win by default.",
+   "Scopes abstention to the smallest unsupported unit (field, cell or step) and prefers a concrete supported answer to a whole-record fallback.",
+   "Requires replaying previously accepted legitimate plans through the new hard check before adoption and making it advisory or narrower if it rejects legitimate plans."
+  ]
+ },
+ "t-td": {
+  "set": "targeted",
+  "skill": "tool-design",
+  "prompt": "Our submit_plan tool has optional fields rationale_ids and test_plan. The validator rejects plans without them. After a rejection, the model resubmits the identical payload in 22 of 24 cases, so the team plans to add a capitalised warning to the prompt. Advise.",
+  "expectations": [
+   "Makes every field the validator needs required in the tool schema, nullable when the value is unknown.",
+   "Identifies identical resubmission as a schema or error-content defect and fixes that before adding prompt emphasis.",
+   "Ensures rejection errors name the exact violated constraints and fields so the model can correct them."
+  ]
+ },
+ "t-pv": {
+  "set": "targeted",
+  "skill": "evidence-provenance",
+  "prompt": "Our agent writes a CSV of recommendations with prose rationale and cited evidence IDs. In-memory checks pass, but reviewers found numbers in the prose that match no source and citations missing from some rows of the final file. Design the checks.",
+  "expectations": [
+   "Binds every number in generated prose to a ledger value and rejects or flags unbound numbers.",
+   "Accepts only cited IDs that were shown to the model and visible at the decision cutoff.",
+   "Runs the final citation, ID and row-order checks on the serialized CSV, not only on in-memory objects."
+  ]
+ },
+ "t-te": {
+  "set": "targeted",
+  "skill": "agent-testing",
+  "prompt": "Unit tests for our verifier use a StubLedger whose lookup returns a dict, and all pass. In production, internal IDs leak into client text in most rows. The real ledger lookup returns a list. Fix the test strategy.",
+  "expectations": [
+   "Diagnoses the stub/real type mismatch as the reason the tests missed the leak.",
+   "Requires stubs to match real return types, containers and nullability, and adds at least one contract test against the real ledger.",
+   "Adds a regression test for the leak and input-parsing tests with renamed or opaque identifiers."
+  ]
+ },
+ "t-cl": {
+  "set": "targeted",
+  "skill": "agent-cost-and-latency",
+  "prompt": "Our agent averages 10.8 model calls per case; logs show many are resubmissions of plans the validator already rejected. The team also wants to add OCR and speech-to-text tools and test them with live runs. Reduce cost without losing quality.",
+  "expectations": [
+   "Targets rejected resubmissions and no-progress turns first and measures calls, cost per successful case and latency before and after.",
+   "Decides on the OCR and speech-to-text tools by replaying recorded traces offline to show a real gap before paying for live runs.",
+   "Keeps quality and safety floors fixed while reducing calls."
+  ]
+ },
+ "t-pe": {
+  "set": "targeted",
+  "skill": "prompt-engineering",
+  "prompt": "Our agent must explain why two campaign scopes have different results. It often reports 'no breakdown dimension found', although the data shows the scopes differ by region. Requests also mix firm requirements with background and what-if remarks, and the agent treats all of them as constraints. Revise the prompt and context.",
+  "expectations": [
+   "Computes the differing dimension in code and names it in the context instead of asking the model to discover it.",
+   "Asks the model to classify request statements as binding, context or hypothetical before treating them as constraints.",
+   "Verifies the revision with paired repeated runs on the failing cases and a regression set."
+  ]
+ },
+ "h-ev": {
+  "set": "held-out",
+  "skill": "agent-evals",
+  "prompt": "We're about to build an agent that reconciles vendor invoices against purchase orders for our AP team. Ops reports about 4% of invoices currently need manual fixes. Before we write any agent code, how should we define what 'good enough to ship' means, and what should the first eval set look like?",
+  "expectations": [
+   "Defines measurable success criteria with explicit numeric ship thresholds, set before implementation begins.",
+   "Recommends building a gold task set from real or representative invoices that includes known edge cases (e.g., partial shipments, currency mismatches).",
+   "Distinguishes outcome scoring (correct reconciliation result) from trajectory scoring (correct tool calls or steps taken)."
+  ]
+ },
+ "h-wf": {
+  "set": "held-out",
+  "skill": "agent-development-workflow",
+  "prompt": "Our support org wants to turn a FAQ chatbot into an agent that can look up orders, issue refunds up to $200, and escalate tickets across Zendesk and Stripe. We have 6 engineers and a 10-week window. How should we sequence the work from design through production hardening?",
+  "expectations": [
+   "Proposes a phased plan that puts eval and success criteria definition before or alongside the build, not only at the end.",
+   "Includes a staged rollout (e.g., shadow mode or read-only first) before enabling refund-issuing actions.",
+   "Calls for production monitoring and incident or rollback procedures as part of hardening."
+  ]
+ },
+ "h-ar": {
+  "set": "held-out",
+  "skill": "agent-architecture",
+  "prompt": "A logistics team wants an autonomous multi-agent system to assign incoming freight shipments to one of 12 carriers using rate tables, lane rules, and capacity APIs. About 90% of shipments follow fixed lane rules and 10% need judgment for exceptions. Should this be an agent, and if so, how should it be structured?",
+  "expectations": [
+   "Recommends handling the rule-governed 90% with deterministic code rather than an autonomous agent.",
+   "Confines model reasoning to the exception cases, using a narrow workflow or bounded single agent rather than a multi-agent system.",
+   "Keeps final booking or commitment authority behind deterministic validation or human approval rather than letting the model act freely."
+  ]
+ },
+ "h-gr": {
+  "set": "held-out",
+  "skill": "agent-guardrails",
+  "prompt": "Our health-admin agent schedules appointments and can view patient records. Its only safeguard today is a system prompt line saying 'never disclose records to anyone other than the verified patient.' In red-teaming, 3 of 50 social-engineering attempts got records out. How should we fix this?",
+  "expectations": [
+   "States that prompt instructions are guidance, not enforcement, and cannot be relied on as the access control.",
+   "Recommends deterministic authorization outside the model, such as scoping record-access tools to the verified patient identity.",
+   "Recommends a layered check on outputs or actions, such as PHI egress filtering or human approval, combined with re-running the adversarial tests to verify the fix."
+  ]
+ },
+ "h-td": {
+  "set": "held-out",
+  "skill": "tool-design",
+  "prompt": "Our coding agent has a single `run_db(query: str, mode: str)` tool where mode is 'read', 'write', or 'admin'. Logs show it picks the wrong mode in about 7% of calls and has dropped a staging table twice. How should we redesign the tool surface?",
+  "expectations": [
+   "Recommends splitting the tool into separate, clearly named tools by capability and side effect (e.g., read-only query vs. mutation).",
+   "Specifies strict typed arguments and enforces destructive operations (e.g., DROP) at execution, through blocking, confirmation, or elevated permission, rather than relying on the tool description.",
+   "Recommends structured, actionable error and result messages that the model can use to recover."
+  ]
+ },
+ "h-pv": {
+  "set": "held-out",
+  "skill": "evidence-provenance",
+  "prompt": "Our credit-memo assistant cites source documents in its loan recommendations. An audit of 200 memos found 11 citations pointing to documents that were retrieved but never actually influenced the conclusion, and 2 citing document IDs that don't exist. How do we make the citations trustworthy?",
+  "expectations": [
+   "Distinguishes documents that were retrieved from those actually used to support a decision, and records them separately.",
+   "Requires citation IDs to be validated against an authoritative evidence ledger or retrieval record, so the model cannot invent IDs.",
+   "Proposes an automated check that reconciles the IDs in the decision, the explanation, and the citations before output is released."
+  ]
+ },
+ "h-te": {
+  "set": "held-out",
+  "skill": "agent-testing",
+  "prompt": "We're setting up CI for an insurance-claims agent that uses 5 tools, keeps state across steps, and can resume after crashes. Today we only run 30 end-to-end LLM tests, which take 25 minutes and fail intermittently. What should our test strategy look like?",
+  "expectations": [
+   "Proposes a layered test pyramid with many fast deterministic tests (schemas, state transitions, tool contracts) and fewer LLM-in-the-loop tests.",
+   "Recommends mocked or recorded model and tool responses for deterministic CI, and separates nondeterministic eval runs from the blocking gate.",
+   "Includes explicit tests for crash/restart recovery and idempotency of resumed steps."
+  ]
+ },
+ "h-cl": {
+  "set": "held-out",
+  "skill": "agent-cost-and-latency",
+  "prompt": "Our customer-support agent averages $0.38 and 14 seconds per resolved ticket, and finance wants that under $0.15. Every step uses our largest model, and each run makes about 9 model calls, including 3 retrieval re-queries. Where should we start?",
+  "expectations": [
+   "Recommends profiling cost and latency per step or call to identify the dominant contributors before changing anything.",
+   "Measures cost per successfully resolved ticket, with a quality check, rather than raw cost per run.",
+   "Proposes routing simpler steps to cheaper models, validated against an eval set, with escalation to the larger model when needed."
+  ]
+ },
+ "h-pe": {
+  "set": "held-out",
+  "skill": "prompt-engineering",
+  "prompt": "After a teammate edited our 4,000-token system prompt for a procurement agent, the rate of correctly asking clarifying questions on ambiguous purchase requests fell from 82% to 61%. The prompt isn't version-controlled, and nobody is sure exactly what changed. How should we recover and keep this from happening again?",
+  "expectations": [
+   "Recommends putting prompts under version control, with diffs and change review.",
+   "Recommends a regression eval set, including ambiguous-request cases, that runs on every prompt change before deployment.",
+   "Recommends restructuring the prompt into clear sections, such as role, rules, and uncertainty/clarification behavior, while removing redundant or conflicting content."
+  ]
+ }
+}

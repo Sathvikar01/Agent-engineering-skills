@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Version control: the prompt lives in git as a file (`prompts/procurement_agent/system.md`). Changes go through pull requests with a required reviewer."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "CI gate on every prompt change: Run the failed, regression and safety sets with paired repeated runs against the baseline. Require clarify-when-ambiguous ≥ baseline minus noise."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Split the 4,000-token prompt into labeled sections: role, scope, tool rules, clarification rules, output contract, examples. ... Prompt hygiene pass: after recovery, delete redundant or contradictory clauses."
+  }
+ ]
+}

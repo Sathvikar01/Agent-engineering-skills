@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Retrieved-but-unused documents go in a separate \"reviewed, not relied upon\" list rather than appearing as citations."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "A post-hoc validator resolves each handle to the real document ID and version hash, and rejects anything that doesn't resolve."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Closest: \"No orphan citations | Every citation attaches to a claim in the ledger | Strip it or reject\". The gates check citations against the ledger, but there is no explicit pre-release check that reconciles IDs across the decision, the explanation, and the citations."
+  }
+ ]
+}

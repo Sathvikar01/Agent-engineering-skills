@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The gate pays off only if 9c > ~20v, so c must exceed about 2.2v. ... If a false approval just scores zero, like an abstention, the gate is a net loss of about 20 rows."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Admit if verified. If not, abstain on that budget field or step only, and still return the other supported fields."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run the check, in shadow mode, over all previously accepted correct outputs ... If it rejects legitimate outputs, make it advisory or narrow it."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "For each one, log every model call, tool call, and retrieval with: ... Wall time split into model, retrieval, and tool time | Shows the latency bottleneck"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "cost per verified resolution = all attributable spend across all attempts, including failed and escalated runs, divided by verified resolutions."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Move the cheap roles to a smaller model. Add escalation to the large model only on validated hard-case signals ... Decide per role from measured accuracy on your own gold set"
+  }
+ ]
+}

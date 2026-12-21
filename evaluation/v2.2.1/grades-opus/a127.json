@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "A system-prompt instruction is a request, not an access control."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Every record-touching tool takes its scope from the session, not from model arguments"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Output filter: a deterministic check (not just another LLM) that blocks responses containing identifiers or fields outside the session's scope ... Re-run the 3 failing transcripts as regression tests."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Only \"Spot-check 20 rows it passes, and confirm it actually compares predicted and gold labels.\" It never scores gold against itself, never seeds gold mutations, and has no blind audit calibrating the 99% pass rate."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "\"Run each variant at least 5 times on the same cases ... and report mean and spread\" covers repeated reruns. Missing: any step confirming B's abstain gate actually fired before the metric is read."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "\"The 40 cases were used to write the rules ... says little about production\" and \"abstain rate (coverage)\" with \"abstains scored zero\" are present. Missing: any report of false accepts beside the abstention cost."
+  }
+ ]
+}

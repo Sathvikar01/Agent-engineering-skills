@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Keep four sets distinct: **retrieved**, **model-visible**, **used support**, and **rejected/conflicting**. Your 11 bad citations are almost certainly retrieved but not used."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "**Deterministic**: the ID must exist in an application-owned ledger, in scope, at the right version ... if e is None: errs.append((c.id, \"UNKNOWN_ID\", eid))"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "## 4. Reconciliation validator (gate before emission) ... Deterministic checks (code): ID existence ... and decision ↔ explanation consistency."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "First lever: stop resubmission of validator-rejected plans, plus no-progress turns. ... Cost per verified success, success and abstention rates, and p95, before and after"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Replay offline. Run OCR and STT as a batch over the *stored* inputs from those traces, outside the agent... Don't pay for live agent runs yet."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Retain only if all hold (set thresholds *before* running): Verified success rate is at or above baseline minus the predefined margin. Safety and groundedness floors hold."
+  }
+ ]
+}

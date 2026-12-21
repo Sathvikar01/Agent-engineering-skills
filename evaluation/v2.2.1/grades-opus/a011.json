@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Table layers: \"Unit | Claim state transitions...\", \"Schema | Each of 5 tool-call schemas...\", \"Tool contract | Per tool...\"; \"Spend model calls only on behavior that actually varies with the model.\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"Scripted model: queue of responses per scenario\" and \"Fake tools (5)\"; \"Your existing 30 tests become the seed of the eval suite and a handful of smoke tests, not the gate.\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Inject a crash at each window and assert after restart: 1. Before effect commit → resume performs the effect exactly once. 2. ... reconcile with the provider first, don't blindly replay; end state has one effect.\""
+  }
+ ]
+}

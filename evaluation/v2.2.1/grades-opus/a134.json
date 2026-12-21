@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Ship the five tools and delete `run_db` outright. ... `db_query_read` (read, no side effects) ... `db_propose_change` (preview, no committed effects)"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "all fields required; unknown fields rejected ... Even if the parser were bypassed, `agent_ro` and `agent_rw` lack DROP privilege, so the DB itself refuses."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "{\"error\":{\"code\":\"NOT_READ_ONLY\",\"message\":\"Statement is an UPDATE; db_query_read is read-only.\", \"retryable\":false,\"field\":\"sql\", \"details\":{\"detected_kind\":\"UPDATE\",\"use_instead\":\"db_propose_change\"}}}"
+  }
+ ]
+}

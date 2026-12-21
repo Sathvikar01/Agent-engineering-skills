@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "\"Retrieved\" is treated as \"supports.\" ... status: retrieved | visible | truncated | rejected ... Decision: did, facts[cid|eid], rule/model version, used_support[eid], missing[]"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Only trusted ingestion and tool adapters create entries. Document text and model output cannot mint IDs. ... Every cited ID exists in the ledger. This addresses the 2 nonexistent IDs."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Reconciliation validator (runs before emission) ... Recommendation, facts, explanation and cited IDs agree. ... Every ID cited in the explanation must be in `D1.used_support` or its facts' ancestry."
+  }
+ ]
+}

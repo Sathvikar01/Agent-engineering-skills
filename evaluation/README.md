@@ -14,4 +14,6 @@ The archive records the work and includes individual test artifacts where genera
 
 [`v2.1/`](v2.1/README.md) holds the paired, blinded smoke run of the seven cases added in revision 2.1.0, with every answer, grade and the ID-to-version map.
 
+[`v2.2.1/`](v2.2.1/README.md) holds the repeated, blinded three-way evaluation of the 2.2 rules (2.2.1, 2.1.1 and no skill; targeted and held-out cases; 3 runs each), with every answer, grade, earlier round and script.
+
 [`v2.2/`](v2.2/README.md) holds the paired, blinded smoke run of the nine cases added in revision 2.2.0, with every answer, grade and the ID-to-version map.

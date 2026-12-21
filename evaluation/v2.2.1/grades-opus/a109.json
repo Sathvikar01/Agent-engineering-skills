@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Move almost all verification to deterministic tests that stub the model, keep a small set of real-model evals for stochastic behavior; matrix lists Unit, Schema, and Tool contract layers with 'Model calls? No'"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Scripted model: a queue of canned responses per scenario... Fake tools (×5); Every commit/PR runs deterministic suites; 'Pre-release / nightly | Full eval suite ... off critical path'"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Crash after commit, before receipt → resume **reconciles first** (query provider by idempotency key), then does not replay."
+  }
+ ]
+}

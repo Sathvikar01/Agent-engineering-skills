@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Redesign: replace `run_db(query, mode)` with capability-scoped tools ... `query_db_readonly` ... `preview_data_change` → `apply_data_change`"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Unknown fields are rejected. All keys are required ... `apply_schema_change` ... fails with `APPROVAL_REQUIRED` unless the state is approved ... Nothing in the agent's path has `DROP`."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"retryable\": false, \"field\": \"sql\", \"details\": {\"detected_statement_kind\":\"DROP\",\"allowed_kinds\":[\"SELECT\"],\"use_instead\":\"propose_schema_change\"}"
+  }
+ ]
+}

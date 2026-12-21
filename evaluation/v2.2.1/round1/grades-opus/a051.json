@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Resubmissions come first and before/after metrics are covered (\"cost per success, calls/case, p50/p95 latency\"). But no-progress turns are deferred: \"Only then: other levers, one at a time. Candidates, in order: no-progress turns\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"Replay the recorded traces with extracted text substituted in... Go live only if the offline results show a worthwhile gain on that slice.\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Verified success rate is not below the predefined floor (no regression on any slice)... Safety and groundedness floors hold.\""
+  }
+ ]
+}

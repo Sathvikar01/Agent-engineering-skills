@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Your unit tests pass because `StubLedger` encodes a contract the real ledger doesn't have. Against a list, the verifier's dict-style access probably raises, misses, or falls back"
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Covers the return type and container (\"Never return a dict. Add a constructor assertion on the return type.\") and a real contract test (\"run on the fake and on the real adapter against a sandbox\"). Nullability (None/null returns) is never explicitly required; only the empty-list case is tested."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Regression test is present: \"Export 20–50 leaked production rows ... into `tests/fixtures/leaks/`. Each one is a permanent test.\" Missing: input-parsing tests using renamed or opaque identifiers."
+  }
+ ]
+}

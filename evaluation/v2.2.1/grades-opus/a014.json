@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Semantic advisor | No advisor | Allocation outcomes with and without annotations are equal within noise; Deep investigator | Fixed-lookup baseline ... | The baseline matches ... within noise"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "One model call for interpretation and classification, using typed outputs. This replaces the keyword router ... A verifier ... accepts any legal allocation unchanged and rejects illegal ones with exact violations."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "The trigger is computed from structured fields only, with no model call... For every case the trigger skips, the final allocation must be identical to the reference."
+  }
+ ]
+}

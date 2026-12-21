@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Most ship gates are unfilled placeholders, e.g. \"Values in brackets are placeholders for you to set.\" and \"upper 95% bound ≤ [X]%\". Only \"Zero observed critical authority violations\" is numeric."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"Use historical invoices with the *human-resolved* outcome\"; strata include \"Price / qty / tax / currency variance (exceptions)\" and \"Wrong/missing PO, partial delivery/GRN, split invoices\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"**Outcome (executable):** - Disposition match; per-field match against gold\" ... \"**Trajectory (separate score):** - Permission checks, tool selection and arguments\""
+  }
+ ]
+}

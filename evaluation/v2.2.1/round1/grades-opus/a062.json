@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "if n is None or not any(matches(n, v) for v in vals): errs.append(('UNBOUND_NUMBER', k, m))"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "if e.kind == 'E' and (not e.visible_to_model or e.observed_at > ctx.cutoff): errs.append(('NOT_VISIBLE_AT_CUTOFF', k, i))"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Write to `out.csv.tmp`, re-read it from disk with a strict parser, validate, then atomically rename. Never validate the objects you just serialized."
+  }
+ ]
+}

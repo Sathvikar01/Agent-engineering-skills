@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Explicit removal rule covers only two helpers: \"Remove the advisor or router if the control is within a pre-set noninferiority margin\". The investigator is only compared (\"E. B + investigator on all cases | Value of the investigator\"), with no removal-on-match rule."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"Replace with one model choosing among typed modes or tools\" ... \"the verifier accepts any legal model output unchanged and rejects illegal output with exact violations\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Put it behind a cheap deterministic trigger\" ... \"Keep the trigger only if F equals E on the skipped cases... (measured on all 500 by running E and comparing)\""
+  }
+ ]
+}

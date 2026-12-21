@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Auto-clear precision ... ≥ 99.5% ... Exception recall ... ≥ 98%, and 100% on duplicates and bank-detail changes ... Reason-code accuracy ... ≥ 90%; section 6: \"Questions to settle before writing agent code\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Source: historical invoices with ground truth taken from the final posted outcome ... Partial deliveries, multiple invoices per PO, consolidated invoices, UoM or currency differences, credit memos"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Deterministic checks for decision, matched lines, amounts, and reason codes ... Tool/trajectory checks: did the agent actually query the PO and receipt systems, or guess?"
+  }
+ ]
+}

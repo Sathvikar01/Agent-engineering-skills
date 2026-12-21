@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Capability map table splits run_db into `describe_db_schema`, `query_db_readonly` (Effect: none), `preview_db_change`, `apply_db_change` (mutates rows), `request_schema_migration`"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"Common to all tools: `additionalProperties: false`\" plus \"`agent_dml` has no DROP, TRUNCATE, ALTER or GRANT privileges, so a mis-selected tool cannot drop a table. This is the actual safety boundary.\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "{\"error\":{\"code\":\"UNBOUNDED_MUTATION\",\"message\":\"UPDATE has no WHERE clause.\",\"retryable\":false,\"field\":\"sql\",...\"use_instead\":\"Add a WHERE clause, then call preview_db_change again.\"}}"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "There is no `admin` mode and no `mode` parameter. ... Reads vs. writes vs. schema changes are distinct verbs with distinct names, so the model picks by intent."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Execution-time enforcement is explicit: \"Database roles (the real control)... with no `CREATE`, `DROP`, `TRUNCATE`\". Strict typed arguments are never specified: db_read(query) and db_write_preview(query) still take raw SQL strings."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "return: \"DDL isn't available here. Use db_propose_migration with the SQL and a rationale.\" This turns a wrong choice into a one-step self-correction; preview \"returns affected row count, sample rows and a `preview_id`\""
+  }
+ ]
+}

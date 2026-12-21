@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "\"Remove a helper (router, advisor, specialists) when the variant without it matches within measured noise.\" The investigator is left out of this removal rule; it is only compared to a fixed-control baseline it \"should beat\"."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"Give one model the typed proposal schema and the four domains' guidance as reference material or typed tools, and let the verifier enforce legality.\" + \"accepts any legal proposal unchanged; rejects illegal with exact violations\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Put it behind a cheap deterministic trigger and show the outputs are identical.\" + \"V5 final allocations must equal V6 on the labeled set, with zero missed material changes.\""
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Fix the metric before optimizing ... Tokens by category (input, cached input, output) per call ... Per-step latency (model vs. retrieval vs. tool), p50/p95"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Total spend across **all** attempts, including failed, retried and escalated-to-human runs, divided by **verified** resolutions | Cost per success."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Evaluate a smaller model **per role** on the gold set ... Escalate to the large model only on validated hard-case signals, such as failed validation"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Move the prompt into a repo as a file (`prompts/procurement_agent.md`), with PR review required. Run `git init` now and commit the current text as the baseline. ... diff it against the current prompt"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Frozen eval set runs on every prompt change. Block merge if clarification accuracy, false-clarification rate on clear requests, safety cases, or cost and latency regress beyond noise thresholds."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Split the prompt into sections (role, scope, tool rules, clarification policy, output contract, examples). ... Trim the 4,000 tokens: remove duplicated schema text (reference the actual schema), stale rules"
+  }
+ ]
+}

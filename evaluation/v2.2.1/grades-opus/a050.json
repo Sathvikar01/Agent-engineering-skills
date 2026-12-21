@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Resubmissions are prioritized (\"Stop resubmitting rejected plans (biggest win)\") and calls and \"Cost per successful case\" are tracked against a baseline. Latency is never measured, and no-progress turns are not targeted explicitly beyond \"Don't keep looping.\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "The answer assumes the tools get added and records live outputs for replay: \"capture live OCR/STT outputs once as fixtures, then use replay\". It never replays existing traces offline to show a real gap before deciding to add them or pay for live runs."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Quality is held: \"Task success / human-graded quality | hold | no drop beyond noise\". No safety floor is stated as fixed while calls are reduced."
+  }
+ ]
+}

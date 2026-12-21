@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Compute the diff in code and put it in context as a named object (`scope_diff`). Restrict the \"none found\" outcome to a verified-empty diff."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "The model classifies each as binding, context, or hypothetical *before* using it, and the output records the classification."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "running paired and repeated (≥5) runs of baseline vs. candidate on both named sets"
+  }
+ ]
+}

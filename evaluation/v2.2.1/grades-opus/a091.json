@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Closest: \"Persist the retrieval set, fact records, schema output...\" Fact records are made \"for each retrieved document\", and nothing explicitly records the docs used for the decision separately from those retrieved."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"The `doc_id` exists in the document store, and its version hash matches what was retrieved.\" plus \"`fact_id` restricted to an enum of the current run's IDs\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Closest: \"The rendered bibliography is generated in code from the claims\" and \"Deterministic validators (block on failure)\". No check reconciles IDs across the decision, the explanation and the citations."
+  }
+ ]
+}

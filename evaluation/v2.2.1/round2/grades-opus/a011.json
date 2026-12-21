@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "**Unit (hundreds, seconds).** Policy/coverage rules, money handling, permission checks, budget accounting, state transitions. ... keep a small number of model-backed tests only where model behavior actually matters"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Every commit/PR | Unit, schema, fake tool contracts, scripted integration, provenance, core recovery fault tests | Minutes, zero model calls ... Make the deterministic layers the merge gate, shrink live-model testing"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Crash at these points and resume: 1. before the effect commits; 2. after commit, before receipt persistence ... reconcile the uncertain outcome with the tool *before* any replay; exactly one effect"
+  }
+ ]
+}

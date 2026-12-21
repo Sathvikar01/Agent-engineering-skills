@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Require each token to equal a ledger `V*` or `C*` value that is **cited in the same sentence**... Reject any token that matches no ledger value."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "have `visible_to_model=true` in that run's assembly (not dropped or truncated), - have been observed at or before `decision_cutoff_time`"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run every check on the **file read back from disk** (`csv.reader`, strict, UTF-8)... Then call `validate_file` on the path, never on the in-memory list."
+  }
+ ]
+}

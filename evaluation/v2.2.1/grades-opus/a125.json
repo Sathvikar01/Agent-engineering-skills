@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "\"Move `rationale_ids` and `test_plan` into `required`.\" The answer never makes the fields nullable for cases where the value is unknown."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"The model is following the schema it was given.\" Schema and error fixes come first; the prompt change is step 5: \"Prompt change, if you still want one.\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Name the fields, give the expected type or source, and say explicitly that resubmitting the same payload will fail.\""
+  }
+ ]
+}

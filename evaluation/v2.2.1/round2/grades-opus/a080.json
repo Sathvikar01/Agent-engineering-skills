@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Put the prompt in git, stamp every trace with its hash... Every change goes through a PR with a named owner... diff it against the current one and sort every hunk"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Regression set | Cases that passed before: clear requests..., ambiguous requests that were asked about correctly... CI runs the paired, repeated eval on the failed set and the regression set."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "prompts/system.md # the prompt, one responsibility per section ... Fix the cause. Do not add \"ALWAYS ask clarifying questions\" on top of a conflict"
+  }
+ ]
+}

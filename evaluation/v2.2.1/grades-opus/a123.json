@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Weeks 1–2: Contract and evidence ... Build the eval set from historical tickets ... Baseline the current FAQ bot and wire up one rerun command. Define hard invariants"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Ship in stages: **read-only → shadow → human-approved refunds → autonomous refunds under the cap**."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Alerts on cap-adjacent volume and refund spikes. ... Finalize the runbook (kill switch, reconciliation, incident response)"
+  }
+ ]
+}

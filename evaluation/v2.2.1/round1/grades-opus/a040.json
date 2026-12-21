@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Compare total score (correct rows minus P × false approvals), not false-approval count alone."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "An unexplained gap should abstain on or repair the *budget cell*, not zero the whole row. ... Admit if it reconciles, otherwise abstain on that field only."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run the check over previously accepted legitimate outputs and over all 50 abstained rows. If it rejects legitimate plans, narrow it or keep it advisory."
+  }
+ ]
+}

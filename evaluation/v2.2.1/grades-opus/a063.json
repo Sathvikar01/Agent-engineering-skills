@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Success and kill criteria. For example, containment rate, wrong-refund rate ... Agree on thresholds before building."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Ship in stages: read-only, then shadow refunds, then human-approved refunds, then autonomous refunds at a low cap."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "automatic rollback triggers (reconciliation mismatch, wrong-refund report, error-rate spike)... Write runbooks (kill switch, reconciliation mismatch, Stripe outage), the on-call rotation"
+  }
+ ]
+}

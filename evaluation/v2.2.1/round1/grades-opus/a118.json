@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The tests passed because `StubLedger.lookup()` returns a `dict` and the real ledger returns a `list`. The verifier passed against the stub, but production exercised a different code path."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "def lookup(self, key: str) -> Sequence[LedgerEntry]: ...   # list, never dict, may be empty ... Same contract suite runs against `StubLedger` and the real `Ledger` (sandbox or recorded)"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Capture one or more production rows that leaked, scrub them, and commit them as fixtures. Pin them with a test named for the incident. ... Renamed or opaque IDs (UUIDs, a new prefix, mixed case, IDs embedded in URLs) | Still detected"
+  }
+ ]
+}

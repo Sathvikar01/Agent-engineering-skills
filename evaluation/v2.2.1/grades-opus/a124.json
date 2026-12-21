@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Code computes the per-dimension scope diff and passes the ranked candidates as evidence. ... `<scope_diff_result>` (pre-run by the harness, so the model cannot skip it): ranked candidates"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Classify every part of the request into one type: - requirement ... - background ... - hypothetical ... Only items typed `requirement` constrain the analysis."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Run v1 and v2 on the frozen set, plus a sample of real failing traces, as paired comparisons. ... Run each case several times (for example 5) ... no regression on injection, ID validation, or consistency cases"
+  }
+ ]
+}

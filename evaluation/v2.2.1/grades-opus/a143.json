@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The tests pass because `StubLedger.lookup` returns a `dict` and the real one returns a `list`. The verifier's code path that scrubs or maps internal IDs only works against the dict shape."
+  },
+  {
+   "verdict": "FAIL",
+   "expectation": 1,
+   "evidence": "Return types and containers are covered (\"make both the stub and the real ledger satisfy it\", \"assert isinstance(res, list)\"), and a contract test runs against the real ledger. Nullability is never stated as a requirement; only implied by \"assert ledger.lookup(\"nonexistent\") == []\"."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "A leak regression test is present: \"Add the output-guard test and reproduce the production leak using a list-returning fake.\" There are no input-parsing tests using renamed or opaque identifiers; the closest is the Hypothesis test over generated entries."
+  }
+ ]
+}

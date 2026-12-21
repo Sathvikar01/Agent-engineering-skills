@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Split the tool by permission boundary. ... `query_db_readonly` | read-only role, read-only txn | none ... `preview_db_change` → `apply_db_change` | DML role"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"sql\": \"string, ≤10,000 chars, single statement\" ... \"max_rows\": \"integer 1–500\" ... Enforce each boundary with a separate DB credential, not just a tool description. ... revoke `DROP`, `TRUNCATE`"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "{\"ok\":false,\"error\":{\"code\":\"WRONG_TOOL\",\"message\":\"Statement is UPDATE; read tool accepts SELECT only.\",\"retryable\":false,\"field\":\"sql\",\"suggested_tool\":\"preview_db_change\"}}"
+  }
+ ]
+}

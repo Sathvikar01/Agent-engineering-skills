@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Initialize version control... run `git init` and commit that snapshot. / PRs require review from a prompt owner via CODEOWNERS / A smaller prompt is easier to diff, review, and reason about."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "`fail_set` | Ambiguous requests where the agent now proceeds instead of asking ... CI gate runs both sets with paired repeats and fails the PR if... Clarify accuracy drops below baseline minus noise."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Split the 4,000 tokens into responsibility blocks: role, scope, tool rules, output contract, ambiguity and clarification rules, examples... Delete contradictory or redundant clauses rather than layering on defenses."
+  }
+ ]
+}

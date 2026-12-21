@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "## 2. Baseline ledger (instrument before changing anything) ... What share of spend is the 3 re-queries plus the large-context reasoning calls?"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "total spend across all attempts ... / verified resolutions ... Define \"resolved\" as verified (customer confirmation, no reopen within N days, or QA-sampled)"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Escalation rule: small first, large on hard-case or validation failure signals ... Include provider-error fallbacks and difficult tickets in the test set."
+  }
+ ]
+}

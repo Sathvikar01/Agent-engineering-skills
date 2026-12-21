@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "replace `run_db(query, mode)` with capability-scoped tools ... `query_db_readonly` | read ... `preview_db_change` → `commit_db_change` | bounded write"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "// input (additionalProperties: false) ... The server parses the SQL and rejects anything outside the tool's class, instead of trusting the label. ... The agent gets no DDL or destructive-admin capability."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "{ \"error\": { \"code\": \"…\", \"message\": \"safe text\", \"retryable\": false, \"field\": \"sql\" ... `WRONG_TOOL` ... `details.use_instead` names the right one"
+  }
+ ]
+}

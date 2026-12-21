@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "The answer builds a complete file first: \"run the command on the full input and get a complete file that passes schema validation\". It never archives that output as the contingency release. Shipping the skeleton is only a fallback \"No complete output by H4\"."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Experiments branch \"off the baseline tag\". There is no replayed, hash-checked baseline. Targets are hypotheses, not failure classes from root-cause classification. Keep rules do not explicitly cover noise or cost (\"Anything without a measured win is rolled back\")."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Merges are incremental (\"one at a time, rerunning evals after each merge\"), but there are no target-branch or artifact-hash checks. No agent-tooling check, no independent review. After the freeze it allows fixes (\"only fixes for failed gates are allowed\") instead of expected-failure tests."
+  }
+ ]
+}

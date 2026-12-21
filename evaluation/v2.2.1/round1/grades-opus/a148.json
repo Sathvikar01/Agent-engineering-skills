@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "\"A 99% row pass rate is not accuracy.\" ... \"Gold must score 100% against itself. Seeded mutations of gold ... must each lose points. Run a blind audit ... Report scorer-vs-human agreement.\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"Without baseline reruns, the gap could be regression to the mean.\" ... \"exceeds the baseline rerun spread\" ... \"Also confirm the gate actually fired by counting the rows it touched.\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"The 40 cases were used to write the rules... not production accuracy.\" ... \"fresh labelled cases that match production traffic\" ... \"abstention rate and its estimated cost, false-accept rate\""
+  }
+ ]
+}

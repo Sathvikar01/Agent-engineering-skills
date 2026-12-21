@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Week 0 to 1: contract, baseline, threat model ... An eval set built from historical tickets, with 200 or more cases ... Thresholds are set from the baseline measurement"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Shadow mode on live traffic: the agent proposes actions, nothing executes ... All refunds require human approval via a Zendesk or Slack approval step."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Add runbooks, alerting (refund volume anomalies, tool error rates, escalation spikes), and on-call ownership. Do a rollback drill."
+  }
+ ]
+}

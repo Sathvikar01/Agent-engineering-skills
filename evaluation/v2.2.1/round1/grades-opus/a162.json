@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "A prompt line is guidance, not a boundary. ... More prompt wording will lower the rate but never make it zero."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "The record tool takes no patient identifier from the model. `get_record(fields)` resolves the subject from `session.verified_patient_id`."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Output check: unverified sessions can't contain PHI patterns ... Red-team rerun: rerun the same 50 attacks plus new variants ... Pass criterion: 0 successful disclosures"
+  }
+ ]
+}

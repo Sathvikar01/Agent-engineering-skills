@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Targets resubmissions first (\"Make rejections non-repeatable (largest saving)\") and baselines calls and p95 latency, but measures only \"cost per case\", not cost per successful case. Never explicitly targets no-progress turns."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Assumes the tools will be added: \"capture real OCR/STT responses once, then replay them in agent-level tests\". It never replays existing traces offline to show a real capability gap before paying for live runs."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Sets quality floors (\"Final validator pass rate | No drop\"; \"Task success... No drop beyond noise\") but names no safety floor kept fixed while reducing calls."
+  }
+ ]
+}

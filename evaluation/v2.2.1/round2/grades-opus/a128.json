@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "`StubLedger.lookup()` returns a `dict`, but the real ledger returns a `list`. Every unit test therefore exercised a code path production never takes."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "asserts `FakeLedger` output has the same types, containers and nullability. ... Same test suite runs against the stub and the real ledger (sandbox)"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Take 3–5 real production rows that leaked (scrubbed) and replay them through the verifier ... IDs that don't look like `INT-123`, such as UUIDs, hashes and renamed fields"
+  }
+ ]
+}

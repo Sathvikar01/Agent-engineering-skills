@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "A complete valid output file for every input, archived as the **contingency release**, before any new capability ... This is the fallback release. Every later change must beat it."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Hypothesis: <one failure class, by earliest root cause, from the baseline report> Baseline: <commit> + <output hash>; replay it first and confirm the hash ... beyond measured noise; critical slices don't regress; cost <= <budget>"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "After each merge, run the evals, check the target branch state, and compare the output artifact hash. / Pre-dispatch check for the AI agents / Independent review / strict expected-failure tests ... not last-minute patches"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The unit tests pass because `StubLedger.lookup()` returns a `dict` while the real ledger returns a `list`. The tests exercise a code path production never takes."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Shared contract suite on the fake and the real adapter: return type, container, nullability, ordering, empty result, multiple matches | Fake in fast CI, real adapter against a resettable sandbox"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Add a failing test that uses a list-returning ledger and asserts no internal ID appears in client text... Include opaque IDs (UUIDs, hashes) and renamed ones (an old ID alias, a changed prefix)."
+  }
+ ]
+}

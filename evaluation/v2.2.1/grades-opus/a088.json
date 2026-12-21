@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "If false approvals are only scored 0 like an abstention, the gate was a net loss. If they carry a penalty or real downstream harm, it may be a clear win. **Confirm the actual cost ratio before deciding anything.**"
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Missing: no scoping of abstention to a field, cell or step. Closest text is record-level: \"Typed abstention (`budget_gap_unexplained`), routed to human review\" plus a bounded repair step that rebuilds the whole plan."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Answer these from a replay of your labeled rows... how many are truly bad versus correct-but-poorly-documented?\" and \"keep it advisory or route those rows to human review until the cost ratio justifies it\""
+  }
+ ]
+}

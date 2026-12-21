@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Put the prompt in a repo as a file (for example `prompts/procurement_agent/system.md`) with a changelog... Require PR review for prompt changes, the same as code."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "CI gate on every prompt PR - Run the frozen failure set and regression set with repeated runs. - Block merge if the clarification rate drops below baseline"
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "It covers removal: \"delete redundant and contradictory ones as separate, tested changes.\" It never recommends restructuring the prompt into sections such as role, rules and clarification behavior."
+  }
+ ]
+}

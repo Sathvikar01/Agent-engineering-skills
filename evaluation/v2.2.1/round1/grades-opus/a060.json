@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Build a **hybrid**: a deterministic assignment engine for the ~90% fixed-lane traffic"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "plus a **single bounded model-assisted exception handler** (one model choosing among typed, read-only tools) for the ~10% that need judgment"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "A deterministic validator and policy layer sits between any model proposal and the booking side effect."
+  }
+ ]
+}

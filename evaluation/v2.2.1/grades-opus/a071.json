@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "At most 9 of the 29 new abstentions were previously wrong approvals, so at least 20 were rows the old system did not get wrong... Whether this is a net win depends on cost."
+  },
+  {
+   "expectation": 1,
+   "verdict": "FAIL",
+   "evidence": "Missing: abstention is never scoped to a field, cell or step. The answer only offers row-level outcomes: \"Still unexplained | Typed abstention, or route to human review if the row is high-value\"."
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Replay is present: \"how many currently correct approvals it would newly reject\". But it accepts some legitimate rejections instead of requiring an advisory or narrower check: \"Newly rejected correct rows are small relative to the false approvals avoided\"."
+  }
+ ]
+}

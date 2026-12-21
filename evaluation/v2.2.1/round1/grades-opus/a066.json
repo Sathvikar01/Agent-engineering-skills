@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "The current gate trades **9 fewer false approvals for 29 more zero-scored rows**. That is only a win if one false approval costs more than about 3.2 abstained rows' worth of lost value."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Abstain on the budget field/line item or plan step that lacks support, not the whole row. Score the supported remainder."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Replay before enforcing. Run the budget-gap check over previously accepted *legitimate* outputs... If it rejects legitimate outputs, narrow it ... or leave it advisory."
+  }
+ ]
+}

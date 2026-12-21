@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "**1** | Contract, baseline and eval set. Confirm refund policy rules with Support/Finance... Mine historical tickets into a labeled set"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Autonomy ramp | Shadow mode, then human-approved, then autonomous at a lower initial cap, then $200."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Add dashboards and alerts (refund volume, cap-denials, error rates...) and the **kill switch** (config flag that drops to escalate-only without a deploy)."
+  }
+ ]
+}

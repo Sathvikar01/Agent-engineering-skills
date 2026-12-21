@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "a deterministic workflow for the roughly 90% rule-following shipments"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "a **single bounded agent with typed tools** for the roughly 10% exceptions... Multi-agent | Rejected"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "a deterministic verifier and authority layer checks everything it proposes... requires human approval. The model cannot override these."
+  }
+ ]
+}

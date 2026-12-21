@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "A prompt line is guidance, not enforcement. The 3/50 (6%) leak rate shows the real architecture is \"the model decides who gets records.\""
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Record tools take no `patient_id` from the model. The executor injects `principal_id` from the session."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Output check for identifiers not in the session's scope (MRN, name, DOB patterns) ... Replay the 50 red-team attempts against the new build"
+  }
+ ]
+}

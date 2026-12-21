@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Each token must match a `bound_numbers` entry... An unbound number fails the row."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "It was in `ModelView.evidence_ids_shown` (not truncated or dropped at assembly). - Its source was visible at `decision.cutoff_time`, not only valid at write time."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "3. Checks, in order (all run on parsed rows) ... The row count and `row_id` set and order match the decision set."
+  }
+ ]
+}

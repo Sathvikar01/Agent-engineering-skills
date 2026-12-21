@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "L1 Tool unit/contract tests | Each of the 5 tools: input schema validation... | L2 State and reducer tests | State transitions... 50-100 ... L6 Live-LLM smoke | 6-8 critical scenarios"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "L4 ... fake LLM that returns canned responses ... L5 Recorded-replay trajectories ... Nightly: L7 with k=3-5. It alerts rather than blocks (note: L6 live smoke remains in the blocking PR gate)"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Kill-and-resume equivalence ... kill the process after step N, restart, and resume ... idempotency keys derived from (claim_id, step_id), so test that they are stable across restarts."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Unit and property tests (target: under 1 min, thousands of cases). Cover payout math, coverage rules, state-machine transitions... Keep as 3–5 smoke E2E tests, run nightly and pre-release."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Every PR/commit | Unit, property, schema, tool fakes, scripted integration, trajectory replay... ~3–5 min, no model calls | Nightly | Full eval suite... Off the PR path"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Crash points: before effect, after effect and before receipt, after receipt and before state save, and mid-resume... resume of a terminal checkpoint (it must reuse the outcome or reject, with no re-dispatch)"
+  }
+ ]
+}

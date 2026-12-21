@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "FAIL",
+   "evidence": "Required is covered: \"Put `rationale_ids` and `test_plan` in `required`\". Nullable is not: for unknown values it uses a sentinel, \"allow an explicit value like `test_plan: {\"not_applicable_reason\": \"...\"}`\", and never mentions null."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "\"The 22/24 identical resubmits are almost certainly caused by the tool definition\" ... \"Rerun the same 24 cases after changes 1 and 2 (before adding any prompt text)\""
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"submit_plan rejected: missing required fields: rationale_ids, test_plan.\" ... \"Name the missing fields, say what to do, and show the expected shape.\""
+  }
+ ]
+}

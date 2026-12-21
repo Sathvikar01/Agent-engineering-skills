@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "zero observed unauthorized writes or payment actions, and zero critical false accepts ... Proposed ship gates (agree with AP/Finance, then freeze before seeing scores)"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Ops fix log: price, qty, tax, currency, freight, UoM, wrong or missing PO, duplicate | ... Within/at tolerance, partial shipments, multi-PO, PO revisions, credit memos"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Executable assertions, outcome: Per-field accuracy against gold ... Executable assertions, trajectory: Only permitted tools called."
+  }
+ ]
+}

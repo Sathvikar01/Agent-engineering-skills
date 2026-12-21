@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Step 0 (1-2 days): Get a per-call cost breakdown ... Step name, model, input tokens, output tokens, cached tokens, latency"
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Also track **cost per *resolved* ticket**, not per run. A cheaper agent that resolves fewer tickets can make the number worse. ... Track resolution rate, escalation rate, reopen rate, and CSAT alongside cost."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Then add a **cascade**: the small model handles the ticket, and low confidence or policy-risk triggers escalate to the large model. Validate each swap on an eval set before shipping it."
+  }
+ ]
+}

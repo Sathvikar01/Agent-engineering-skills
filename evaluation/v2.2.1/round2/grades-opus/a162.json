@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "A prompt line is guidance, not enforcement. ... Just don't count it as protection."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Remove the patient-ID parameter from record tools, or have the executor ignore it and inject the session's ID."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Output gate. Before sending, verify that PHI-bearing fields in the reply originate from authorized tool results ... Replay all 50 red-team transcripts and confirm that the tool calls were denied"
+  }
+ ]
+}

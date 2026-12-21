@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Archive the file as `releases/contingency/output.*` and record its SHA-256... From here on, improvement means beating this artifact on the eval, not replacing it on faith."
+  },
+  {
+   "verdict": "FAIL",
+   "expectation": 1,
+   "evidence": "Root-cause classification and keep rules are present (\"classify current failures by earliest root cause\"; \"beats repeated-run noise, passes the regression set... stays within budget\"). However, the baseline is only \"run it on the contingency build and save the results\". Nothing says each experiment starts from a replayed, hash-checked baseline."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "\"Run the full integrated build live at least once\"; \"After each merge, check the target branch, rerun the eval, and compare the output hash\"; \"Check that agents have what they need\"; \"Get one independent review\"; \"strict expected-failure test\""
+  }
+ ]
+}

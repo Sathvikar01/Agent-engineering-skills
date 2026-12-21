@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Retrieved ≠ visible ≠ used. `visible` means the span was actually in this model call's context... `used` is only a *proposal* from the model, and the validator verifies it."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Every cited ID exists in this run's ledger. This eliminates the 2 fabricated IDs."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "Reconcile (below). Set `used` only for support that passes. ... Decision ↔ explanation consistency ... Render citations from the validated claim-support map."
+  }
+ ]
+}

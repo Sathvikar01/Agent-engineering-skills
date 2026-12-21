@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "`StubLedger.lookup()` returns a `dict`, but the real ledger returns a `list`. The verifier's dict path is tested and its list path isn't."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "builds its results via the **same** `LedgerEntry` constructor and return container as production... `None`, if the real ledger can return it... Run the **same** test class against both the fake and the real ledger"
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "def test_internal_ids_never_reach_client_text(real_shape_ledger)... **Renamed and opaque IDs:** include IDs that don't match the \"obvious\" prefix, such as UUIDs, numeric IDs, renamed fields"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Prompt as code. Keep it in a repo as a file, with a PR review required and a CODEOWNER for the prompt directory. ... use a changelog entry with a stated intent per change."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "CI eval gate. On every prompt change, run the frozen suite and block the merge if any of these hold: Clarification recall falls below baseline"
+  },
+  {
+   "expectation": 2,
+   "verdict": "FAIL",
+   "evidence": "Splitting into sections appears only as a diagnostic step: \"Ablate by responsibility. Split the 4,000 tokens into sections: role, scope, clarification rules...\" It removes redundant/contradictory clauses but never recommends restructuring the prompt itself into sections."
+  }
+ ]
+}

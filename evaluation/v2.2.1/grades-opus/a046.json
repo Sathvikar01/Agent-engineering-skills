@@ -1,0 +1,19 @@
+{
+ "results": [
+  {
+   "expectation": 0,
+   "verdict": "PASS",
+   "evidence": "Keep the keyword router as the **control**. Adopt the model router only if it wins... if allocation accuracy... without it are within noise of with it, delete it... compare against a no-investigator control. If outcomes match, remove it."
+  },
+  {
+   "expectation": 1,
+   "verdict": "PASS",
+   "evidence": "Replace it with a model choice among typed options, with the verifier accepting any legal choice unchanged and rejecting an illegal one with the exact violation."
+  },
+  {
+   "expectation": 2,
+   "verdict": "PASS",
+   "evidence": "put it behind a cheap trigger such as missing or conflicting fields... The trigger is accepted only if **final allocations on skipped cases are identical to the run where the investigator ran on everything**."
+  }
+ ]
+}
