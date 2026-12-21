@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t d">
+  <title id="t">Agent Engineering Skills</title>
+  <desc id="d">An uncertain wavy path passes through a gate and leaves as a straight, verified path: models handle uncertainty, deterministic code handles authority.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="gate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <rect x="4" y="4" width="248" height="248" rx="52" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2"/>
+  <path d="M36 128 C 50 84, 70 84, 82 128 S 110 172, 124 128" fill="none" stroke="url(#wave)" stroke-width="14" stroke-linecap="round"/>
+  <rect x="128" y="62" width="16" height="46" rx="8" fill="url(#gate)"/>
+  <rect x="128" y="148" width="16" height="46" rx="8" fill="url(#gate)"/>
+  <path d="M124 128 H 176" fill="none" stroke="#22D3EE" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="198" cy="128" r="26" fill="#34D399"/>
+  <path d="M186 129 l8 8 l15 -17" fill="none" stroke="#0B1220" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

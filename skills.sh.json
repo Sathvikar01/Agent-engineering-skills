@@ -1,0 +1,31 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "1 · Design",
+      "description": "Start here. Choose the simplest architecture and run the full build from uncertainty map to verified release.",
+      "skills": ["agent-development-workflow", "agent-architecture", "agent-orchestration"]
+    },
+    {
+      "title": "2 · Build the parts",
+      "description": "Prompts, tools, structured output, retrieval and state, each with a clear contract.",
+      "skills": ["prompt-engineering", "tool-design", "structured-output-design", "rag-engineering", "agent-state-and-memory"]
+    },
+    {
+      "title": "3 · Make it safe",
+      "description": "Models propose; trusted code validates, authorizes and records the evidence.",
+      "skills": ["deterministic-authority", "agent-guardrails", "agent-security", "human-in-the-loop", "evidence-provenance"]
+    },
+    {
+      "title": "4 · Prove it works",
+      "description": "Eval-first quality gates, a risk-based test pyramid and tool usability measurement.",
+      "skills": ["agent-evals", "agent-testing", "tool-evals"]
+    },
+    {
+      "title": "5 · Run it",
+      "description": "Traces, safe recovery, and cost and latency per verified successful task.",
+      "skills": ["agent-observability", "agent-failure-recovery", "agent-cost-and-latency"]
+    }
+  ]
+}

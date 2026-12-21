@@ -1,10 +1,16 @@
-# Agent Engineering
+<p align="center"><img src="assets/logo.svg" alt="Agent Engineering Skills logo" width="72"></p>
+
+# Agent Engineering: full catalogue
+
+> **New here?** Read the [getting-started guide](docs/GETTING-STARTED.md) first. This page is the detailed reference: the build flow, the terms, and each skill's triggers, non-triggers, relationships and evidence.
 
 Collection revision: **2.2.0**. Nineteen global, framework-agnostic skills; each works on its own, and references to other skills are optional companions. Versions: 2.2.0 for the nine skills revised in 2.2 (agent-architecture, agent-cost-and-latency, agent-development-workflow, agent-evals, agent-guardrails, agent-testing, evidence-provenance, prompt-engineering, tool-design); 2.1.1 for agent-failure-recovery and agent-observability; 2.0.1 for agent-orchestration and agent-security; 2.0.0 for deterministic-authority, rag-engineering and structured-output-design; 1.0.1 for agent-state-and-memory, human-in-the-loop and tool-evals. Patch releases (x.y.1) change only wording that made optional companion skills sound required, plus the agent-development-workflow step-14 ownership rule. The eval-status column below reports the 2.0.0 runs; the 2.1 additions were checked in a paired, blinded smoke run (see [evaluation/v2.1](evaluation/v2.1/README.md)); the 2.2 cases are not yet executed.
 
 Models handle uncertainty. Deterministic software handles authority wherever correctness can be specified. Evidence decides whether changes survive. The engineering loop continues beyond generation. Choose the simplest architecture that correctly handles uncertainty; avoid both agentification and brittle deterministic overcorrection.
 
 ## Recommended Full Agent Build Flow
+
+In plain words: understand the task, decide what needs a model and what must be plain code, write the evals and contracts first, build one complete safe path, then improve it one measured change at a time.
 
 UNDERSTAND → MAP UNCERTAINTY → CLASSIFY ARCHITECTURE → BASELINE + EVALS → FREEZE CONTRACTS + INVARIANTS → MODEL/DETERMINISTIC BOUNDARY → AUTHORITY → EVIDENCE FLOW → TOOLS/RETRIEVAL/STATE → BOUNDED ORCHESTRATION → SMALLEST VERTICAL SLICE.
 
@@ -87,7 +93,12 @@ Current Claude CLI preflight is not logged in; untouched official trigger runner
 ```text
 Agent-engineering-skills/
   README.md
+  CHANGELOG.md
   LICENSE
+  skills.sh.json         # skill groups on skills.sh
+  assets/                # logo.svg, banner.png, social-preview.png, release images
+  docs/
+    GETTING-STARTED.md
   AGENT-ENGINEERING-SKILLS.md
   VALIDATION-REPORT.md
   evaluation/

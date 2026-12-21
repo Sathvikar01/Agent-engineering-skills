@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/logo.svg" alt="Agent Engineering Skills logo" width="72"></p>
+
 # Evaluation evidence
 
 Each skill directory contains its behavioral cases in `evals/evals.json` and positive/negative trigger cases in `evals/trigger-evals.json`. The collection-level findings and preserved failed assertions are in the repository-root `VALIDATION-REPORT.md`.

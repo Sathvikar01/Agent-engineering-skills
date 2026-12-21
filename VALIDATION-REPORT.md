@@ -1,4 +1,8 @@
+<p align="center"><img src="assets/logo.svg" alt="Agent Engineering Skills logo" width="72"></p>
+
 # Agent Engineering: revision 2 validation report
+
+> This report records how the skills were tested, what passed, what failed and what is still unverified. For a short overview, see the [README](README.md#-evaluation).
 
 Date: 5 October 2026.
 

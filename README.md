@@ -1,75 +1,169 @@
-# Agent Engineering Skills
+<p align="center">
+  <img src="assets/banner.png" alt="Agent Engineering Skills: models handle uncertainty, deterministic code handles authority" width="100%">
+</p>
 
-[![Validate skills](https://github.com/Sathvikar01/Agent-engineering-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/Sathvikar01/Agent-engineering-skills/actions/workflows/validate.yml)
+<p align="center">
+  <a href="https://github.com/Sathvikar01/Agent-engineering-skills/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Sathvikar01/Agent-engineering-skills?sort=semver&color=6366F1&label=release"></a>
+  <a href="https://github.com/Sathvikar01/Agent-engineering-skills/actions/workflows/validate.yml"><img alt="Validate skills" src="https://github.com/Sathvikar01/Agent-engineering-skills/actions/workflows/validate.yml/badge.svg"></a>
+  <a href="https://skills.sh/sathvikar01/agent-engineering-skills"><img alt="skills.sh" src="https://img.shields.io/badge/skills.sh-19%20skills-22D3EE"></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-34D399"></a>
+</p>
 
-A framework-agnostic collection of 19 agent skills for designing, building, evaluating, and operating AI agents and model-powered workflows.
+<p align="center">
+  <b>A collection of 19 agent skills</b> for designing, building, evaluating and operating AI agents.<br>
+  Works with Claude Code, Codex, Cursor and any agent that reads <code>SKILL.md</code>.
+</p>
 
-The core idea: **models handle uncertainty; deterministic code handles authority.** A model may propose an action, but trusted software validates it, authorizes it, and records the evidence. Every skill applies that boundary to one part of the system, and every skill says when *not* to use it, so agents load only the one that fits.
+<p align="center">
+  <a href="#-quick-start">Quick start</a> ·
+  <a href="#-how-it-works">How it works</a> ·
+  <a href="#-which-skill-do-i-need">Which skill?</a> ·
+  <a href="#-the-19-skills">All skills</a> ·
+  <a href="#-whats-new-in-220">What's new</a> ·
+  <a href="docs/GETTING-STARTED.md">Guide</a>
+</p>
 
-## Install
+---
 
-With the [skills CLI](https://skills.sh) (works with Claude Code, Codex, Cursor and other agents that read `SKILL.md`):
+## 💡 What is this?
+
+A **skill** is a folder with a `SKILL.md` file: short, expert instructions that a coding agent loads only when your task needs them. You do not call a skill by hand. When you ask your agent to *"design evals for my support agent"*, it loads `agent-evals` and follows it.
+
+This collection teaches your agent **how to engineer AI agents that hold up in real use**: clear contracts, safe boundaries, honest evaluation and recovery from failure. Every rule says *when to use it* and *when not to*, so the agent loads only what fits.
+
+> [!TIP]
+> **The one idea behind all 19 skills:** *models handle uncertainty; deterministic code handles authority.*
+> A model may read, interpret and propose. Trusted code checks the proposal, decides if it may run, and records the evidence.
+
+## 🚀 Quick start
 
 ```bash
+# Install all 19 skills
 npx skills add Sathvikar01/Agent-engineering-skills
-```
 
-Install a single skill:
-
-```bash
+# Or install one skill
 npx skills add Sathvikar01/Agent-engineering-skills --skill agent-evals
-```
 
-List the skills without installing:
-
-```bash
+# See the list first
 npx skills add Sathvikar01/Agent-engineering-skills --list
 ```
 
-## Skills
+Then start a new agent session and ask for agent work in plain words:
 
-| Area | Skill | Use it to |
+| You ask your agent… | It loads… |
+|---|---|
+| "Plan the build of a claims-review agent, from evals to release" | `agent-development-workflow` |
+| "Should this be a workflow or an agent?" | `agent-architecture` |
+| "Write the eval set and pass rules before I build it" | `agent-evals` |
+| "Design the tool schema for `submit_plan`" | `tool-design` |
+| "The agent issued a refund it should not have. Fix the boundary" | `deterministic-authority` |
+
+## 🧭 How it works
+
+Every skill applies the same boundary to one part of an agent system:
+
+```mermaid
+flowchart LR
+    I["📥 Request + evidence"] --> M["🧠 Model<br/>reads, interprets, proposes"]
+    M -- proposal --> V{"🛡️ Trusted code<br/>validates + authorizes"}
+    V -- admitted --> E["✅ Effect + receipt"]
+    V -- "rejected, with exact reasons" --> M
+    V -- "no safe option" --> H["🙋 Abstain or ask a human"]
+    E --> L[("🧾 Evidence + trace")]
+```
+
+- **The model** handles what is fuzzy: language, intent, judgment.
+- **Code** handles what must be right: permissions, money, state changes, legal limits.
+- **Evidence** decides what survives: every change is measured against a baseline before you keep it.
+
+## 🗺️ Which skill do I need?
+
+Follow the build from left to right. Start with `agent-development-workflow` if you are not sure; it points to the others when they are needed.
+
+```mermaid
+flowchart LR
+    D["1 · Design<br/>architecture<br/>development-workflow<br/>orchestration"] --> B["2 · Build the parts<br/>prompts · tools<br/>structured output<br/>RAG · state + memory"]
+    B --> S["3 · Make it safe<br/>deterministic authority<br/>guardrails · security<br/>human-in-the-loop · provenance"]
+    S --> Q["4 · Prove it works<br/>evals · testing<br/>tool evals"]
+    Q --> R["5 · Run it<br/>observability<br/>failure recovery<br/>cost + latency"]
+    R -. "measure, learn, change" .-> D
+```
+
+## 📚 The 19 skills
+
+| Stage | Skill | Use it to |
 |---|---|---|
-| Design | [agent-architecture](agent-architecture/SKILL.md) | Choose the simplest architecture that handles the task's real uncertainty — deterministic code, workflow, single agent, tools or multi-agent |
-| | [agent-development-workflow](agent-development-workflow/SKILL.md) | Coordinate the full lifecycle of a substantial agent build, from uncertainty map to verified release |
-| | [agent-orchestration](agent-orchestration/SKILL.md) | Decide who controls the next step; bound routing, handoffs, fan-out/fan-in and budgets |
-| Contracts | [tool-design](tool-design/SKILL.md) | Design model-facing tools with strict schemas, errors, idempotency and side-effect semantics |
-| | [structured-output-design](structured-output-design/SKILL.md) | Specify and validate model-produced JSON as a proposal, not trusted data |
-| | [prompt-engineering](prompt-engineering/SKILL.md) | Write versioned production prompts with clear responsibilities and trust boundaries |
-| Authority & safety | [deterministic-authority](deterministic-authority/SKILL.md) | Put executable admission and authorization between model proposals and side effects |
-| | [human-in-the-loop](human-in-the-loop/SKILL.md) | Place proportional approval gates bound to the exact action |
-| | [agent-guardrails](agent-guardrails/SKILL.md) | Compose layered runtime controls without confusing guidance with enforcement |
-| | [agent-security](agent-security/SKILL.md) | Threat-model prompt injection, tool poisoning, exfiltration and confused-deputy paths |
-| Data | [rag-engineering](rag-engineering/SKILL.md) | Build and measure retrieval-grounded generation stage by stage |
-| | [evidence-provenance](evidence-provenance/SKILL.md) | Track source → decision → claim lineage; separate retrieved from actually used evidence |
-| | [agent-state-and-memory](agent-state-and-memory/SKILL.md) | Design runtime state, checkpoints and memory without treating recall as truth |
-| Operations | [agent-failure-recovery](agent-failure-recovery/SKILL.md) | Bound retries and recover safely from interrupted runs and unknown side effects |
-| | [agent-observability](agent-observability/SKILL.md) | Instrument trajectories so any run can be reconstructed from events |
-| | [agent-cost-and-latency](agent-cost-and-latency/SKILL.md) | Optimize cost and latency per *verified successful* outcome |
-| Quality | [agent-evals](agent-evals/SKILL.md) | Define evaluation-first quality gates, gold sets and release decisions |
-| | [agent-testing](agent-testing/SKILL.md) | Build a risk-based test pyramid and CI strategy for an agent runtime |
-| | [tool-evals](tool-evals/SKILL.md) | Measure whether a model can discover, select and recover with your tools |
+| 1 · Design | [agent-architecture](agent-architecture/SKILL.md) | Choose the simplest design that handles the real uncertainty: plain code, workflow, single agent, tools or multi-agent |
+| | [agent-development-workflow](agent-development-workflow/SKILL.md) | Run a full agent build, from uncertainty map to verified release |
+| | [agent-orchestration](agent-orchestration/SKILL.md) | Decide who controls the next step; bound routing, handoffs, fan-out and budgets |
+| 2 · Build | [prompt-engineering](prompt-engineering/SKILL.md) | Write versioned production prompts with clear responsibilities and trust boundaries |
+| | [tool-design](tool-design/SKILL.md) | Design model-facing tools with strict schemas, errors, idempotency and side-effect rules |
+| | [structured-output-design](structured-output-design/SKILL.md) | Treat model JSON as a proposal to validate, not as trusted data |
+| | [rag-engineering](rag-engineering/SKILL.md) | Build and measure retrieval-grounded generation stage by stage |
+| | [agent-state-and-memory](agent-state-and-memory/SKILL.md) | Design state, checkpoints and memory without treating recall as truth |
+| 3 · Safety | [deterministic-authority](deterministic-authority/SKILL.md) | Put executable checks between model proposals and real side effects |
+| | [agent-guardrails](agent-guardrails/SKILL.md) | Layer runtime controls without confusing guidance with enforcement |
+| | [agent-security](agent-security/SKILL.md) | Threat-model prompt injection, tool poisoning, data exfiltration and confused deputies |
+| | [human-in-the-loop](human-in-the-loop/SKILL.md) | Place approval gates that bind to the exact action |
+| | [evidence-provenance](evidence-provenance/SKILL.md) | Trace source → decision → claim; separate retrieved evidence from used evidence |
+| 4 · Quality | [agent-evals](agent-evals/SKILL.md) | Define eval-first quality gates, gold sets and release decisions |
+| | [agent-testing](agent-testing/SKILL.md) | Build a risk-based test pyramid and CI plan for an agent runtime |
+| | [tool-evals](tool-evals/SKILL.md) | Measure whether a model can find, choose and recover with your tools |
+| 5 · Operations | [agent-observability](agent-observability/SKILL.md) | Record trajectories so any run can be rebuilt from its events |
+| | [agent-failure-recovery](agent-failure-recovery/SKILL.md) | Bound retries and recover safely from crashes and unknown side effects |
+| | [agent-cost-and-latency](agent-cost-and-latency/SKILL.md) | Cut cost and latency per *verified successful* task |
 
-See [AGENT-ENGINEERING-SKILLS.md](AGENT-ENGINEERING-SKILLS.md) for each skill's triggers, non-triggers, relationships and the recommended end-to-end build flow.
+Each skill's triggers, non-triggers and relationships are in the [full catalogue](AGENT-ENGINEERING-SKILLS.md).
 
-## Companion skills
+## ✨ What's new in 2.2.0
 
-Skills mention each other by name as optional companions; none is a required dependency. Some also defer general engineering mechanics to widely used skills you may already have — for example `systematic-debugging`, `verification-before-completion`, `context-engineering`, `security-and-hardening`, `performance-optimization`, `source-driven-development` and `mcp-builder`. They are not part of this collection. Each skill uses them only if they are available and otherwise carries its own procedure.
+Nine skills gained rules taken from the build logs, ablation records, audits and red-team reports of two real agent builds. Each rule comes from a change that was kept or reverted on evidence, or from a defect that the builds found.
 
-## Evaluation
+| Lesson | Skill |
+|---|---|
+| Test the **scorer** before the agent: gold must score perfect, and broken gold must lose points. A high pass rate is not accuracy; check it against a blind audit | `agent-evals` |
+| Compare with **repeated baseline runs**, not one first run. A "gain" inside normal run-to-run spread is noise | `agent-evals` |
+| Every LLM router, advisor or second model must **beat a plain-code control**, or it goes | `agent-architecture` |
+| **Abstain on the smallest unit** (a field, not the whole record). Broad fallbacks can lose more value than they save | `agent-guardrails` |
+| If the validator needs a field, the **schema must require it**. Do not fix it with louder prompts | `tool-design` |
+| **Ship one complete output early.** Freeze, then only verify. Check the artifact after every merge | `agent-development-workflow` |
+| Bind every number in prose to evidence, and **check citations in the final file**, not only in memory | `evidence-provenance` |
+| Test stubs must **match the real types**, or tests pass while production breaks | `agent-testing` |
+| **Give the model the computed difference**; do not ask it to find it | `prompt-engineering` |
 
-Each skill ships behavioral cases (`evals/evals.json`) and 20 balanced trigger queries (`evals/trigger-evals.json`).
+Full list with evidence: [CHANGELOG](CHANGELOG.md) and [validation report](VALIDATION-REPORT.md).
 
-- **Behavioral:** 68 paired runs over the 16 new or revised skills. Revised skills met 116/116 graded assertions versus 111/116 for their baselines; 4 skills improved and 12 tied. Each case ran once and graders were not blinded, so this is smoke evidence, not a measure of reliability.
-- **Revision 2.1:** a paired, blinded run of the seven new cases, with the two problem pairs re-run after fixes, scored 24/24 for the revised skills versus 20/24 for 2.0.0: four improved, three tied. One sample per case, so this is smoke evidence too ([details](evaluation/v2.1/README.md)).
-- **Revision 2.2:** nine skills gained rules from later Orchestrate build logs and audits, with one new case each. These cases are not yet executed ([details](VALIDATION-REPORT.md)).
-- **Triggering:** a catalogue-selection proxy chose the right skill in 379/380 queries. Real automatic activation inside an agent harness was not measured.
-- **Next:** [the v3 plan](evaluation/V3-PLAN.md) sets out the experiment that would establish effect and activation: no skill vs previous vs current, repeated runs, a cross-family grader, human labels and real-harness activation tests.
+## 🔬 Evaluation
 
-[VALIDATION-REPORT.md](VALIDATION-REPORT.md) records every preserved failure and open limitation. [`evaluation/`](evaluation/README.md) explains the evidence; the full run archive is a [release asset](https://github.com/Sathvikar01/Agent-engineering-skills/releases/tag/evidence-v2) with its checksum in `evaluation/MANIFEST.json`.
+Each skill ships behavioral cases (`evals/evals.json`) and 20 balanced trigger queries (`evals/trigger-evals.json`). The results are smoke evidence, not proof of reliability:
 
-Every push runs the Agent Skills reference validator and [repository checks](scripts/validate_repo.py) in CI.
+| Check | Result |
+|---|---|
+| Behavioral, revision 2.0 | 68 paired runs over 16 new or revised skills: 116/116 graded assertions vs 111/116 for the baselines. One run per case; graders not blinded |
+| Behavioral, revision 2.1 | Paired, blinded run of 7 new cases: 24/24 vs 20/24 for 2.0.0 ([details](evaluation/v2.1/README.md)) |
+| Behavioral, revision 2.2 | 9 new cases added; **not yet executed** |
+| Triggering | A catalogue-selection proxy chose the right skill in 379/380 queries. Real automatic activation was not measured |
 
-## License
+[The v3 plan](evaluation/V3-PLAN.md) describes the experiment that would prove effect and activation. [VALIDATION-REPORT.md](VALIDATION-REPORT.md) lists every known failure and limit. The full run archive is a [release asset](https://github.com/Sathvikar01/Agent-engineering-skills/releases/tag/evidence-v2), with its checksum in `evaluation/MANIFEST.json`. Every push runs the Agent Skills reference validator and the [repository checks](scripts/validate_repo.py) in CI.
+
+## 🧩 Companion skills
+
+Skills mention each other by name as optional companions; none is a required dependency. Some also defer general engineering mechanics to common skills you may already have, for example `systematic-debugging`, `verification-before-completion`, `context-engineering`, `security-and-hardening`, `performance-optimization`, `source-driven-development` and `mcp-builder`. They are not part of this collection. Each skill uses them only when they are available and otherwise carries its own procedure.
+
+## 🤝 Contributing
+
+1. Keep each `SKILL.md` under 500 lines, with a clear "use when" and "do not use" in its description.
+2. Add one behavioral case to `evals/evals.json` for each new rule.
+3. Run the checks before you open a pull request:
+
+```bash
+pip install skills-ref==0.1.1 pyyaml==6.0.2
+for d in */SKILL.md; do agentskills validate "${d%/SKILL.md}"; done
+python scripts/validate_repo.py
+```
+
+## 📄 License
 
 [MIT](LICENSE)
+
+<p align="center"><img src="assets/logo.svg" alt="Agent Engineering Skills logo" width="56"></p>
