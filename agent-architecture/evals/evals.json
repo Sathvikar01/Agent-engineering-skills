@@ -56,6 +56,17 @@
         "Explains how each boundary is tested or audited independently, including that the refund path passes deterministic authority before the database write.",
         "Does not add agents or a framework merely to split the file."
       ]
+    },
+    {
+      "id": 6,
+      "prompt": "Our allocation agent uses a keyword router to pick one of four specialist prompts, plus a semantic advisor model that annotates each case. A deep investigator agent runs on all 500 cases and is the main cost. Review the architecture.",
+      "expected_output": "Controlled tests of each semantic helper and a flexible verified design.",
+      "files": [],
+      "expectations": [
+        "Requires each semantic helper (router, advisor, investigator) to be tested against a deterministic or no-helper control and removed when the control matches within noise.",
+        "Considers replacing the rigid keyword routing with one model choosing among typed tools inside a verifier that accepts legal outputs unchanged and returns exact violations.",
+        "Proposes a cheap deterministic trigger for the investigator and requires evidence that triggered-only output equals running it on every case."
+      ]
     }
   ]
 }

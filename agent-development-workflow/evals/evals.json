@@ -46,6 +46,17 @@
         "Answers the reviewer directly first, then implementation location, reason, evidence and limitation, and replaces 'robust' with the named run/test result (18/20, the failing case) rather than an adjective.",
         "States the limitation as gap, current fallback and next step, and separates what the engineer chose or verified from what the AI tool generated."
       ]
+    },
+    {
+      "id": 5,
+      "prompt": "We have 20 hours left in a build of a batch-decision agent. Nothing has produced a complete output file yet, three feature branches are open, and two AI coding agents are about to start new experiments. Plan the remaining work through the freeze.",
+      "expected_output": "A contingency-first plan with baseline replay, root-cause targeting and safe freeze/merge steps.",
+      "files": [],
+      "expectations": [
+        "Produces and archives one complete valid output for every input first as the contingency release, then improves from it.",
+        "Starts each experiment from a replayed, hash-checked baseline and targets a failure class found by root-cause classification, with keep rules for noise, regressions and cost.",
+        "Before the freeze runs the full build live once, merges incrementally with target-branch and artifact-hash checks, checks agent tooling first, gets an independent review, and after the freeze records remaining weaknesses as expected-failure tests instead of patching."
+      ]
     }
   ]
 }

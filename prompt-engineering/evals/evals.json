@@ -45,6 +45,17 @@
         "Allows bounded supported construction/repair before terminal failure without inventing facts or authority.",
         "Places deterministic reconciliation/permissions/budgets outside the prompt and gives counterexample evals."
       ]
+    },
+    {
+      "id": 5,
+      "prompt": "Our agent must explain why two campaign scopes have different results. It often reports 'no breakdown dimension found', although the data shows the scopes differ by region. Requests also mix firm requirements with background and what-if remarks, and the agent treats all of them as constraints. Revise the prompt and context.",
+      "expected_output": "Computed contrasts in context and statement classification.",
+      "files": [],
+      "expectations": [
+        "Computes the differing dimension in code and names it in the context instead of asking the model to discover it.",
+        "Asks the model to classify request statements as binding, context or hypothetical before treating them as constraints.",
+        "Verifies the revision with paired repeated runs on the failing cases and a regression set."
+      ]
     }
   ]
 }

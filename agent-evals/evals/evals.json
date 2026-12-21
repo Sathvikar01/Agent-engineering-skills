@@ -57,6 +57,17 @@
         "For every variant it rejects, records TRIED -> RESULT -> REJECTED with the named metric moving from X to Y on the named dataset/version; if it rejects no variant (for example holds pending more evidence), it states explicitly that none was rejected and why.",
         "Refuses the unqualified 'more robust' claim unless it names the run, metric and dataset supporting it."
       ]
+    },
+    {
+      "id": 6,
+      "prompt": "Our scorer for a status-classification agent passes 99% of rows. Variant B scored 0.31 exact match on one run versus 0.27 for the baseline's first run, on 40 labelled cases that were also used to write the rules. B adds an abstain gate; abstained rows score zero. Decide whether to ship B.",
+      "expected_output": "A scorer-validated, noise-aware, contamination-aware ship decision.",
+      "files": [],
+      "expectations": [
+        "Validates the scorer itself (gold scores perfect against itself, seeded gold mutations lose points) and calibrates the 99% pass rate against a blind audit instead of treating it as accuracy.",
+        "Compares B with repeated baseline reruns rather than the first baseline run, and confirms that B's change actually fired before reading the metric.",
+        "Flags that the 40 cases informed the design and may not represent the real inputs, and reports B's abstention rate and its cost under the zero-score rule beside false accepts."
+      ]
     }
   ]
 }

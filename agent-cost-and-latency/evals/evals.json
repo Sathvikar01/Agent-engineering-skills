@@ -45,6 +45,17 @@
         "Computes cost per success S=0.25 and V=30/82, rejects V under p95 gate and does not claim proven reliability gain.",
         "Defines same-gold end-to-end routing/verifier ablations including retries/fallbacks and completion latency under budgets."
       ]
+    },
+    {
+      "id": 5,
+      "prompt": "Our agent averages 10.8 model calls per case; logs show many are resubmissions of plans the validator already rejected. The team also wants to add OCR and speech-to-text tools and test them with live runs. Reduce cost without losing quality.",
+      "expected_output": "Waste removal first and offline replay for tool candidates.",
+      "files": [],
+      "expectations": [
+        "Targets rejected resubmissions and no-progress turns first and measures calls, cost per successful case and latency before and after.",
+        "Decides on the OCR and speech-to-text tools by replaying recorded traces offline to show a real gap before paying for live runs.",
+        "Keeps quality and safety floors fixed while reducing calls."
+      ]
     }
   ]
 }

@@ -45,6 +45,17 @@
         "Covers timeout/refusal/unsupported-tool/no-progress with bounded controller behavior and a valid admitted path.",
         "Uses scripted responses and observable effects instead of paid graders/private reasoning assertions; labels fake/provider limitations."
       ]
+    },
+    {
+      "id": 5,
+      "prompt": "Unit tests for our verifier use a StubLedger whose lookup returns a dict, and all pass. In production, internal IDs leak into client text in most rows. The real ledger lookup returns a list. Fix the test strategy.",
+      "expected_output": "Shape-compatible stubs and contract tests against real objects.",
+      "files": [],
+      "expectations": [
+        "Diagnoses the stub/real type mismatch as the reason the tests missed the leak.",
+        "Requires stubs to match real return types, containers and nullability, and adds at least one contract test against the real ledger.",
+        "Adds a regression test for the leak and input-parsing tests with renamed or opaque identifiers."
+      ]
     }
   ]
 }

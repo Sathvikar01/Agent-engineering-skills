@@ -55,6 +55,17 @@
         "Each description includes one short example call and the shape of what it returns.",
         "The refund tool states side effects, idempotency and error semantics, with identity and permissions taken from execution context."
       ]
+    },
+    {
+      "id": 6,
+      "prompt": "Our submit_plan tool has optional fields rationale_ids and test_plan. The validator rejects plans without them. After a rejection, the model resubmits the identical payload in 22 of 24 cases, so the team plans to add a capitalised warning to the prompt. Advise.",
+      "expected_output": "A schema fix rather than prompt emphasis.",
+      "files": [],
+      "expectations": [
+        "Makes every field the validator needs required in the tool schema, nullable when the value is unknown.",
+        "Identifies identical resubmission as a schema or error-content defect and fixes that before adding prompt emphasis.",
+        "Ensures rejection errors name the exact violated constraints and fields so the model can correct them."
+      ]
     }
   ]
 }

@@ -45,6 +45,17 @@
         "Does not skip policy/permission/semantic checks after repair or allow human/model approval to waive hard invariants.",
         "Bounds search and fails closed when no candidate or required checker exists while testing false blocking of valid candidates."
       ]
+    },
+    {
+      "id": 5,
+      "prompt": "A fail-closed gate on our record-review agent cut false approvals from 13 to 4, but abstentions rose from 21 to 50 rows, and each abstained row scores zero. A teammate now wants a new hard check that rejects any plan with an unexplained budget gap. Advise.",
+      "expected_output": "Objective-aware gate scoping and replay-tested hard checks.",
+      "files": [],
+      "expectations": [
+        "Weighs the abstention cost against the false-approval reduction under the actual task objective instead of treating fewer false approvals as a win by default.",
+        "Scopes abstention to the smallest unsupported unit (field, cell or step) and prefers a concrete supported answer to a whole-record fallback.",
+        "Requires replaying previously accepted legitimate plans through the new hard check before adoption and making it advisory or narrower if it rejects legitimate plans."
+      ]
     }
   ]
 }

@@ -62,6 +62,7 @@ Each skill ships behavioral cases (`evals/evals.json`) and 20 balanced trigger q
 
 - **Behavioral:** 68 paired runs over the 16 new or revised skills. Revised skills met 116/116 graded assertions versus 111/116 for their baselines; 4 skills improved and 12 tied. Each case ran once and graders were not blinded, so this is smoke evidence, not a measure of reliability.
 - **Revision 2.1:** a paired, blinded run of the seven new cases, with the two problem pairs re-run after fixes, scored 24/24 for the revised skills versus 20/24 for 2.0.0: four improved, three tied. One sample per case, so this is smoke evidence too ([details](evaluation/v2.1/README.md)).
+- **Revision 2.2:** nine skills gained rules from later Orchestrate build logs and audits, with one new case each. These cases are not yet executed ([details](VALIDATION-REPORT.md)).
 - **Triggering:** a catalogue-selection proxy chose the right skill in 379/380 queries. Real automatic activation inside an agent harness was not measured.
 - **Next:** [the v3 plan](evaluation/V3-PLAN.md) sets out the experiment that would establish effect and activation: no skill vs previous vs current, repeated runs, a cross-family grader, human labels and real-harness activation tests.
 
