@@ -45,4 +45,4 @@ Using the re-run for those two pairs and the first run for the other five:
 
 ## Limits
 
-One sample per case and configuration: smoke evidence, not reliability. Executors and graders were the same model family, and no human labels were used. The comparison is revised skill vs previous skill, not skill vs no skill. See [the v3 evaluation plan](../V3-PLAN.md) for the experiment that would address these.
+One sample per case and configuration: smoke evidence, not reliability. Executors and graders were the same model family, and no human labels were used. The comparison is revised skill vs previous skill, not skill vs no skill.

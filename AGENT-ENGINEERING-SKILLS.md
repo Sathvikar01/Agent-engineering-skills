@@ -105,6 +105,7 @@ Agent-engineering-skills/
     README.md
     MANIFEST.json        # evidence archive: GitHub Release evidence-v2
     v2.1/
+    v2.2/
   scripts/
     validate_repo.py
   .github/workflows/

@@ -13,3 +13,5 @@ The archive preserves failed and superseded runs alongside corrected iterations.
 The archive records the work and includes individual test artifacts where generated. It is not a single-command, provider-independent replay harness: some checks depend on the original evaluation runner, model access, or the fixture context described in their run records.
 
 [`v2.1/`](v2.1/README.md) holds the paired, blinded smoke run of the seven cases added in revision 2.1.0, with every answer, grade and the ID-to-version map.
+
+[`v2.2/`](v2.2/README.md) holds the paired, blinded smoke run of the nine cases added in revision 2.2.0, with every answer, grade and the ID-to-version map.

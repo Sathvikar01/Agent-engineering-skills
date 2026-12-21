@@ -19,7 +19,7 @@ Lessons from the build logs, ablation records, audits, red-team and generalizati
 - **agent-testing:** keep stubs shape-compatible with real objects; add contract tests on real objects; include renamed and opaque IDs in parsing tests.
 - **agent-cost-and-latency:** remove rejected resubmissions and no-progress turns first; decide tool candidates by offline trace replay.
 - **prompt-engineering:** put computed contrasts in the context; classify request statements as binding, context or hypothetical.
-- One behavioral case per revised skill (9 cases, collection total 87). These cases are not yet executed.
+- One behavioral case per revised skill (9 cases, collection total 87). A paired, blinded run scored 26/27 for 2.2.0 vs 8/27 for 2.1.1 ([details](evaluation/v2.2/README.md)).
 - Logo, banner, social preview image, a [getting-started guide](docs/GETTING-STARTED.md), this changelog, and a `skills.sh.json` file that groups the skills by build stage on [skills.sh](https://skills.sh/sathvikar01/agent-engineering-skills).
 
 ### Changed

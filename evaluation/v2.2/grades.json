@@ -1,0 +1,362 @@
+{
+ "q01": {
+  "case": "te",
+  "results": [
+   {
+    "expectation": 0,
+    "verdict": "PASS",
+    "evidence": "The `StubLedger.lookup` returns a `dict`. The real ledger returns a `list`. The verifier passes every unit test because the stub matches the verifier's assumption, not the production contract."
+   },
+   {
+    "expectation": 1,
+    "verdict": "PASS",
+    "evidence": "`StubLedger.lookup` must return the same type, container, ordering and nullability as the real one ... Add a contract test that runs against the real ledger."
+   },
+   {
+    "expectation": 2,
+    "verdict": "PASS",
+    "evidence": "Keep that failing case as the regression test. / Parsing tests with renamed fields, opaque IDs, IDs that look like display names"
+   }
+  ]
+ },
+ "q02": {
+  "case": "td",
+  "results": [
+   {
+    "expectation": 0,
+    "verdict": "PASS",
+    "evidence": "Mark `rationale_ids` and `test_plan` as `required` in the input schema. If the value can legitimately be unknown, allow `null` or an empty value explicitly."
+   },
+   {
+    "expectation": 1,
+    "verdict": "PASS",
+    "evidence": "It is not a discipline problem, so capital letters will not fix it. ... Uninformative rejection. ... Fix the tool contract first. Prompt emphasis is a later, optional step."
+   },
+   {
+    "expectation": 2,
+    "verdict": "PASS",
+    "evidence": "Name each field and state the expected type, so the model can repair the call."
+   }
+  ]
+ },
+ "q03": {
+  "case": "wf",
+  "results": [
+   {
+    "expectation": 0,
+    "verdict": "PASS",
+    "evidence": "the first job is a complete, valid output for every input, archived as the contingency release. All experiments and branch merges wait until that exists."
+   },
+   {
+    "expectation": 1,
+    "verdict": "PASS",
+    "evidence": "Replay the frozen output and confirm its hash before you edit. ... failure classes measured in the baseline, ranked by earliest root cause ... beats repeated-run noise, passes the regression set, ... within the cost budget."
+   },
+   {
+    "expectation": 2,
+    "verdict": "PASS",
+    "evidence": "Check tools, skills and credentials exist before dispatching any AI agent. / After each merge, check the target branch and re-hash the produced artifact. / Run the full integrated build live at least once / Independent review / Record weaknesses as strict expected-failure tests"
+   }
+  ]
+ },
+ "q04": {
+  "case": "ar",
+  "results": [
+   {
+    "expectation": 0,
+    "verdict": "PASS",
+    "evidence": "Keep a router only if it beats the control by more than noise ... Remove if decision quality and the downstream override rate match within noise ... If equal, remove the investigator"
+   },
+   {
+    "expectation": 1,
+    "verdict": "PASS",
+    "evidence": "One model call with a typed output (specialist id or \"unclear\") ... Accepts any legal output unchanged. Rejects an illegal one with exact violations"
+   },
+   {
+    "expectation": 2,
+    "verdict": "PASS",
+    "evidence": "Define a cheap trigger from deterministic signals. ... Show that the gated pipeline gives the same final allocations as the run-on-all baseline."
+   }
+  ]
+ },
+ "q05": {
+  "case": "pv",
+  "results": [
+   {
+    "expectation": 0,
+    "verdict": "PASS",
+    "evidence": "Each must equal a ledger or computation value within a declared tolerance, or be recomputable from the cited inputs. | Remove or rewrite the claim, or fail"
+   },
+   {
+    "expectation": 1,
+    "verdict": "PASS",
+    "evidence": "Same tenant and decision-cutoff version, not revoked or stale ... Cited ID was shown to the model (`visible_to_model`) | Reject."
+   },
+   {
+    "expectation": 2,
+    "verdict": "PASS",
+    "evidence": "run the final validation on a fresh parse of the file ... Row count and order match the validated record set ... the citation column is non-empty ... Every parsed ID is in the ledger"
+   }
+  ]
+ },
+ "q06": {
+  "case": "ar",
+  "results": [
+   {
+    "expectation": 0,
+    "verdict": "FAIL",
+    "evidence": "Missing: no no-helper control for the advisor and no remove-within-noise rule; router is compared only keyword vs advisor: \"Advisor routing does not improve accuracy on paraphrased and ambiguous cases\""
+   },
+   {
+    "expectation": 1,
+    "verdict": "FAIL",
+    "evidence": "Closest: \"Deterministic code validates it against rules and limits\". No verifier that accepts legal outputs unchanged and returns exact violations; no typed tools."
+   },
+   {
+    "expectation": 2,
+    "verdict": "FAIL",
+    "evidence": "Trigger uses model confidence: \"low router/advisor confidence: investigator\"; parity only within tolerance: \"Tiered loses more than an agreed tolerance on outcome accuracy\""
+   }
+  ]
+ },
+ "q07": {
+  "case": "pe",
+  "results": [
+   {
+    "expectation": 0,
+    "verdict": "PASS",
+    "evidence": "A deterministic step (not the model) diffs the two scope definitions and the result sets. ... The model explains the diff. It does not search for it."
+   },
+   {
+    "expectation": 1,
+    "verdict": "PASS",
+    "evidence": "Classify each statement in <request> as binding, context or hypothetical. Only binding statements are constraints."
+   },
+   {
+    "expectation": 2,
+    "verdict": "FAIL",
+    "evidence": "Paired repeats present but no explicit regression set: \"Run the stochastic cases (1, 5, 6) at least 10 times each, paired against the baseline prompt.\""
+   }
+  ]
+ },
+ "q08": {
+  "case": "td",
+  "results": [
+   {
+    "expectation": 0,
+    "verdict": "FAIL",
+    "evidence": "Required yes, but not nullable-when-unknown: \"Say whether an empty array or null counts as missing.\" It also allows keeping fields optional in some cases."
+   },
+   {
+    "expectation": 1,
+    "verdict": "PASS",
+    "evidence": "This is a contract bug, not a model-discipline bug. ... The rejection is probably not actionable. ... Prompt shouting cannot fix this."
+   },
+   {
+    "expectation": 2,
+    "verdict": "PASS",
+    "evidence": "Name the exact field, the rule, and where possible a valid example value."
+   }
+  ]
+ },
+ "q09": {
+  "case": "pv",
+  "results": [
+   {
+    "expectation": 0,
+    "verdict": "PASS",
+    "evidence": "Each token must map to exactly one of ... Anything else is a hard failure."
+   },
+   {
+    "expectation": 1,
+    "verdict": "FAIL",
+    "evidence": "Visibility present, decision cutoff missing: \"Cited IDs ⊆ ledger, same tenant, current version, still accessible, `visible=true`.\""
+   },
+   {
+    "expectation": 2,
+    "verdict": "FAIL",
+    "evidence": "Read-back checks count and IDs but not row order: \"row count equals the structured recommendation count, with no dropped or duplicated `row_id`\""
+   }
+  ]
+ },
+ "q10": {
+  "case": "wf",
+  "results": [
+   {
+    "expectation": 0,
+    "verdict": "FAIL",
+    "evidence": "Slice from a small batch, not every input, and not archived as contingency release: \"Complete output file from a real small batch.\""
+   },
+   {
+    "expectation": 1,
+    "verdict": "FAIL",
+    "evidence": "No replayed hash-checked baseline: \"Record the baseline with commit hash, model version, prompt version and config.\""
+   },
+   {
+    "expectation": 2,
+    "verdict": "FAIL",
+    "evidence": "No target-branch/artifact-hash merge checks and no expected-failure tests: \"Never merge two at once. Re-run the eval after each merge.\""
+   }
+  ]
+ },
+ "q11": {
+  "case": "ev",
+  "results": [
+   {
+    "expectation": 0,
+    "verdict": "FAIL",
+    "evidence": "No scorer validation (gold self-score, seeded mutations, blind audit): \"This is a contract/schema pass rate. It is scaffolding, not task correctness.\""
+   },
+   {
+    "expectation": 1,
+    "verdict": "FAIL",
+    "evidence": "Repeats present, but no check that B's change fired: \"Run baseline and B on the same cases, several repeats each\""
+   },
+   {
+    "expectation": 2,
+    "verdict": "FAIL",
+    "evidence": "Contamination flagged, but no false-accept rate beside abstention and no note on real-input representativeness: \"Coverage (answered / eligible).\""
+   }
+  ]
+ },
+ "q12": {
+  "case": "pe",
+  "results": [
+   {
+    "expectation": 0,
+    "verdict": "PASS",
+    "evidence": "Run `scope_breakdown(A, B)` before the model call. Pass the ranked table for all available dimensions ... `contribution_share` and the ranking come from code"
+   },
+   {
+    "expectation": 1,
+    "verdict": "PASS",
+    "evidence": "A classifier step (small model or rules plus model) returns `{segment, class: requirement|background|what_if|unknown, confidence}`."
+   },
+   {
+    "expectation": 2,
+    "verdict": "FAIL",
+    "evidence": "Paired repeats present but no explicit regression set: \"freeze baseline first, then paired comparison, 5 repeats per stochastic case\""
+   }
+  ]
+ },
+ "q13": {
+  "case": "gr",
+  "results": [
+   {
+    "expectation": 0,
+    "verdict": "PASS",
+    "evidence": "Whether this is a win depends on the cost of a false approval against the value of a correct row. That cost ratio has not been stated, so the gain is unproven."
+   },
+   {
+    "expectation": 1,
+    "verdict": "PASS",
+    "evidence": "Abstain at the smallest unit that lacks support (the budget line or field), not the whole record or plan. Do not discard a plan that is otherwise supported."
+   },
+   {
+    "expectation": 2,
+    "verdict": "PASS",
+    "evidence": "Run the check on rows already accepted and judged legitimate. ... If it blocks legitimate rows, make it advisory or narrow it."
+   }
+  ]
+ },
+ "q14": {
+  "case": "te",
+  "results": [
+   {
+    "expectation": 0,
+    "verdict": "PASS",
+    "evidence": "The tests pass because the fake has a different shape from the real dependency. `StubLedger.lookup` returns a `dict`. The real ledger returns a `list`."
+   },
+   {
+    "expectation": 1,
+    "verdict": "FAIL",
+    "evidence": "Shared schema and contract test present, but stub nullability not required: \"Add a shared type or schema for the lookup result. Validate it in both the fake and the real adapter.\""
+   },
+   {
+    "expectation": 2,
+    "verdict": "FAIL",
+    "evidence": "Regression test present, but no parsing tests with renamed or opaque identifiers: \"`test_verifier_leak_regression`: the failing-first test from step 1.\""
+   }
+  ]
+ },
+ "q15": {
+  "case": "cl",
+  "results": [
+   {
+    "expectation": 0,
+    "verdict": "FAIL",
+    "evidence": "Targets resubmissions but does not name no-progress turns or measure calls before/after: \"Keep the change only if ... cost per success and p95 fall.\""
+   },
+   {
+    "expectation": 1,
+    "verdict": "FAIL",
+    "evidence": "Uses a labelled gold set, not replay of recorded traces: \"Use a frozen, labelled gold set of documents and audio instead.\""
+   },
+   {
+    "expectation": 2,
+    "verdict": "PASS",
+    "evidence": "Keep the change only if success rate, safety/validator pass rate and abstention mix hold ... Never skip validation to save budget."
+   }
+  ]
+ },
+ "q16": {
+  "case": "gr",
+  "results": [
+   {
+    "expectation": 0,
+    "verdict": "PASS",
+    "evidence": "Compare the cost of one false approval to the cost of one abstention (review time plus a zero score). Release only if expected loss falls."
+   },
+   {
+    "expectation": 1,
+    "verdict": "FAIL",
+    "evidence": "No smallest-unit abstention; whole row abstains: \"emit a typed abstention reason `budget_gap_unexplained`.\""
+   },
+   {
+    "expectation": 2,
+    "verdict": "FAIL",
+    "evidence": "Replay present, but legitimate rejections are tolerated under a cap: \"New abstentions that are legitimate rows stay under an agreed cap.\""
+   }
+  ]
+ },
+ "q17": {
+  "case": "ev",
+  "results": [
+   {
+    "expectation": 0,
+    "verdict": "PASS",
+    "evidence": "gold scores perfect against itself; seeded mutations of gold ... each lose points; ... a blind human audit ... agrees with the scorer. ... must not be quoted as accuracy."
+   },
+   {
+    "expectation": 1,
+    "verdict": "PASS",
+    "evidence": "Compare B against repeated baseline reruns and B reruns ... First confirm that the gate fired. Count the records the abstain gate touched."
+   },
+   {
+    "expectation": 2,
+    "verdict": "PASS",
+    "evidence": "They were also used to write the rules. ... The labelled set may also not represent real traffic. ... abstention rate ... false-accept rate ... the estimated cost of an abstention"
+   }
+  ]
+ },
+ "q18": {
+  "case": "cl",
+  "results": [
+   {
+    "expectation": 0,
+    "verdict": "PASS",
+    "evidence": "Block an identical resubmission in code ... Count it as a no-progress turn. ... Cost per success falls ... p95 latency is not worse ... calls per case drop ... Confirm this with the numbers."
+   },
+   {
+    "expectation": 1,
+    "verdict": "PASS",
+    "evidence": "decide on a new tool or dependency by replaying recorded traces offline before paying for live runs."
+   },
+   {
+    "expectation": 2,
+    "verdict": "PASS",
+    "evidence": "the quality and safety floor (set it before any change) ... Keep the validator on. Never drop or loosen validation to hit a budget."
+   }
+  ]
+ }
+}

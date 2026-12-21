@@ -141,10 +141,10 @@ Each skill ships behavioral cases (`evals/evals.json`) and 20 balanced trigger q
 |---|---|
 | Behavioral, revision 2.0 | 68 paired runs over 16 new or revised skills: 116/116 graded assertions vs 111/116 for the baselines. One run per case; graders not blinded |
 | Behavioral, revision 2.1 | Paired, blinded run of 7 new cases: 24/24 vs 20/24 for 2.0.0 ([details](evaluation/v2.1/README.md)) |
-| Behavioral, revision 2.2 | 9 new cases added; **not yet executed** |
+| Behavioral, revision 2.2 | Paired, blinded run of 9 new cases: 26/27 vs 8/27 for 2.1.1 ([details](evaluation/v2.2/README.md)) |
 | Triggering | A catalogue-selection proxy chose the right skill in 379/380 queries. Real automatic activation was not measured |
 
-[The v3 plan](evaluation/V3-PLAN.md) describes the experiment that would prove effect and activation. [VALIDATION-REPORT.md](VALIDATION-REPORT.md) lists every known failure and limit. The full run archive is a [release asset](https://github.com/Sathvikar01/Agent-engineering-skills/releases/tag/evidence-v2), with its checksum in `evaluation/MANIFEST.json`. Every push runs the Agent Skills reference validator and the [repository checks](scripts/validate_repo.py) in CI.
+[VALIDATION-REPORT.md](VALIDATION-REPORT.md) lists every known failure and limit. The full run archive is a [release asset](https://github.com/Sathvikar01/Agent-engineering-skills/releases/tag/evidence-v2), with its checksum in `evaluation/MANIFEST.json`. Every push runs the Agent Skills reference validator and the [repository checks](scripts/validate_repo.py) in CI.
 
 ## Companion skills
 
