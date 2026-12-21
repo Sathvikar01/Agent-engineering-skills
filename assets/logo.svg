@@ -1,26 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" role="img" aria-labelledby="t d">
   <title id="t">Agent Engineering Skills</title>
-  <desc id="d">An uncertain wavy path passes through a gate and leaves as a straight, verified path: models handle uncertainty, deterministic code handles authority.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1E1B4B"/>
-      <stop offset="1" stop-color="#0B1220"/>
-    </linearGradient>
-    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#A78BFA"/>
-      <stop offset="1" stop-color="#6366F1"/>
-    </linearGradient>
-    <linearGradient id="gate" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#67E8F9"/>
-      <stop offset="1" stop-color="#22D3EE"/>
-    </linearGradient>
-  </defs>
-  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
-  <rect x="4" y="4" width="248" height="248" rx="52" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2"/>
-  <path d="M36 128 C 50 84, 70 84, 82 128 S 110 172, 124 128" fill="none" stroke="url(#wave)" stroke-width="14" stroke-linecap="round"/>
-  <rect x="128" y="62" width="16" height="46" rx="8" fill="url(#gate)"/>
-  <rect x="128" y="148" width="16" height="46" rx="8" fill="url(#gate)"/>
-  <path d="M124 128 H 176" fill="none" stroke="#22D3EE" stroke-width="14" stroke-linecap="round"/>
-  <circle cx="198" cy="128" r="26" fill="#34D399"/>
-  <path d="M186 129 l8 8 l15 -17" fill="none" stroke="#0B1220" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <desc id="d">An uncertain wave passes through a gate and leaves as a straight line that ends in a mark: models handle uncertainty, deterministic code handles authority.</desc>
+  <rect x="1" y="1" width="62" height="62" rx="12" fill="#F5F1E8" stroke="#1B1A17" stroke-width="2"/>
+  <path d="M10 32 C 13.5 22, 17.5 22, 21 32 S 28.5 42, 32 32" fill="none" stroke="#1B1A17" stroke-width="3" stroke-linecap="round"/>
+  <path d="M35 18 V 26 M35 38 V 46" fill="none" stroke="#1B1A17" stroke-width="3" stroke-linecap="round"/>
+  <path d="M32 32 H 45" fill="none" stroke="#1B1A17" stroke-width="3" stroke-linecap="round"/>
+  <rect x="47" y="27" width="10" height="10" rx="1.5" fill="#C2410C"/>
 </svg>

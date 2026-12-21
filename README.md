@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sathvikar01/Agent-engineering-skills/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Sathvikar01/Agent-engineering-skills?sort=semver&color=6366F1&label=release"></a>
+  <a href="https://github.com/Sathvikar01/Agent-engineering-skills/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Sathvikar01/Agent-engineering-skills?sort=semver&color=C2410C&label=release"></a>
   <a href="https://github.com/Sathvikar01/Agent-engineering-skills/actions/workflows/validate.yml"><img alt="Validate skills" src="https://github.com/Sathvikar01/Agent-engineering-skills/actions/workflows/validate.yml/badge.svg"></a>
-  <a href="https://skills.sh/sathvikar01/agent-engineering-skills"><img alt="skills.sh" src="https://img.shields.io/badge/skills.sh-19%20skills-22D3EE"></a>
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-34D399"></a>
+  <a href="https://skills.sh/sathvikar01/agent-engineering-skills"><img alt="skills.sh" src="https://img.shields.io/badge/skills.sh-19%20skills-1B1A17"></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-6B655B"></a>
 </p>
 
 <p align="center">
@@ -15,17 +15,17 @@
 </p>
 
 <p align="center">
-  <a href="#-quick-start">Quick start</a> ·
-  <a href="#-how-it-works">How it works</a> ·
-  <a href="#-which-skill-do-i-need">Which skill?</a> ·
-  <a href="#-the-19-skills">All skills</a> ·
-  <a href="#-whats-new-in-220">What's new</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#which-skill-do-i-need">Which skill?</a> ·
+  <a href="#the-19-skills">All skills</a> ·
+  <a href="#whats-new-in-220">What's new</a> ·
   <a href="docs/GETTING-STARTED.md">Guide</a>
 </p>
 
 ---
 
-## 💡 What is this?
+## What is this?
 
 A **skill** is a folder with a `SKILL.md` file: short, expert instructions that a coding agent loads only when your task needs them. You do not call a skill by hand. When you ask your agent to *"design evals for my support agent"*, it loads `agent-evals` and follows it.
 
@@ -35,7 +35,7 @@ This collection teaches your agent **how to engineer AI agents that hold up in r
 > **The one idea behind all 19 skills:** *models handle uncertainty; deterministic code handles authority.*
 > A model may read, interpret and propose. Trusted code checks the proposal, decides if it may run, and records the evidence.
 
-## 🚀 Quick start
+## Quick start
 
 ```bash
 # Install all 19 skills
@@ -58,25 +58,25 @@ Then start a new agent session and ask for agent work in plain words:
 | "Design the tool schema for `submit_plan`" | `tool-design` |
 | "The agent issued a refund it should not have. Fix the boundary" | `deterministic-authority` |
 
-## 🧭 How it works
+## How it works
 
 Every skill applies the same boundary to one part of an agent system:
 
 ```mermaid
 flowchart LR
-    I["📥 Request + evidence"] --> M["🧠 Model<br/>reads, interprets, proposes"]
-    M -- proposal --> V{"🛡️ Trusted code<br/>validates + authorizes"}
-    V -- admitted --> E["✅ Effect + receipt"]
+    I["Request + evidence"] --> M["Model<br/>reads, interprets, proposes"]
+    M -- proposal --> V{"Trusted code<br/>validates + authorizes"}
+    V -- admitted --> E["Effect + receipt"]
     V -- "rejected, with exact reasons" --> M
-    V -- "no safe option" --> H["🙋 Abstain or ask a human"]
-    E --> L[("🧾 Evidence + trace")]
+    V -- "no safe option" --> H["Abstain or ask a human"]
+    E --> L[("Evidence + trace")]
 ```
 
 - **The model** handles what is fuzzy: language, intent, judgment.
 - **Code** handles what must be right: permissions, money, state changes, legal limits.
 - **Evidence** decides what survives: every change is measured against a baseline before you keep it.
 
-## 🗺️ Which skill do I need?
+## Which skill do I need?
 
 Follow the build from left to right. Start with `agent-development-workflow` if you are not sure; it points to the others when they are needed.
 
@@ -89,7 +89,7 @@ flowchart LR
     R -. "measure, learn, change" .-> D
 ```
 
-## 📚 The 19 skills
+## The 19 skills
 
 | Stage | Skill | Use it to |
 |---|---|---|
@@ -115,7 +115,7 @@ flowchart LR
 
 Each skill's triggers, non-triggers and relationships are in the [full catalogue](AGENT-ENGINEERING-SKILLS.md).
 
-## ✨ What's new in 2.2.0
+## What's new in 2.2.0
 
 Nine skills gained rules taken from the build logs, ablation records, audits and red-team reports of two real agent builds. Each rule comes from a change that was kept or reverted on evidence, or from a defect that the builds found.
 
@@ -133,7 +133,7 @@ Nine skills gained rules taken from the build logs, ablation records, audits and
 
 Full list with evidence: [CHANGELOG](CHANGELOG.md) and [validation report](VALIDATION-REPORT.md).
 
-## 🔬 Evaluation
+## Evaluation
 
 Each skill ships behavioral cases (`evals/evals.json`) and 20 balanced trigger queries (`evals/trigger-evals.json`). The results are smoke evidence, not proof of reliability:
 
@@ -146,11 +146,11 @@ Each skill ships behavioral cases (`evals/evals.json`) and 20 balanced trigger q
 
 [The v3 plan](evaluation/V3-PLAN.md) describes the experiment that would prove effect and activation. [VALIDATION-REPORT.md](VALIDATION-REPORT.md) lists every known failure and limit. The full run archive is a [release asset](https://github.com/Sathvikar01/Agent-engineering-skills/releases/tag/evidence-v2), with its checksum in `evaluation/MANIFEST.json`. Every push runs the Agent Skills reference validator and the [repository checks](scripts/validate_repo.py) in CI.
 
-## 🧩 Companion skills
+## Companion skills
 
 Skills mention each other by name as optional companions; none is a required dependency. Some also defer general engineering mechanics to common skills you may already have, for example `systematic-debugging`, `verification-before-completion`, `context-engineering`, `security-and-hardening`, `performance-optimization`, `source-driven-development` and `mcp-builder`. They are not part of this collection. Each skill uses them only when they are available and otherwise carries its own procedure.
 
-## 🤝 Contributing
+## Contributing
 
 1. Keep each `SKILL.md` under 500 lines, with a clear "use when" and "do not use" in its description.
 2. Add one behavioral case to `evals/evals.json` for each new rule.
@@ -162,7 +162,7 @@ for d in */SKILL.md; do agentskills validate "${d%/SKILL.md}"; done
 python scripts/validate_repo.py
 ```
 
-## 📄 License
+## License
 
 [MIT](LICENSE)
 
