@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sathvikar01/Agent-engineering-skills/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Sathvikar01/Agent-engineering-skills?sort=semver&color=C2410C&label=release"></a>
+  <a href="https://github.com/Sathvikar01/Agent-engineering-skills/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Sathvikar01/Agent-engineering-skills?sort=semver&color=B8892B&label=release"></a>
   <a href="https://github.com/Sathvikar01/Agent-engineering-skills/actions/workflows/validate.yml"><img alt="Validate skills" src="https://github.com/Sathvikar01/Agent-engineering-skills/actions/workflows/validate.yml/badge.svg"></a>
-  <a href="https://skills.sh/sathvikar01/agent-engineering-skills"><img alt="skills.sh" src="https://img.shields.io/badge/skills.sh-19%20skills-1B1A17"></a>
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-6B655B"></a>
+  <a href="https://skills.sh/sathvikar01/agent-engineering-skills"><img alt="skills.sh" src="https://img.shields.io/badge/skills.sh-19%20skills-0F2A22"></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-4F665C"></a>
 </p>
 
 <p align="center">
